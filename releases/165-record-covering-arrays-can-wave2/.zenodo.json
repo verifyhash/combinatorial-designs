@@ -1,0 +1,30 @@
+{
+  "title": "New Upper Bounds for Higher-Strength Covering Arrays CAN(5, k, 4) and CAN(6, k, 3)",
+  "upload_type": "software",
+  "description": "Twelve explicit AGL(1, F_v)-invariant covering arrays with full constant-row multiplicity establishing 12 improved constructive upper bounds on CAN(5, k, 4) for k in {17..20, 23..26} (reducing row counts by 12 to 248 rows vs. the live December 13, 2026 ca-tools catalogue and up to 360 rows vs. Colbourn's tables) and CAN(6, k, 3) for k in {15, 19..21} (reducing row counts by 37 to 154 rows vs. live ca-tools), exhaustively verified across all 333,880,193 required t-tuples.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "covering arrays",
+    "combinatorial designs",
+    "covering array numbers",
+    "higher strength covering arrays",
+    "finite fields",
+    "affine invariance",
+    "combinatorial interaction testing"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-covering-arrays-can-wave2/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

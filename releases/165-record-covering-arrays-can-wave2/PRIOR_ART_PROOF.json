@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-13T11:30:55Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Live ca-tools catalogue (Smolen, table/ca_frame.csv, checked 2026-12-13): CAN(5,k,4) ≤ 3580/3820/3964/4060/4600/4775/4932/5080 for k=17,18,19,20,23,24,25,26 (Colbourn–Lanus restricted SCPHF constructions and Dec 6–8 2026 entries), and CAN(6,k,3) ≤ 2872/3961/4006/4200 for k=15,19,20,21 (A7-orbit entry of 2026-12-06 and CPHF 3-stage by Torres-Jimenez & Izquierdo-Marquez). Minimum over all k' ≥ k matches these values, so deleting columns from a larger array gives nothing better. The NIST IPOG-F tables are much weaker (for example 5214 at (5,17,4) and 3623 at (6,15,3)).",
+  "sources_checked": [
+    "https://raw.githubusercontent.com/chrispbsmolen/ca-tools/main/table/ca_frame.csv (live ca-tools catalogue, fetched 2026-12-13)",
+    "https://math.nist.gov/coveringarrays/ipof/tables/table.5.4.html (NIST IPOG-F CA(5,k,4))",
+    "https://math.nist.gov/coveringarrays/ipof/tables/table.6.3.html (NIST IPOG-F CA(6,k,3))",
+    "https://rdrr.io/cran/CAs/man/colbournBigFrame.html (Colbourn table snapshot in CAs R package)",
+    "https://doi.org/10.1155/2018/1860673 (Torres-Jimenez & Izquierdo-Marquez CPHF 3-stage)",
+    "https://arxiv.org/pdf/1711.10040 (New Covering Array Numbers)",
+    "https://arxiv.org/pdf/2510.13122 (strength-4 CAs from Mobius planes, 2025)",
+    "https://www.arxiv.org/pdf/1603.07809",
+    "https://par.nsf.gov/servlets/purl/10358880 (IPO-style CPHF algorithm)"
+  ]
+}

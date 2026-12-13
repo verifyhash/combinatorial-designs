@@ -1,0 +1,10 @@
+# VerifyHash — Constructive Covering Arrays, Covering Designs, MOLS & Weighing Matrix World Records
+
+Independently verified constructive mathematical & cryptographic releases by [VerifyHash](https://verifyhash.com).
+Each subdirectory under `releases/` is **100% self-contained and immutable**, carrying its own standalone verifier, `PRIOR_ART_PROOF.json`, `SHA256SUMS`, and independent Bitcoin mainnet OpenTimestamps (`SHA256SUMS.ots`) proof.
+
+## Releases
+
+| Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
+| :---: | :---: | :--- | :--- | :--- |
+| `v1.0.0` | `2026-12-13T11:30:55Z` | **New Upper Bounds for Higher-Strength Covering Arrays CAN(5, k, 4) and CAN(6, k, 3)** | [`10.5281/zenodo.25152369`](https://doi.org/10.5281/zenodo.25152369) | [`releases/165-record-covering-arrays-can-wave2/`](releases/165-record-covering-arrays-can-wave2/) |
