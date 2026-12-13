@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-13T13:17:57Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The strongest prior results are in the live ca-tools table (C. Smolen, commit 875c226d, 2026-12-13). For CAN(6,k,4) with k=13,16,17,18,19,20,21,22,23,24 the prior bounds are 11776, 15616, 16372, 16381, 19244, 20293, 20476, 21512, 22532 and 23431. The 16372 and 21512 entries are CITED to the 3-stage CPHF construction of Izquierdo-Marquez, Torres-Jimenez, Acevedo-Juarez and Avila-George (Inf. Sci. 2018). The 16381 entry is CITED to Torres-Jimenez and Izquierdo-Marquez (2018). The 20476 entry is CITED to the IPO-for-CPHF work of Wagner, Colbourn and Simos (2022). The remaining entries are VERIFIED aligned-CPHF arrays entered 2026-12-08. For CAN(5,k,5), the prior bound for k=20 is 11245, taken from the k=21 entry (Colbourn and Lanus, 4,4-restricted SCPHF). For k=28 and k=29 it is 14365, taken from the k=31 entry (Torres-Jimenez and Izquierdo-Marquez, restricted CPHF). I found no published array that ties or beats any of the 13 claimed sizes.",
+  "sources_checked": [
+    "https://raw.githubusercontent.com/chrispbsmolen/ca-tools/main/table/ca_frame.csv (live ca-tools table; latest commit 875c226d, 2026-12-13, fetched via GitHub API)",
+    "https://github.com/chrispbsmolen/ca-tools/blob/main/table/README.md",
+    "https://math.nist.gov/coveringarrays/ipof/tables/table.6.4.html (NIST IPOG-F CA(6,k,4))",
+    "https://math.nist.gov/coveringarrays/ipof/tables/table.5.5.html (NIST IPOG-F CA(5,k,5))",
+    "https://www.mdpi.com/2227-7390/12/12/1908 (Torres-Jimenez & Izquierdo-Marquez 2024, CPHF, v=7)",
+    "https://arxiv.org/pdf/2211.01209 (Upper bounds for covering arrays of higher index)",
+    "https://arxiv.org/pdf/1711.10040 (New Covering Array Numbers)",
+    "https://unpaywall.org/10.1007%2FS10623-011-9505-1 (Ji, Li, Yin, strength-5 CAs, DCC 2012)",
+    "https://rdrr.io/cran/CAs/man/CAs-package.html (CAs R package; Colbourn/Smolen tables)"
+  ]
+}
