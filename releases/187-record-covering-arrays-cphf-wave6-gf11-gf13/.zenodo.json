@@ -1,0 +1,29 @@
+{
+  "title": "New Strength-4 Covering Array Upper Bounds over GF(11) and GF(13) Beyond the Half-Ovoid Barrier",
+  "upload_type": "software",
+  "description": "Five explicit affine elliptic-quadric ovoid CPHF and AGL(1, F_q)-invariant covering arrays over GF(11) and GF(13) establishing 9 new CAN(4, k, v) upper bounds, led by exact CPHF(3; 87, 13, 4) giving CA(85657; 4, 87, 13) (-24,180 rows) and exact CPHF(3; 64, 11, 4) giving CA(43901; 4, 64, 11) (-11,990 rows) vs. live ca-tools and Colbourn tables.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.4.0",
+  "keywords": [
+    "covering arrays",
+    "covering perfect hash families",
+    "elliptic quadric",
+    "ovoid",
+    "finite geometry",
+    "combinatorial designs"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-covering-arrays-cphf-wave6-gf11-gf13/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

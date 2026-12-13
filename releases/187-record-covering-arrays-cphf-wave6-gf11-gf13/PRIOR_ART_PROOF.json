@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-13T22:01:47Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Colbourn's Covering Array Tables (Colbourn & Lanus 2018, 3,3-Restricted SCPHF RE): CAN(4,k,11) <= 55,891 for 52 <= k <= 80 and CAN(4,k,13) <= 109,837 for 63 <= k <= 94, read from the public mirror. Shokri-Moura-Stevens arXiv:2510.13122 gives CA(43921; 4, 61, 11) and CA(85681; 4, 85, 13), which stop at k = (q^2+1)/2; their recursive family gives N = 67,782 (k=122, q=11) and 133,874 (k=170, q=13), both worse than Colbourn at the claimed k. No source found ties or beats 43,901 (k=62..64), 54,901 (k=65), 55,451 (k=66,67) over 11 symbols or 85,657 (k=86,87), 108,589 (k=88) over 13 symbols.",
+  "sources_checked": [
+    "https://arxiv.org/abs/2510.13122 (Shokri, Moura, Stevens; v1 15 Oct 2025, v2 17 Jan 2026, v3 16 Oct 2026): CA(3q^4-2; 4, (q^2+1)/2, q) and recursive CA(5q^4-4q^3-q^2+2q; 4, q^2+1, q)",
+    "https://data2intelligence.de/ColbournTables/t4v11.html (mirror of Colbourn's tables, t=4, v=11): k<=51 N=43921; k<=80 N=55891 (3,3-Restricted SCPHF RE, Colbourn-Lanus); k<=99 N=58531",
+    "https://data2intelligence.de/ColbournTables/t4v13.html (mirror of Colbourn's tables, t=4, v=13): k<=62 N=85681; k<=94 N=109837 (3,3-Restricted SCPHF RE, Colbourn-Lanus); k<=124 N=114205",
+    "https://github.com/chrispbsmolen/ca-tools (repo exists; commit 81ed105733000989807347f9bb1352495bd80ddd dated 13 Dec 2026 confirmed; t=4 table rows and the CPHF_3_61_11_4 / CPHF_3_85_13_4 certificates could not be read)",
+    "https://github.com/ugroempi/CAs (index of Colbourn table mirrors)",
+    "https://www.public.asu.edu/~ccolbou/src/tabby/catable.html (now behind a login redirect; not readable)",
+    "https://dblp.dagstuhl.de/rec/journals/adam/ColbournL18.html (Colbourn & Lanus 2018, Art Discrete Appl. Math. 1 #P2.03)",
+    "https://www.mdpi.com/2227-7390/12/12/1908 (Torres-Jimenez & Izquierdo-Marquez 2024, CPHFs for q=7 only; not comparable)",
+    "https://www2.cms.math.ca/Events/winter25/abs/pdf/cdt-ks.pdf (Shokri CMS talk abstract, three k-caps in PG(3,q))",
+    "WebSearch restricted to eprint.iacr.org for covering arrays / CPHF strength 4 / ovoid: no relevant ePrint results (topic is combinatorial design, not circuits)"
+  ]
+}
