@@ -1,0 +1,29 @@
+{
+  "title": "New Strength-4 Covering Array Upper Bounds over GF(8) and GF(9) from Affine Elliptic-Quadric Ovoid CPHFs",
+  "upload_type": "software",
+  "description": "Five explicit affine elliptic-quadric ovoid CPHF and AGL(1, F_q)-invariant covering arrays over GF(8) and GF(9) establishing 7 new CAN(4, k, v) upper bounds, led by exact CPHF(3; 47, 9, 4) giving CA(19665; 4, 47, 9) (-5,112 rows vs. live ca-tools and Colbourn tables).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.3.0",
+  "keywords": [
+    "covering arrays",
+    "covering perfect hash families",
+    "elliptic quadric",
+    "ovoid",
+    "finite geometry",
+    "combinatorial designs"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-covering-arrays-cphf-wave5/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

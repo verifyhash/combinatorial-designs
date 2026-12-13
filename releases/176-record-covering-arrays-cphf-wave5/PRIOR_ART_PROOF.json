@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-13T16:38:33Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "For v=9 near k=47, the strongest published ovoid-type result I found is the half-ovoid CA(19681; 4, 41, 9) = 3q^4-2 (Shokri–Moura–Stevens arXiv:2510.13122; also tabulated in arXiv:1708.07828), which covers only k ≤ 41. The same paper's full-ovoid recursive CA(5q^4-4q^3-q^2+2q; 4, q^2+1, q) gives N = 29826 at k = 82 for q=9, which is larger than every bundle N. For k=47–49 (v=9) and k=43–46 (v=8), the best values the README cites are Colbourn & Lanus 2018 3,3-restricted SCPHF results: 24777 (v=9) and 15352 (v=8). I found no published 3-row CPHF(3; ≥47, 9, 4), and no CA beating 19665/24273 (v=9) or 15016/15128/15240 (v=8) at these k. The README cites a k=46 3-row ovoid CPHF to Hashimoto 2026 (Zenodo), which I could not retrieve online.",
+  "sources_checked": [
+    "https://arxiv.org/abs/2510.13122v2 (Shokri, Moura, Stevens: anti-cocircular truncated Möbius planes, CA(3q^4-2; 4, (q^2+1)/2, q) and CA(5q^4-4q^3-q^2+2q; 4, q^2+1, q))",
+    "https://arxiv.org/pdf/1708.07828 (Covering arrays from maximal sequences over finite fields: half-ovoid CA(19681; 4, 41, 9))",
+    "https://www.public.asu.edu/~ccolbou/src/tabby/catable.html (Colbourn CA tables; Cloudflare/ASU login wall, could not be read)",
+    "https://github.com/chrispbsmolen/ca-tools (confirmed as the repo of the caverify/cafast R packages via CRAN https://stat.ethz.ch/CRAN/web/packages/caverify/index.html)",
+    "https://www.mdpi.com/2227-7390/12/12/1908 (Torres-Jimenez & Izquierdo-Marquez, CPHF-based improvements for v=7)",
+    "https://par.nsf.gov/servlets/purl/10358880 (IPO-based CPHF generation, strength 3)",
+    "https://par.nsf.gov//servlets/purl/10573250 (Colbourn 2024, CPHFs of arbitrary index)",
+    "https://arxiv.org/pdf/2210.11961 (mutually orthogoval planes / CPHF link)",
+    "doi:10.5281/zenodo.24707785 (Hashimoto 2026; searched for it, not found online)"
+  ]
+}
