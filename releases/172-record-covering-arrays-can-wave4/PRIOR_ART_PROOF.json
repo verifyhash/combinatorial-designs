@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-13T14:08:23Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Live ca-tools table (chrispbsmolen/ca-tools table/ca_frame.csv, HEAD 7b343b60, 2026-12-13), which carries over the Colbourn table values: CAN(4,k,5) ≤ 2245 for k≤31, ≤ 2865 for 46≤k≤49 (Torres-Jimenez & Izquierdo-Marquez 2020, restricted CPHF), ≤ 2965 for 50≤k≤52 (Colbourn–Lanus 2018, 3,2-restricted SCPHF); CAN(6,17,5) ≤ 56245, CAN(6,18,5) ≤ 59365 (k≤20), CAN(6,22,5) ≤ 71865 (k≤24) (Torres-Jimenez & Izquierdo-Marquez 2020). All 12 new arrays are strictly smaller than these. No pending ca-tools submission, NIST IPOG-F table or 2025–2026 arXiv paper I found ties or beats them.",
+  "sources_checked": [
+    "https://github.com/chrispbsmolen/ca-tools (table/ca_frame.csv at HEAD 7b343b60, 2026-12-13; repo tree)",
+    "https://raw.githubusercontent.com/chrispbsmolen/ca-tools/main/table/ca_frame.csv",
+    "https://math.nist.gov/coveringarrays/ipof/tables/table.4.5.html",
+    "https://math.nist.gov/coveringarrays/ipof/tables/table.6.5.html",
+    "https://rdrr.io/cran/CAs/man/colbournBigFrame.html",
+    "https://arxiv.org/pdf/2510.13122",
+    "https://arxiv.org/pdf/2510.17596",
+    "https://www1.bht-berlin.de/FB_II/reports/Report-2026-001.pdf",
+    "https://www.mdpi.com/2227-7390/12/12/1908",
+    "Torres-Jimenez & Izquierdo-Marquez, AMC 369 (2020) 124826, https://doi.org/10.1016/j.amc.2019.124826",
+    "Colbourn & Lanus, ADAM 1(2) (2018) #P2.03, https://doi.org/10.26493/2590-9770.1220.3a1"
+  ]
+}

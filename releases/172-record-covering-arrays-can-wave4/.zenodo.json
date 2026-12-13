@@ -1,0 +1,31 @@
+{
+  "title": "New Upper Bounds for Quinary Covering Arrays CAN(4, k, 5) and CAN(6, k, 5)",
+  "upload_type": "software",
+  "description": "Twelve explicit AGL(1, F_5)-invariant quinary covering arrays with full constant-row multiplicity establishing 12 improved constructive upper bounds on CAN(4, k, 5) for k in {28, 29, 46..52} (reducing row counts by 20 to 100 rows vs. the live December 13, 2026 ca-tools catalogue and Colbourn's tables, and by 597 to 1,317 rows vs. the smallest archived explicit arrays) and CAN(6, k, 5) for k in {17, 18, 22} (reducing row counts by 960 to 2,080 rows vs. live ca-tools and Colbourn's tables, and by 180,200 to 194,720 rows vs. archived explicit arrays), exhaustively verified across all 2,613,738,750 required t-tuples.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.2.0",
+  "keywords": [
+    "covering arrays",
+    "combinatorial designs",
+    "covering array numbers",
+    "quinary covering arrays",
+    "higher strength covering arrays",
+    "finite fields",
+    "affine invariance",
+    "combinatorial interaction testing"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-covering-arrays-can-wave4/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

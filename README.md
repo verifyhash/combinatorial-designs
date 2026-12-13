@@ -7,5 +7,6 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.2.0` | `2026-12-13T14:08:23Z` | **New Upper Bounds for Quinary Covering Arrays CAN(4, k, 5) and CAN(6, k, 5)** | [`10.5281/zenodo.25156653`](https://doi.org/10.5281/zenodo.25156653) | [`releases/172-record-covering-arrays-can-wave4/`](releases/172-record-covering-arrays-can-wave4/) |
 | `v1.1.0` | `2026-12-13T13:17:57Z` | **New Upper Bounds for Higher-Strength Covering Arrays CAN(6, k, 4) and CAN(5, k, 5)** | [`10.5281/zenodo.25155423`](https://doi.org/10.5281/zenodo.25155423) | [`releases/169-record-covering-arrays-can-wave3/`](releases/169-record-covering-arrays-can-wave3/) |
 | `v1.0.0` | `2026-12-13T11:30:55Z` | **New Upper Bounds for Higher-Strength Covering Arrays CAN(5, k, 4) and CAN(6, k, 3)** | [`10.5281/zenodo.25152369`](https://doi.org/10.5281/zenodo.25152369) | [`releases/165-record-covering-arrays-can-wave2/`](releases/165-record-covering-arrays-can-wave2/) |
