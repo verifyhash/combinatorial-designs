@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-13T22:36:39Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "h(32) >= 74 for straight-line point sets: J. Rodrigo and M. D. López, 'An improvement of the lower bound on the maximum number of halving lines in planar sets with 32 points', Electronic Notes in Discrete Mathematics 68 (2018) 305-310 (https://oa.upm.es/57576/), with upper bound h(32) <= 79 from Ábrego et al., arXiv:1102.5065. The most recent paper by the same group (Axioms 15(10):771, 15 Oct 2026, https://www.mdpi.com/2075-1680/15/10/771) still cites the 2018 paper as the reference for n = 32 and gives no new 32-point value. No source with a 32-point lower bound of 75 or more was found.",
+  "sources_checked": [
+    "https://oeis.org/A076523 (cited in README; terms only to 26 points, no 32-point term — not re-fetched by me)",
+    "https://arxiv.org/pdf/1102.5065 (Ábrego et al., 'On <=k-edges, crossings, and halving lines of geometric drawings of K_n': 73 <= h(32) <= 79 — surfaced in search, table not re-read by me)",
+    "https://www.mdpi.com/2075-1680/15/10/771 (Rodrigo, Lantarón, López, 'The Maximum Number of Halving Lines for Finite Planar Sets—New Lower Bounds', Axioms 15(10):771, 15 Oct 2026 — fetched and read: improves n = 44, 72, 84, 96, 65, 73 only; for n = 32 it still cites the 2018 ENDM paper)",
+    "https://www.mdpi.com/2075-1680/14/1/62 (Rodrigo, López, Magistrali, Alonso, Axioms 14(1):62, 2025 — search summary: improves n = 35, 59, 95, 97; refers to the 2018 paper for h(32))",
+    "https://oa.upm.es/57576/ (Rodrigo & López, 'An improvement of the lower bound on the maximum number of halving lines in planar sets with 32 points', ENDM 68 (2018) 305-310 — search summary: h(32) >= 74, upper bound 79; direct fetch returned 403)",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0166218X21002249 and https://par.nsf.gov/servlets/purl/10196126 (Bereg & Haghpanah, 'New algorithms and bounds for halving pseudolines', DAM 319 (2022) — abstract only; Table 1 could not be retrieved, fetch timed out)",
+    "https://www.ist.tugraz.at/staff/aichholzer/research/rp/triangulations/crossing/ (Aichholzer rectilinear crossing number page — fetch timed out, not read)",
+    "site:eprint.iacr.org / site:github.com search for 'halving lines' 32 points 75/76/77 — no hits",
+    "Extended search for any 2025–2026 result with h(32) >= 75 — none found"
+  ]
+}

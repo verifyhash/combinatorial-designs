@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.5.0` | `2026-12-13T22:36:39Z` | **A set of 32 points in the plane with 77 halving lines** | [`10.5281/zenodo.25168218`](https://doi.org/10.5281/zenodo.25168218) | [`releases/190-halving-lines-32-points-77/`](releases/190-halving-lines-32-points-77/) |
 | `v1.4.0` | `2026-12-13T22:01:47Z` | **New Strength-4 Covering Array Upper Bounds over GF(11) and GF(13) Beyond the Half-Ovoid Barrier** | [`10.5281/zenodo.25167709`](https://doi.org/10.5281/zenodo.25167709) | [`releases/187-record-covering-arrays-cphf-wave6-gf11-gf13/`](releases/187-record-covering-arrays-cphf-wave6-gf11-gf13/) |
 | `v1.3.0` | `2026-12-13T16:38:33Z` | **New Strength-4 Covering Array Upper Bounds over GF(8) and GF(9) from Affine Elliptic-Quadric Ovoid CPHFs** | [`10.5281/zenodo.25160383`](https://doi.org/10.5281/zenodo.25160383) | [`releases/176-record-covering-arrays-cphf-wave5/`](releases/176-record-covering-arrays-cphf-wave5/) |
 | `v1.2.0` | `2026-12-13T14:08:23Z` | **New Upper Bounds for Quinary Covering Arrays CAN(4, k, 5) and CAN(6, k, 5)** | [`10.5281/zenodo.25156653`](https://doi.org/10.5281/zenodo.25156653) | [`releases/172-record-covering-arrays-can-wave4/`](releases/172-record-covering-arrays-can-wave4/) |

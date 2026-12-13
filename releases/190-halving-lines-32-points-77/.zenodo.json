@@ -1,0 +1,19 @@
+{
+  "title": "A set of 32 points in the plane with 77 halving lines",
+  "upload_type": "dataset",
+  "description": "An explicit set of 32 integer points in general position with 77 halving lines, above the best published lower bound 74 for the maximum number of halving lines of 32 points (upper bound 79), with an exact zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.5.0",
+  "license": "MIT",
+  "keywords": [
+    "halving lines",
+    "k-sets",
+    "point sets",
+    "discrete geometry",
+    "OEIS A076523"
+  ]
+}
