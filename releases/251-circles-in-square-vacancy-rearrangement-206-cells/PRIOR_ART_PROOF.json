@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-14T14:28:01Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Packomania csq table by E. Specht (https://www.packomania.com/csq/, radius.txt fetched live on 2026-12-14), together with its monotone closure max_{m>=n} r(m). Every live and prior value in the README and index.json matches the live file to 12 decimals, with 0 mismatches across 206 cells. The searches found no published packing that ties or beats any of the 206 new radii.",
+  "sources_checked": [
+    "https://www.packomania.com/csq/txt/radius.txt (live table, 3194 entries up to N=9996, fetched 2026-12-14 and compared against all 206 live_radius/prior_radius values)",
+    "https://packomania.com/",
+    "https://arxiv.org/abs/2605.04850 (Berthold, Kamp, Mexi, Pokutta, Pólik 2026)",
+    "https://arxiv.org/abs/2102.01537 (Amore & Morales, dense packings of congruent circles in a square, large N)",
+    "https://arxiv.org/abs/math/0405310 (Boll, Donovan, Graham, Lubachevsky)",
+    "https://arxiv.org/abs/2303.02650 (Zhou, He, Zheng, Li, circles in a circle)",
+    "https://link.springer.com/content/pdf/10.1007/PL00009306.pdf (Nurmela & Östergård 1997)"
+  ]
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Equal circles in a unit square: 206 Packomania table cells improved by vacancy insertion and local rearrangement (n = 789 to 9882)"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.18.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+doi: "10.5281/zenodo.25197367"

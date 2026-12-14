@@ -1,0 +1,29 @@
+{
+  "title": "Equal circles in a unit square: 206 Packomania table cells improved by vacancy insertion and local rearrangement (n = 789 to 9882)",
+  "upload_type": "software",
+  "description": "206 explicit packings of equal non-overlapping circles in the unit square [-1/2, 1/2]^2 (n = 789 to 9882) strictly exceeding both the live Packomania csq table (30-Nov-2026) and its monotone closure, certified in exact integer arithmetic at scale 10^12.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.18.0",
+  "keywords": [
+    "circle packing",
+    "unit square",
+    "Packomania",
+    "discrete geometry",
+    "computational geometry",
+    "exact verification"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/circles-in-square-vacancy-rearrangement-206-cells/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
