@@ -1,0 +1,32 @@
+{
+  "title": "New Strength-3 Composite-Alphabet Covering Array Records for v in {10, 12, 14, 20}",
+  "upload_type": "software",
+  "description": "8 explicit, exhaustively verified Pareto-frontier strength-3 covering arrays CA(N; 3, k, v) for composite alphabets v in {10, 12, 14, 20} strictly improving 20 upper bounds in Smolen's live 2026-12-14 covering array table (commit 6fdca7ea) and Colbourn's catalogue by -35 to -380 rows via two sharply 3-transitive PGL(2, q) orbits, bipartite residual binary cores, and constant-row reduction.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.20.0",
+  "keywords": [
+    "covering arrays",
+    "combinatorial designs",
+    "strength 3",
+    "composite alphabet",
+    "PGL(2",
+    "q)",
+    "projective linear group",
+    "combinatorial testing",
+    "explicit witness"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-t3-composite-covering-arrays-pgl-brca/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-14T16:54:26Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Smolen ca-tools live table (commit 6fdca7ea, 2026-12-14), source S7 two-orbit PGL(2,q) + binary-core construction, e.g. CA(2115;3,16,10) = 1440 + 15×45; CA(3762;3,20,12), CA(5915;3,20,14), CA(6097;3,24,14), CA(17860;3,32,20), CA(18240;3,38,20); plus Chateauneuf–Kreher (2002) doubling bounds CA(3828;3,22,12), CA(6006;3,22,14). The search turned up no public source that matches or beats the release's N values for any of the 20 claimed (k,v) cells.",
+  "sources_checked": [
+    "https://github.com/chrispbsmolen/ca-tools (live CA tables, S7 two-orbit PGL(2,q) source — referenced baseline; repo contents not directly fetchable)",
+    "https://stat.ethz.ch/CRAN/web/packages/caverify/index.html (Smolen caverify, links ca-tools)",
+    "https://doi.org/10.1023%2FA%3A1008379710317 (Chateauneuf, Colbourn, Kreher 1999, Covering arrays of strength three, DCC 16)",
+    "https://arxiv.org/pdf/1603.07809 (Sarkar & Colbourn, Upper bounds on the size of covering arrays — sharply transitive group orbit constructions)",
+    "https://arxiv.org/pdf/1509.03547v2 (Maity et al., PGL(2,q)-based strength-4 covering arrays)",
+    "https://arxiv.org/pdf/2610.15340 (Zhang, Three-point orbits of 2-transitive groups — no covering-array bounds found)",
+    "https://arxiv.org/html/2510.17596v1 (Determining CANs via balanced covering arrays, 2025 — small alphabets only)",
+    "https://math.nist.gov/coveringarrays/index.html (NIST covering array tables — no t=3, v in {10,12,14,20} entries beating these)",
+    "https://github.com/ugroempi/CAs (Grömping CAs package / Colbourn catalogue)"
+  ]
+}

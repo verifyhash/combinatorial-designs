@@ -1,0 +1,558 @@
+{
+  "schema": "verifyhash.covering_arrays.v1",
+  "baseline_snapshot": {
+    "source": "chrispbsmolen/ca-tools table/ca_table.csv (cross-checked with Colbourn colbourn_catalogue.csv)",
+    "commit": "6fdca7ea",
+    "date": "2026-12-14"
+  },
+  "frontier_array_count": 8,
+  "strict_record_count": 20,
+  "arrays": [
+    {
+      "id": "CA_2080_3_16_10",
+      "file": "arrays/CA_2080_3_16_10.txt",
+      "sha256": "3f8232dcadba6b1e456f50ad8e6ce34882d34d549a34591038daabdbc7b3a6ef",
+      "t": 3,
+      "v": 10,
+      "q": 9,
+      "k": 16,
+      "k1": 8,
+      "k2": 8,
+      "N": 2080,
+      "pgl_orbits": 2,
+      "pgl_rows": 1440,
+      "binary_half_orbits": 14,
+      "half_orbit_rows": 630,
+      "constant_rows": 10,
+      "live_best_N": 2115,
+      "delta_vs_live": -35,
+      "live_tier": "VERIFIED",
+      "live_source": "Two deterministic PGL(2,9) orbits on F_9 U {infty} (1440 rows, balanced L/R split) + binary C_const matrix (15x16) expanded over 45 oriented pairs of K_10",
+      "beaten_entries": [
+        {
+          "k": 16,
+          "live_N": 2115,
+          "delta": -35,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,9) orbits on F_9 U {infty} (1440 rows, balanced L/R split) + binary C_const matrix (15x16) expanded over 45 oriented pairs of K_10",
+          "live_source_k": 16,
+          "live_source_v": 10
+        }
+      ]
+    },
+    {
+      "id": "CA_3697_3_20_12",
+      "file": "arrays/CA_3697_3_20_12.txt",
+      "sha256": "61bd57a10c1be1a1ea4a93b597d05ab52135c3cc4a03f1e95b476cd924af37b0",
+      "t": 3,
+      "v": 12,
+      "q": 11,
+      "k": 20,
+      "k1": 10,
+      "k2": 10,
+      "N": 3697,
+      "pgl_orbits": 2,
+      "pgl_rows": 2640,
+      "binary_half_orbits": 16,
+      "half_orbit_rows": 1056,
+      "constant_rows": 1,
+      "live_best_N": 3762,
+      "delta_vs_live": -65,
+      "live_tier": "VERIFIED",
+      "live_source": "Two deterministic PGL(2,11) orbits on F_11 U {infty} (2640 rows, balanced L/R split) + binary C_const matrix (17x20) expanded over 66 oriented pairs of K_12",
+      "beaten_entries": [
+        {
+          "k": 20,
+          "live_N": 3762,
+          "delta": -65,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,11) orbits on F_11 U {infty} (2640 rows, balanced L/R split) + binary C_const matrix (17x20) expanded over 66 oriented pairs of K_12",
+          "live_source_k": 20,
+          "live_source_v": 12
+        }
+      ]
+    },
+    {
+      "id": "CA_3763_3_22_12",
+      "file": "arrays/CA_3763_3_22_12.txt",
+      "sha256": "b1a4ac69e7d60b5e491a798bbf7b95a359a8c40f96357547b56747cc4af6e3f1",
+      "t": 3,
+      "v": 12,
+      "q": 11,
+      "k": 22,
+      "k1": 11,
+      "k2": 11,
+      "N": 3763,
+      "pgl_orbits": 2,
+      "pgl_rows": 2640,
+      "binary_half_orbits": 17,
+      "half_orbit_rows": 1122,
+      "constant_rows": 1,
+      "live_best_N": 3828,
+      "delta_vs_live": -65,
+      "live_tier": "CITED",
+      "live_source": "Chateauneuf-Kreher doubling",
+      "beaten_entries": [
+        {
+          "k": 21,
+          "live_N": 3828,
+          "delta": -65,
+          "live_tier": "CITED",
+          "live_source": "Chateauneuf-Kreher doubling",
+          "live_source_k": 22,
+          "live_source_v": 12
+        },
+        {
+          "k": 22,
+          "live_N": 3828,
+          "delta": -65,
+          "live_tier": "CITED",
+          "live_source": "Chateauneuf-Kreher doubling",
+          "live_source_k": 22,
+          "live_source_v": 12
+        }
+      ]
+    },
+    {
+      "id": "CA_5825_3_20_14",
+      "file": "arrays/CA_5825_3_20_14.txt",
+      "sha256": "46b1231e35d963b6bd063ee815897e314c5f37d81188e9487df5bdab423bfe6c",
+      "t": 3,
+      "v": 14,
+      "q": 13,
+      "k": 20,
+      "k1": 10,
+      "k2": 10,
+      "N": 5825,
+      "pgl_orbits": 2,
+      "pgl_rows": 4368,
+      "binary_half_orbits": 16,
+      "half_orbit_rows": 1456,
+      "constant_rows": 1,
+      "live_best_N": 5915,
+      "delta_vs_live": -90,
+      "live_tier": "VERIFIED",
+      "live_source": "Two deterministic PGL(2,13) orbits on F_13 U {infty} (4368 rows, balanced L/R split) + binary C_const matrix (17x20) expanded over 91 oriented pairs of K_14",
+      "beaten_entries": [
+        {
+          "k": 20,
+          "live_N": 5915,
+          "delta": -90,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,13) orbits on F_13 U {infty} (4368 rows, balanced L/R split) + binary C_const matrix (17x20) expanded over 91 oriented pairs of K_14",
+          "live_source_k": 20,
+          "live_source_v": 14
+        }
+      ]
+    },
+    {
+      "id": "CA_5916_3_22_14",
+      "file": "arrays/CA_5916_3_22_14.txt",
+      "sha256": "637080a8cb2ebf8d1f50fa32a6f6c2da1bac38b3f556a10652f25ae8c9e3dad3",
+      "t": 3,
+      "v": 14,
+      "q": 13,
+      "k": 22,
+      "k1": 11,
+      "k2": 11,
+      "N": 5916,
+      "pgl_orbits": 2,
+      "pgl_rows": 4368,
+      "binary_half_orbits": 17,
+      "half_orbit_rows": 1547,
+      "constant_rows": 1,
+      "live_best_N": 6006,
+      "delta_vs_live": -90,
+      "live_tier": "CITED",
+      "live_source": "Chateauneuf-Kreher doubling",
+      "beaten_entries": [
+        {
+          "k": 21,
+          "live_N": 6006,
+          "delta": -90,
+          "live_tier": "CITED",
+          "live_source": "Chateauneuf-Kreher doubling",
+          "live_source_k": 22,
+          "live_source_v": 14
+        },
+        {
+          "k": 22,
+          "live_N": 6006,
+          "delta": -90,
+          "live_tier": "CITED",
+          "live_source": "Chateauneuf-Kreher doubling",
+          "live_source_k": 22,
+          "live_source_v": 14
+        }
+      ]
+    },
+    {
+      "id": "CA_6020_3_24_14",
+      "file": "arrays/CA_6020_3_24_14.txt",
+      "sha256": "87bdc1d756fb710e9523628d35a76fe5c43717522d49d604ed998aebf7d97bed",
+      "t": 3,
+      "v": 14,
+      "q": 13,
+      "k": 24,
+      "k1": 12,
+      "k2": 12,
+      "N": 6020,
+      "pgl_orbits": 2,
+      "pgl_rows": 4368,
+      "binary_half_orbits": 18,
+      "half_orbit_rows": 1638,
+      "constant_rows": 14,
+      "live_best_N": 6097,
+      "delta_vs_live": -77,
+      "live_tier": "VERIFIED",
+      "live_source": "Two deterministic PGL(2,13) orbits on F_13 U {infty} (4368 rows, balanced L/R split) + binary C_const matrix (19x24) expanded over 91 oriented pairs of K_14",
+      "beaten_entries": [
+        {
+          "k": 23,
+          "live_N": 6097,
+          "delta": -77,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,13) orbits on F_13 U {infty} (4368 rows, balanced L/R split) + binary C_const matrix (19x24) expanded over 91 oriented pairs of K_14",
+          "live_source_k": 24,
+          "live_source_v": 14
+        },
+        {
+          "k": 24,
+          "live_N": 6097,
+          "delta": -77,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,13) orbits on F_13 U {infty} (4368 rows, balanced L/R split) + binary C_const matrix (19x24) expanded over 91 oriented pairs of K_14",
+          "live_source_k": 24,
+          "live_source_v": 14
+        }
+      ]
+    },
+    {
+      "id": "CA_17480_3_32_20",
+      "file": "arrays/CA_17480_3_32_20.txt",
+      "sha256": "165e78fbebb544ce077055325668e5b8e060960b8f89f6ec9470d3736fbdf0a3",
+      "t": 3,
+      "v": 20,
+      "q": 19,
+      "k": 32,
+      "k1": 16,
+      "k2": 16,
+      "N": 17480,
+      "pgl_orbits": 2,
+      "pgl_rows": 13680,
+      "binary_half_orbits": 20,
+      "half_orbit_rows": 3800,
+      "constant_rows": 0,
+      "live_best_N": 17860,
+      "delta_vs_live": -380,
+      "live_tier": "VERIFIED",
+      "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (22x32) expanded over 190 oriented pairs of K_20",
+      "beaten_entries": [
+        {
+          "k": 28,
+          "live_N": 17670,
+          "delta": -190,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (21x29) expanded over 190 oriented pairs of K_20",
+          "live_source_k": 29,
+          "live_source_v": 20
+        },
+        {
+          "k": 29,
+          "live_N": 17670,
+          "delta": -190,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (21x29) expanded over 190 oriented pairs of K_20",
+          "live_source_k": 29,
+          "live_source_v": 20
+        },
+        {
+          "k": 30,
+          "live_N": 17860,
+          "delta": -380,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (22x32) expanded over 190 oriented pairs of K_20",
+          "live_source_k": 32,
+          "live_source_v": 20
+        },
+        {
+          "k": 31,
+          "live_N": 17860,
+          "delta": -380,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (22x32) expanded over 190 oriented pairs of K_20",
+          "live_source_k": 32,
+          "live_source_v": 20
+        },
+        {
+          "k": 32,
+          "live_N": 17860,
+          "delta": -380,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (22x32) expanded over 190 oriented pairs of K_20",
+          "live_source_k": 32,
+          "live_source_v": 20
+        }
+      ]
+    },
+    {
+      "id": "CA_17880_3_38_20",
+      "file": "arrays/CA_17880_3_38_20.txt",
+      "sha256": "ca4d0f2298ebc0b1adc8c33cfbb3148bff8f3e6fa32fc41389f522ca5ffa43df",
+      "t": 3,
+      "v": 20,
+      "q": 19,
+      "k": 38,
+      "k1": 19,
+      "k2": 19,
+      "N": 17880,
+      "pgl_orbits": 2,
+      "pgl_rows": 13680,
+      "binary_half_orbits": 22,
+      "half_orbit_rows": 4180,
+      "constant_rows": 20,
+      "live_best_N": 18240,
+      "delta_vs_live": -360,
+      "live_tier": "VERIFIED",
+      "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (24x38) expanded over 190 oriented pairs of K_20",
+      "beaten_entries": [
+        {
+          "k": 33,
+          "live_N": 18050,
+          "delta": -170,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (23x34) expanded over 190 oriented pairs of K_20",
+          "live_source_k": 34,
+          "live_source_v": 20
+        },
+        {
+          "k": 34,
+          "live_N": 18050,
+          "delta": -170,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (23x34) expanded over 190 oriented pairs of K_20",
+          "live_source_k": 34,
+          "live_source_v": 20
+        },
+        {
+          "k": 35,
+          "live_N": 18070,
+          "delta": -190,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_plain matrix (23x35) expanded over 190 oriented pairs of K_20 + 20 constant rows",
+          "live_source_k": 35,
+          "live_source_v": 20
+        },
+        {
+          "k": 36,
+          "live_N": 18240,
+          "delta": -360,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (24x38) expanded over 190 oriented pairs of K_20",
+          "live_source_k": 38,
+          "live_source_v": 20
+        },
+        {
+          "k": 37,
+          "live_N": 18240,
+          "delta": -360,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (24x38) expanded over 190 oriented pairs of K_20",
+          "live_source_k": 38,
+          "live_source_v": 20
+        },
+        {
+          "k": 38,
+          "live_N": 18240,
+          "delta": -360,
+          "live_tier": "VERIFIED",
+          "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (24x38) expanded over 190 oriented pairs of K_20",
+          "live_source_k": 38,
+          "live_source_v": 20
+        }
+      ]
+    }
+  ],
+  "all_beaten_records": [
+    {
+      "v": 10,
+      "k": 16,
+      "live_N": 2115,
+      "new_N": 2080,
+      "delta": -35,
+      "witness_array": "CA_2080_3_16_10",
+      "live_source": "Two deterministic PGL(2,9) orbits on F_9 U {infty} (1440 rows, balanced L/R split) + binary C_const matrix (15x16) expanded over 45 oriented pairs of K_10"
+    },
+    {
+      "v": 12,
+      "k": 20,
+      "live_N": 3762,
+      "new_N": 3697,
+      "delta": -65,
+      "witness_array": "CA_3697_3_20_12",
+      "live_source": "Two deterministic PGL(2,11) orbits on F_11 U {infty} (2640 rows, balanced L/R split) + binary C_const matrix (17x20) expanded over 66 oriented pairs of K_12"
+    },
+    {
+      "v": 12,
+      "k": 21,
+      "live_N": 3828,
+      "new_N": 3763,
+      "delta": -65,
+      "witness_array": "CA_3763_3_22_12",
+      "live_source": "Chateauneuf-Kreher doubling"
+    },
+    {
+      "v": 12,
+      "k": 22,
+      "live_N": 3828,
+      "new_N": 3763,
+      "delta": -65,
+      "witness_array": "CA_3763_3_22_12",
+      "live_source": "Chateauneuf-Kreher doubling"
+    },
+    {
+      "v": 14,
+      "k": 20,
+      "live_N": 5915,
+      "new_N": 5825,
+      "delta": -90,
+      "witness_array": "CA_5825_3_20_14",
+      "live_source": "Two deterministic PGL(2,13) orbits on F_13 U {infty} (4368 rows, balanced L/R split) + binary C_const matrix (17x20) expanded over 91 oriented pairs of K_14"
+    },
+    {
+      "v": 14,
+      "k": 21,
+      "live_N": 6006,
+      "new_N": 5916,
+      "delta": -90,
+      "witness_array": "CA_5916_3_22_14",
+      "live_source": "Chateauneuf-Kreher doubling"
+    },
+    {
+      "v": 14,
+      "k": 22,
+      "live_N": 6006,
+      "new_N": 5916,
+      "delta": -90,
+      "witness_array": "CA_5916_3_22_14",
+      "live_source": "Chateauneuf-Kreher doubling"
+    },
+    {
+      "v": 14,
+      "k": 23,
+      "live_N": 6097,
+      "new_N": 6020,
+      "delta": -77,
+      "witness_array": "CA_6020_3_24_14",
+      "live_source": "Two deterministic PGL(2,13) orbits on F_13 U {infty} (4368 rows, balanced L/R split) + binary C_const matrix (19x24) expanded over 91 oriented pairs of K_14"
+    },
+    {
+      "v": 14,
+      "k": 24,
+      "live_N": 6097,
+      "new_N": 6020,
+      "delta": -77,
+      "witness_array": "CA_6020_3_24_14",
+      "live_source": "Two deterministic PGL(2,13) orbits on F_13 U {infty} (4368 rows, balanced L/R split) + binary C_const matrix (19x24) expanded over 91 oriented pairs of K_14"
+    },
+    {
+      "v": 20,
+      "k": 28,
+      "live_N": 17670,
+      "new_N": 17480,
+      "delta": -190,
+      "witness_array": "CA_17480_3_32_20",
+      "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (21x29) expanded over 190 oriented pairs of K_20"
+    },
+    {
+      "v": 20,
+      "k": 29,
+      "live_N": 17670,
+      "new_N": 17480,
+      "delta": -190,
+      "witness_array": "CA_17480_3_32_20",
+      "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (21x29) expanded over 190 oriented pairs of K_20"
+    },
+    {
+      "v": 20,
+      "k": 30,
+      "live_N": 17860,
+      "new_N": 17480,
+      "delta": -380,
+      "witness_array": "CA_17480_3_32_20",
+      "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (22x32) expanded over 190 oriented pairs of K_20"
+    },
+    {
+      "v": 20,
+      "k": 31,
+      "live_N": 17860,
+      "new_N": 17480,
+      "delta": -380,
+      "witness_array": "CA_17480_3_32_20",
+      "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (22x32) expanded over 190 oriented pairs of K_20"
+    },
+    {
+      "v": 20,
+      "k": 32,
+      "live_N": 17860,
+      "new_N": 17480,
+      "delta": -380,
+      "witness_array": "CA_17480_3_32_20",
+      "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (22x32) expanded over 190 oriented pairs of K_20"
+    },
+    {
+      "v": 20,
+      "k": 33,
+      "live_N": 18050,
+      "new_N": 17880,
+      "delta": -170,
+      "witness_array": "CA_17880_3_38_20",
+      "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (23x34) expanded over 190 oriented pairs of K_20"
+    },
+    {
+      "v": 20,
+      "k": 34,
+      "live_N": 18050,
+      "new_N": 17880,
+      "delta": -170,
+      "witness_array": "CA_17880_3_38_20",
+      "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (23x34) expanded over 190 oriented pairs of K_20"
+    },
+    {
+      "v": 20,
+      "k": 35,
+      "live_N": 18070,
+      "new_N": 17880,
+      "delta": -190,
+      "witness_array": "CA_17880_3_38_20",
+      "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_plain matrix (23x35) expanded over 190 oriented pairs of K_20 + 20 constant rows"
+    },
+    {
+      "v": 20,
+      "k": 36,
+      "live_N": 18240,
+      "new_N": 17880,
+      "delta": -360,
+      "witness_array": "CA_17880_3_38_20",
+      "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (24x38) expanded over 190 oriented pairs of K_20"
+    },
+    {
+      "v": 20,
+      "k": 37,
+      "live_N": 18240,
+      "new_N": 17880,
+      "delta": -360,
+      "witness_array": "CA_17880_3_38_20",
+      "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (24x38) expanded over 190 oriented pairs of K_20"
+    },
+    {
+      "v": 20,
+      "k": 38,
+      "live_N": 18240,
+      "new_N": 17880,
+      "delta": -360,
+      "witness_array": "CA_17880_3_38_20",
+      "live_source": "Two deterministic PGL(2,19) orbits on F_19 U {infty} (13680 rows, balanced L/R split) + binary C_const matrix (24x38) expanded over 190 oriented pairs of K_20"
+    }
+  ]
+}

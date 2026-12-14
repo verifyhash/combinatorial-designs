@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.20.0` | `2026-12-14T16:54:26Z` | **New Strength-3 Composite-Alphabet Covering Array Records for v in {10, 12, 14, 20}** | [`10.5281/zenodo.25203158`](https://doi.org/10.5281/zenodo.25203158) | [`releases/258-record-t3-composite-covering-arrays-pgl-brca/`](releases/258-record-t3-composite-covering-arrays-pgl-brca/) |
 | `v1.19.0` | `2026-12-14T16:22:43Z` | **Equal circles in a unit circular quadrant: 5 improved Packomania ccq packings (n = 245 to 413)** | [`10.5281/zenodo.25202168`](https://doi.org/10.5281/zenodo.25202168) | [`releases/256-circles-in-circular-quadrant-5-cells/`](releases/256-circles-in-circular-quadrant-5-cells/) |
 | `v1.18.0` | `2026-12-14T14:28:01Z` | **Equal circles in a unit square: 206 Packomania table cells improved by vacancy insertion and local rearrangement (n = 789 to 9882)** | [`10.5281/zenodo.25197367`](https://doi.org/10.5281/zenodo.25197367) | [`releases/251-circles-in-square-vacancy-rearrangement-206-cells/`](releases/251-circles-in-square-vacancy-rearrangement-206-cells/) |
 | `v1.17.0` | `2026-12-14T13:56:19Z` | **Equal circles in a circle: 3 table cells improved by local re-arrangement around a vacant site (n = 2476, 2578, 2580)** | [`10.5281/zenodo.25195912`](https://doi.org/10.5281/zenodo.25195912) | [`releases/247-circles-in-circle-patch-rejam-3-cells/`](releases/247-circles-in-circle-patch-rejam-3-cells/) |
