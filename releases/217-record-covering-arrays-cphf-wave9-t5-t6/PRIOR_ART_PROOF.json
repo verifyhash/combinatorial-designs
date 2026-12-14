@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-14T11:46:01Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Colbourn Covering Array Tables (Nov 2024 mirror, data2intelligence.de): CAN(6,20..22,8) ≤ 983032 and CAN(6,19,8) ≤ 786430 (Colbourn & Lanus 2018 restricted SCPHF; Wagner-Colbourn-Simos CPHF IPO 3); CAN(5,31..38,11) ≤ 614911 (Colbourn & Lanus 2018), with CAN(5,30,11) ≤ 483151 and CAN(5,29,11) ≤ 483131; CAN(6,20,7) ≤ 436975 (Colbourn & Lanus 5,5-restricted SCPHF at k=20; README cites the same value via Torres-Jimenez & Izquierdo-Marquez 2024 at k=21). Every new value (483131, 604571, 608201, 431221, 786416, 964104) is strictly below these.",
+  "sources_checked": [
+    "https://www.data2intelligence.de/ColbournTables/t6v8.html (Colbourn tables mirror, Nov 2024 status): k=19 786430 (CPHF IPO 3, WCS); k=20..22 983032 (5,5-Restricted SCPHF RE, Colbourn-Lanus)",
+    "https://www.data2intelligence.de/ColbournTables/t5v11.html: k=29 483131 (SCPHF Random Extension, CLS); k=30 483151 (CPHF IPO 3, WCS); no rows k=31..37; k=38 614911 (4,4-Restricted SCPHF RE, CL)",
+    "https://www.data2intelligence.de/ColbournTables/t6v7.html: k=20 436975 (5,5-Restricted SCPHF RE, CL); k=21 453775",
+    "https://github.com/ugroempi/CAs/blob/main/ColbournTables.md",
+    "https://www.mdpi.com/2227-7390/12/12/1908 (Torres-Jimenez & Izquierdo-Marquez 2024, New upper bounds for covering arrays of order seven)",
+    "https://www1.bht-berlin.de/FB_II/reports/Report-2026-001.pdf (Groemping 2026, Implementing uniform covering arrays based on the Colbourn tables): no competing entries",
+    "https://par.nsf.gov/servlets/purl/10358880 (Wagner-Colbourn-Simos, CPHF constructions)",
+    "https://arxiv.org/pdf/1711.10040 (New Covering Array Numbers)",
+    "https://keep.lib.asu.edu/system/files/c7/220288/Dougherty_asu_0010E_19361.pdf"
+  ]
+}
