@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.10.0` | `2026-12-14T02:49:19Z` | **New Strength-4 Covering Array Upper Bounds over GF(16), GF(17), and GF(19) Beyond the Half-Ovoid Barrier** | [`10.5281/zenodo.25174263`](https://doi.org/10.5281/zenodo.25174263) | [`releases/208-record-covering-arrays-cphf-wave7-gf16-gf17-gf19/`](releases/208-record-covering-arrays-cphf-wave7-gf16-gf17-gf19/) |
 | `v1.9.0` | `2026-12-14T01:02:00Z` | **Point set with few convex 5-holes: 20 points with 31** | [`10.5281/zenodo.25171782`](https://doi.org/10.5281/zenodo.25171782) | [`releases/199-convex-5-holes-20-points-31/`](releases/199-convex-5-holes-20-points-31/) |
 | `v1.8.0` | `2026-12-14T00:53:48Z` | **Point set with few convex 5-holes: 18 points with 20** | [`10.5281/zenodo.25171523`](https://doi.org/10.5281/zenodo.25171523) | [`releases/198-convex-5-holes-18-points-20/`](releases/198-convex-5-holes-18-points-20/) |
 | `v1.7.0` | `2026-12-14T00:44:06Z` | **Point set with few convex 5-holes: 19 points with 24** | [`10.5281/zenodo.25170897`](https://doi.org/10.5281/zenodo.25170897) | [`releases/197-convex-5-holes-19-points-24/`](releases/197-convex-5-holes-19-points-24/) |
