@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Point sets with few convex 5-holes: 19 points with 25 and 20 points with 32"
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.6.0"
+doi: "10.5281/zenodo.25170595"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+license: MIT
+date-released: "2026-12-14"

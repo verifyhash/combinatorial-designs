@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-14T00:36:52Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "h5(19) <= 26 and h5(20) <= 33, from Table 1 of Aichholzer et al., 'A superlinear lower bound on the number of 5-holes' (arXiv:1703.05253; SoCG 2017 / JCTA 2020). The same values are reproduced unchanged as state of the art in arXiv:2603.18484 (March 2026). OEIS A276096 has no terms beyond n=16. No source found with fewer than 26 (n=19) or 33 (n=20).",
+  "sources_checked": [
+    "https://arxiv.org/abs/1703.05253 (Aichholzer, Balko, Hackl, Kynčl, Parada, Scheucher, Valtr, Vogtenhuber, 'A superlinear lower bound on the number of 5-holes'; Table 1 read via https://arxiv.org/html/1703.05253v3: h5(17..20) <= 16, 21, 26, 33)",
+    "https://oeis.org/A276096 (terms 0,0,0,0,0,0,0,0,0,1,2,3,3,6,9,11 for n=1..16; no terms for n>=17)",
+    "https://arxiv.org/abs/2603.18484 (Astudillo-Marbán, Solé-Pi, 'There are many 5-holes', March 2026; its Table 1 still lists <=16, <=21, <=26, <=33 for n=17..20)",
+    "https://page.math.tu-berlin.de/~scheuch/supplemental/ES/smallvalues (Scheucher small-values page; search snippet only, shows upper bounds 26 and 33 for n=19, 20; the /suppl/ URL variant returned 404 on direct fetch)",
+    "https://arxiv.org/abs/1807.10848 (Scheucher, 'Two disjoint 5-holes in point sets'; different quantity h(5,5), not comparable)",
+    "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SoCG.2017.8 (SoCG 2017 version of the superlinear lower bound paper)",
+    "Searches of eprint.iacr.org, cryptographic venues and circuit benchmark repos are not applicable: this is a discrete-geometry point-set dataset, not a circuit; no .slp files or circuits/index.json exist in the bundle"
+  ]
+}

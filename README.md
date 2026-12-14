@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.6.0` | `2026-12-14T00:36:52Z` | **Point sets with few convex 5-holes: 19 points with 25 and 20 points with 32** | [`10.5281/zenodo.25170595`](https://doi.org/10.5281/zenodo.25170595) | [`releases/196-convex-5-holes-19-points-25-20-points-32/`](releases/196-convex-5-holes-19-points-25-20-points-32/) |
 | `v1.5.0` | `2026-12-13T22:36:39Z` | **A set of 32 points in the plane with 77 halving lines** | [`10.5281/zenodo.25168218`](https://doi.org/10.5281/zenodo.25168218) | [`releases/190-halving-lines-32-points-77/`](releases/190-halving-lines-32-points-77/) |
 | `v1.4.0` | `2026-12-13T22:01:47Z` | **New Strength-4 Covering Array Upper Bounds over GF(11) and GF(13) Beyond the Half-Ovoid Barrier** | [`10.5281/zenodo.25167709`](https://doi.org/10.5281/zenodo.25167709) | [`releases/187-record-covering-arrays-cphf-wave6-gf11-gf13/`](releases/187-record-covering-arrays-cphf-wave6-gf11-gf13/) |
 | `v1.3.0` | `2026-12-13T16:38:33Z` | **New Strength-4 Covering Array Upper Bounds over GF(8) and GF(9) from Affine Elliptic-Quadric Ovoid CPHFs** | [`10.5281/zenodo.25160383`](https://doi.org/10.5281/zenodo.25160383) | [`releases/176-record-covering-arrays-cphf-wave5/`](releases/176-record-covering-arrays-cphf-wave5/) |

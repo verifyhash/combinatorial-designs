@@ -1,0 +1,19 @@
+{
+  "title": "Point sets with few convex 5-holes: 19 points with 25 and 20 points with 32",
+  "upload_type": "dataset",
+  "description": "Explicit integer point sets in general position with 19 points spanning 25 convex 5-holes and 20 points spanning 32 convex 5-holes, below the published upper bounds 26 and 33 on the minimum number h5(n) of convex 5-holes (OEIS A276096; arXiv:1703.05253, Table 1), with an exact zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.6.0",
+  "license": "MIT",
+  "keywords": [
+    "convex 5-holes",
+    "empty convex pentagons",
+    "point sets",
+    "discrete geometry",
+    "OEIS A276096"
+  ]
+}
