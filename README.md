@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.27.0` | `2026-12-14T22:15:55Z` | **A point set of 17 points with 1,337,837 crossing-free matchings** | [`10.5281/zenodo.25213763`](https://doi.org/10.5281/zenodo.25213763) | [`releases/267-crossing-free-matchings-17-points-1337837/`](releases/267-crossing-free-matchings-17-points-1337837/) |
 | `v1.26.0` | `2026-12-14T22:13:25Z` | **Explicit Binary 3-Deletion-Correcting Codes of Lengths 16 and 18 (L_2(16,3) >= 44, L_2(18,3) >= 85)** | [`10.5281/zenodo.25213686`](https://doi.org/10.5281/zenodo.25213686) | [`releases/272-record-binary-3-deletion-codes-n16-n18/`](releases/272-record-binary-3-deletion-codes-n16-n18/) |
 | `v1.25.0` | `2026-12-14T22:10:22Z` | **Eighteen New World-Record Z_4-Linear Ring Codes (Free and Non-Free Types 4^{k_1} 2^{k_2})** | [`10.5281/zenodo.25213609`](https://doi.org/10.5281/zenodo.25213609) | [`releases/269-record-z4-linear-ring-codes-lee-distance/`](releases/269-record-z4-linear-ring-codes-lee-distance/) |
 | `v1.24.0` | `2026-12-14T21:18:22Z` | **Point sets of 24 and 25 points with many crossing-free matchings** | [`10.5281/zenodo.25212408`](https://doi.org/10.5281/zenodo.25212408) | [`releases/271-crossing-free-matchings-24-25-points/`](releases/271-crossing-free-matchings-24-25-points/) |

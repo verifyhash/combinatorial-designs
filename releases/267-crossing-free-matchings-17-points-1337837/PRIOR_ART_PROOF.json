@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-14T22:15:55Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "No published exact value or explicit witness for n=17 exists. OEIS A063550 lists only n<=10 (from the Aichholzer–Aurenhammer–Krasser order-type database). The best comparable published constructions are asymptotic only: the García–Noy–Tejel double chain (Theta*(3^n); at n=17 the canonical (8,9) double chain gives 674,733, which I reproduced independently) and Asinowski–Rote's double zig-zag and double r-chains (Theta*(3.0532^n) and Theta*(3.0930^n), CGTA 2018, arXiv:1502.04925). None of these papers gives an exact count at n=17.",
+  "sources_checked": [
+    "https://oeis.org/A063550 (exact terms only for n<=10: 1,1,3,3,14,12,79,56,497,311)",
+    "https://arxiv.org/abs/1502.04925 (Asinowski & Rote, Point sets with many non-crossing perfect matchings, CGTA 68 (2018) 7-33; asymptotic double zig-zag 3.0532^n, double 8-chain 3.0930^n; no exact n=17 witness)",
+    "https://page.mi.fu-berlin.de/rote/Papers/abstract/Point+sets+with+many+non-crossing+matchings.html",
+    "https://link.springer.com/article/10.1007/s00453-023-01147-7 (Aichholzer et al., Perfect matchings with crossings, Algorithmica 2024; small-n tables only up to n=10)",
+    "https://arxiv.org/pdf/1701.05909 (refinement of Sharir-Welzl upper bound)",
+    "https://arxiv.org/pdf/1902.09841 (Huemer-Pilz-Silveira, generalized double zig-zag chains, crossing-free graphs)",
+    "https://publications.ist.tugraz.at/abstracts/aak-eotsp-01/index.html (AAK order type database)"
+  ]
+}
