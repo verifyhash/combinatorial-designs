@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-14T01:02:00Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "h5(20) <= 33: Aichholzer et al., 'A superlinear lower bound on the number of 5-holes', SoCG 2017 / arXiv:1703.05253, Table 1. The same bound is repeated in arXiv:2603.18484 (2026). No public source found states a 20-point set with 31 or fewer convex 5-holes. OEIS A276096 gives no term for n >= 17.",
+  "sources_checked": [
+    "https://oeis.org/A276096 (terms through n=16; no terms for n>=17)",
+    "https://arxiv.org/abs/1703.05253 (Aichholzer, Balko, Hackl, Kynčl, Parada, Scheucher, Valtr, Vogtenhuber, 'A superlinear lower bound on the number of 5-holes', Table 1: h5(20) <= 33)",
+    "https://arxiv.org/abs/2603.18484 ('There are many 5-holes', 2026; reproduces the same small-n table, h5(20) <= 33)",
+    "https://arxiv.org/pdf/1807.10848 (Scheucher, 'Two disjoint 5-holes in point sets')",
+    "https://arxiv.org/abs/1111.5656 (Aichholzer, Hackl, Vogtenhuber, 'On 5-gons and 5-holes')",
+    "https://page.math.tu-berlin.de/~scheuch/supplemental/5holes/smallvalues/ (Scheucher's example sets for n<=40; returned HTTP 404 on every fetch attempt, so its n=20 entry could not be read)",
+    "https://scheucher.dev/files/theses/dissertation_2020.pdf (listed in search results only)"
+  ]
+}
