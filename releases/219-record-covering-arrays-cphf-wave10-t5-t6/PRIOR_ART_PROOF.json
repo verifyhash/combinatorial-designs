@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-14T05:23:52Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Colbourn tables (mirror https://www.data2intelligence.de/ColbournTables/), t=5, v=13: CAN(5,33,13) ≤ 1,113,877 (CPHF IPO 3, Wagner–Colbourn–Simos 2022), and for k=34..44 the best is 1,428,037 (4,4-Restricted SCPHF RE, Colbourn & Lanus 2018). t=6, v=9: CAN(6,20,9) ≤ 1,594,305 (SCPHF Random Extension, CLS); CAN(6,21,9) ≤ 1,594,321 (CPHF IPO 3, WCS 2022); CAN(6,22..23,9) ≤ 2,007,657 (5,5-Restricted SCPHF RE, Colbourn & Lanus 2018). No table entry ties or beats any of the 7 new bounds.",
+  "sources_checked": [
+    "https://www.data2intelligence.de/ColbournTables/t5v13.html (Colbourn tables mirror, t=5 v=13: k=33 N=1113877 CPHF IPO 3 (WCS); k=44 N=1428037 4,4-Restricted SCPHF RE (CL); nothing at k>=34 with N<=1113853)",
+    "https://www.data2intelligence.de/ColbournTables/t6v9.html (Colbourn tables mirror, t=6 v=9: k=20 N=1594305; k=21 N=1594321 CPHF IPO 3 (WCS); k=23 N=2007657 5,5-Restricted SCPHF RE (CL))",
+    "https://par.nsf.gov/servlets/purl/10358880 (Wagner, Colbourn, Simos, In-Parameter-Order strategies for CPHFs, AMC 421 (2022) 126952)",
+    "https://par.nsf.gov//servlets/purl/10573250 (Colbourn 2024, CPHFs and covering arrays of higher index)",
+    "https://keep.lib.asu.edu/system/files/c7/211636/Lanus_asu_0010E_18802.pdf (Lanus dissertation: Sherwood CPHFs and affine composition)",
+    "https://keep.lib.asu.edu/system/files/c7/220288/Dougherty_asu_0010E_19361.pdf (Dougherty dissertation on hash families)",
+    "https://math.nist.gov/coveringarrays/ (NIST covering array tables)",
+    "https://github.com/chrispbsmolen/ca-tools",
+    "https://github.com/ugroempi/CAs/blob/main/ColbournTables.md"
+  ]
+}
