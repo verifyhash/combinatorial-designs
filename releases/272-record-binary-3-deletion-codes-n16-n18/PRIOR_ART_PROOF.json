@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T22:13:25Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Weindel & Heckel, arXiv:2504.00613v2 (2026), Table 2: the best published binary 3-deletion code sizes are 42 at n=16 (OnlineMIS baseline; Rosin CPro1, arXiv:2505.23881, also reports 42) and 81 at n=18 (their FunSearch s∈{1,2} function). The LP upper bounds are 99 and 273. I found no published code with ≥43 at n=16 or ≥82 at n=18.",
+  "sources_checked": [
+    "https://arxiv.org/html/2504.00613 (Weindel & Heckel, LLM-Guided Search for Deletion-Correcting Codes, v2 Jun 2026, Table 2)",
+    "https://arxiv.org/abs/2505.23881 (Rosin, CPro1, May 2025)",
+    "https://arxiv.org/abs/2602.08952 (Pandav & Bhat, Clique-Based Deletion-Correcting Codes via Penalty-Guided Clique Search, 2026; d=3 only up to n=11)",
+    "https://arxiv.org/pdf/1211.3128 (Kulkarni & Kiyavash, Non-asymptotic Upper Bounds for Deletion Correcting Codes)",
+    "https://www.researchgate.net/publication/3080575_On_multiple_insertiondeletion_correcting_codes (Helberg & Ferreira 2002)",
+    "https://arxiv.org/pdf/2606.01245 (Bounds on Multiple b-Burst Deletion-Correcting Codes; not comparable)",
+    "https://www.sota2.com/research/sota/binary-deletion-correcting-code-construction-on-binary-3-deletion-correcting-codes (3-deletion leaderboard n=6..18)",
+    "https://arxiv.org/abs/2610.11609 (Ota/Osa/Harada, Hamming-metric codes; not comparable)"
+  ]
+}

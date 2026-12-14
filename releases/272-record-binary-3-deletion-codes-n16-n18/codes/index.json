@@ -1,0 +1,91 @@
+{
+  "codes": [
+    {
+      "file": "L2_16_3_M44.txt",
+      "n": 16,
+      "q": 2,
+      "s": 3,
+      "cardinality": 44,
+      "prev_best_lower_bound": 42,
+      "gain_over_prev_best": 2,
+      "lp_upper_bound": 99,
+      "total_covered_subsequences": 2270,
+      "ambient_subsequences": 8192,
+      "min_ball_size": 1,
+      "max_ball_size": 186,
+      "complement_closed": true,
+      "reversal_closed": true,
+      "weight_distribution": {
+        "0": 1,
+        "4": 6,
+        "5": 2,
+        "6": 1,
+        "7": 6,
+        "8": 12,
+        "9": 6,
+        "10": 1,
+        "11": 2,
+        "12": 6,
+        "16": 1
+      },
+      "run_distribution": {
+        "1": 2,
+        "2": 6,
+        "3": 6,
+        "4": 4,
+        "5": 4,
+        "6": 2,
+        "7": 6,
+        "9": 4,
+        "10": 8,
+        "12": 2
+      }
+    },
+    {
+      "file": "L2_18_3_M85.txt",
+      "n": 18,
+      "q": 2,
+      "s": 3,
+      "cardinality": 85,
+      "prev_best_lower_bound": 81,
+      "gain_over_prev_best": 4,
+      "lp_upper_bound": 273,
+      "total_covered_subsequences": 6767,
+      "ambient_subsequences": 32768,
+      "min_ball_size": 1,
+      "max_ball_size": 576,
+      "complement_closed": false,
+      "reversal_closed": false,
+      "weight_distribution": {
+        "0": 1,
+        "4": 5,
+        "5": 2,
+        "6": 7,
+        "7": 10,
+        "8": 10,
+        "9": 11,
+        "10": 16,
+        "11": 8,
+        "12": 6,
+        "13": 2,
+        "14": 6,
+        "18": 1
+      },
+      "run_distribution": {
+        "1": 2,
+        "2": 5,
+        "3": 6,
+        "4": 5,
+        "5": 9,
+        "6": 9,
+        "7": 10,
+        "8": 7,
+        "9": 7,
+        "10": 9,
+        "11": 11,
+        "12": 4,
+        "18": 1
+      }
+    }
+  ]
+}

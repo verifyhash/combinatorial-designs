@@ -1,0 +1,29 @@
+{
+  "title": "Explicit Binary 3-Deletion-Correcting Codes of Lengths 16 and 18 (L_2(16,3) >= 44, L_2(18,3) >= 85)",
+  "upload_type": "software",
+  "description": "Two explicit binary 3-deletion-correcting codebooks establishing improved constructive lower bounds L_2(16, 3) >= 44 (improving 42) and L_2(18, 3) >= 85 (improving 81), with exhaustive subsequence-ball verification.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.26.0",
+  "keywords": [
+    "deletion-correcting codes",
+    "Levenshtein distance",
+    "coding theory",
+    "combinatorics",
+    "synchronization codes",
+    "three-deletion codes"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-binary-3-deletion-codes-n16-n18/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
