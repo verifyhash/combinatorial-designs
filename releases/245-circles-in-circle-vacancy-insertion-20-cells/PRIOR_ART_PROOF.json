@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-14T13:54:00Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The live Packomania equal-circles-in-a-circle table (E. Specht, https://packomania.com/cci/, last update 30-Nov-2026) is the authoritative record of best known radii. For example it lists N=2279: 0.019635603881, N=1243: 0.026478972830 and N=2478: 0.018859959762 (from https://packomania.com/cci/txt/radius.txt). The searches turned up no later or better published values for these 20 n. Large-n papers such as arXiv 2303.02650 feed their results into that table.",
+  "sources_checked": [
+    "https://packomania.com/cci/txt/radius.txt (live cci radius list; N=1242,1243,2279,2429,2478,2575 values match README 'live table radius' column verbatim)",
+    "https://packomania.com/cci/cci.html (table 'Last update: 30-Nov-2026', matches README)",
+    "https://packomania.com/cci/cci2279.html",
+    "https://arxiv.org/abs/2303.02650 (Geometric Batch Optimization for Packing Equal Circles in a Circle on Large Scale)",
+    "https://ideas.repec.org/a/eee/ejores/v327y2025i1p58-83.html (EJOR 2025, solution-hashing search, unequal circles)",
+    "https://www.arxiv.org/abs/1611.02323 (quasi-physical quasi-human algorithm, equal circles in circle)",
+    "https://arxiv.org/abs/2006.03819 (analytic formula for congruent circles in a circle)"
+  ]
+}

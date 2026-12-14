@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Equal circles in a circle: 20 table cells improved by vacancy insertion (n = 1242 to 2575)"
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"
+doi: "10.5281/zenodo.25195807"
+version: "1.16.0"
+date-released: "2026-12-14"
+license: MIT

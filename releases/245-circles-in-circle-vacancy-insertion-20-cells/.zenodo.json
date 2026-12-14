@@ -1,0 +1,19 @@
+{
+  "title": "Equal circles in a circle: 20 table cells improved by vacancy insertion (n = 1242 to 2575)",
+  "upload_type": "dataset",
+  "description": "Packings of n equal circles in the unit circle for 20 values of n between 1242 and 2575 whose radius strictly exceeds the value listed in the Packomania table (update of 30-Nov-2026). Each packing is a listed record for a smaller n with 1 to 3 circles added in vacant sites after shrinking all circles to a common radius. Includes an exact integer-arithmetic verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.16.0",
+  "license": "MIT",
+  "keywords": [
+    "circle packing",
+    "equal circles in a circle",
+    "Packomania",
+    "vacancy",
+    "exact verification"
+  ]
+}
