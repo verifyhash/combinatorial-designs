@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T12:23:50Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The strongest prior results are the live ca-tools table at commit 81ed1057, which mirrors the Colbourn CA Tables, Colbourn–Lanus restricted SCPHF RE constructions and the Wagner–Colbourn–Simos 2022 IPO CPHFs. Stair-step bounds there: CA(66,060,256;6,35,16), CA(93,710,545;6,35,17), CA(183,231,307;6,37,19), CA(585,707,167;6,45,23), CA(966,796,825;6,49,25), CA(25,185,667;5,72,23) and CA(38,281,225;5,76,25). All are CITED-tier '5-Restricted', '5,5-Restricted' or '4,4-Restricted SCPHF RE (CL)' entries. I parsed both CSVs independently and they match the README exactly. All 7 new arrays are strictly smaller at the same or larger k.",
+  "sources_checked": [
+    "https://github.com/chrispbsmolen/ca-tools (raw table/ca_frame.csv and table/ca_table.csv at commit 81ed105733000989807347f9bb1352495bd80ddd, downloaded and parsed independently)",
+    "https://par.nsf.gov/servlets/purl/10358880 (Wagner, Colbourn, Simos, In-parameter-order strategies for CPHFs, AMC 421 (2022) 126952)",
+    "https://doi.org/10.26493/2590-9770.1220.3a1 (Colbourn & Lanus, Subspace restrictions and affine composition for CPHFs, ADAM 2018)",
+    "https://www.mdpi.com/2227-7390/12/12/1908 (Torres-Jimenez & Izquierdo-Marquez 2024, CPHFs of order 7, t=3..6; only q=7, so it does not apply here)",
+    "https://par.nsf.gov//servlets/purl/10573250 (Colbourn, probabilistic bounds for CPHFs of arbitrary index)",
+    "https://arxiv.org/abs/2510.17596 (Hiess & Kampel 2025, exact CANs; does not apply here)",
+    "https://arxiv.org/pdf/1708.07828 (Covering arrays from maximal sequences over finite fields)",
+    "https://math.nist.gov/coveringarrays/coveringarray.html (NIST covering array tables)"
+  ]
+}

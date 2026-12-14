@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "New Strength-5 and Strength-6 Covering Array Upper Bounds over GF(16), GF(17), GF(19), GF(23), and GF(25)"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.15.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+doi: "10.5281/zenodo.25191523"
