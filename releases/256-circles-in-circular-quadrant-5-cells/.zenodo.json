@@ -1,0 +1,28 @@
+{
+  "title": "Equal circles in a unit circular quadrant: 5 improved Packomania ccq packings (n = 245 to 413)",
+  "upload_type": "software",
+  "description": "Explicit 12-decimal coordinates for 5 congruent-circle packings in the unit circular quadrant (n = 245, 284, 350, 399, 413) strictly exceeding the live Packomania ccq table and its monotone closure, certified by exact integer polynomial arithmetic.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.19.0",
+  "keywords": [
+    "circle packing",
+    "circular quadrant",
+    "Packomania",
+    "discrete geometry",
+    "exact integer verification"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/circles-in-circular-quadrant-5-cells/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

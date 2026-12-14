@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T16:22:43Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The strongest published prior result is the Packomania ccq table (E. Specht; N=284 credited to D. W. Cantrell), https://www.packomania.com/ccq/txt/radius.txt. Its values are r(245)=0.029434301223297864908…, r(284)=0.027378621660017680993…, r(350)=0.024713739851045203535…, r(399)=0.023176899634047446644…, r(413)=0.022793277083854117500…. In the live file the radii decrease with N, so the monotone closure equals the live value for each of these N. I found no paper, arXiv preprint or GitHub repository publishing better circular-quadrant packings for these N.",
+  "sources_checked": [
+    "https://www.packomania.com/ccq/txt/radius.txt (live ccq radii: N=245 0.029434301223297864908324889617, 284 0.027378621660017680993898333014, 350 0.024713739851045203535994357092, 399 0.023176899634047446644971908724, 413 0.022793277083854117500339575094, which match index.json exactly)",
+    "https://www.packomania.com/ccq/ccq.html (last update 04-Jul-2011)",
+    "https://www.packomania.com/pending-requests.html (unverified ccq range-only submissions dated Sep–Nov 2026)",
+    "https://arxiv.org/abs/2303.02650 (Zhou et al., Geometric Batch Optimization, circle container)",
+    "https://arxiv.org/abs/1611.02323 (He et al., quasi-physical quasi-human algorithm, circle container)",
+    "https://arxiv.org/pdf/2212.12287 (Circle packing in regular polygons)",
+    "https://groups.google.com/g/sci.math/c/UKgW3CawDyU (Cantrell, semicircle packings)",
+    "https://packomania.com/"
+  ]
+}

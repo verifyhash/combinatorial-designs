@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Equal circles in a unit circular quadrant: 5 improved Packomania ccq packings (n = 245 to 413)"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.19.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+doi: "10.5281/zenodo.25202168"
