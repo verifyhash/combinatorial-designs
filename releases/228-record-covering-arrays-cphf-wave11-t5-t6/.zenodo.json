@@ -1,0 +1,21 @@
+{
+  "title": "New Strength-5 and Strength-6 Covering Array Upper Bounds over GF(11), GF(13), GF(16), GF(17), and GF(19)",
+  "description": "Eleven explicit AGL(1, F_q)-invariant covering arrays constructed from 3-row affine covering perfect hash families and affine near-CPHFs with residual orbit starters improving CAN(5, 39, 16), CAN(5, 40, 16), CAN(5, 42, 16), CAN(5, 43, 17), CAN(5, 44, 17), CAN(5, 46, 19), CAN(5, 47, 19), CAN(6, 23, 11), CAN(6, 24, 11), CAN(6, 25, 13), and CAN(6, 26, 13) by -847,066 rows in aggregate relative to live chrispbsmolen/ca-tools (commit 81ed10573300) and Colbourn's Covering Array Tables (2024), with standalone zero-dependency Python 3 and direct C++20 exhaustive verifiers.",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "covering arrays",
+    "covering perfect hash families",
+    "finite geometry",
+    "combinatorial designs",
+    "AGL(1, q)-invariant covering arrays",
+    "strength 5 covering arrays",
+    "strength 6 covering arrays"
+  ],
+  "version": "1.12.0"
+}

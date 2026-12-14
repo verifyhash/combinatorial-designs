@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-14T07:30:49Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Live ca-tools table (commit 81ed105, which takes its CITED rows from the Colbourn tables of Nov 2024). The best entry covering each target k is: (5,39,16) 3,145,726 CPHF IPO 3 [Wagner–Colbourn–Simos 2022]; (5,40/42,16) 4,063,216 4,4-Restricted SCPHF RE [Colbourn–Lanus 2018, k=53]; (5,43/44,17) 5,512,369 [CL 2018, k=56]; (5,46/47,19) 9,643,735 [CL 2018, k=60]; (6,23,11) 5,314,681 CPHF IPO 3 [WCS 2022]; (6,24,11) 6,764,131 [CL 2018, k=26]; (6,25,13) 14,480,425 CPHF IPO 3 [WCS 2022]; (6,26,13) 18,564,637 [CL 2018, k=29]. Each new N is strictly smaller. Note: (6,23,13) already has N=14,480,401 (SCPHF Random Extension, CLS), the same N as the new (6,25,13) array but with 2 fewer columns.",
+  "sources_checked": [
+    "https://github.com/chrispbsmolen/ca-tools (table/ca_table.csv at commit 81ed105733000989807347f9bb1352495bd80ddd, 2026-12-13)",
+    "https://www.data2intelligence.de/ColbournTables/t5v16.html (also t5v17, t5v19, t6v11, t6v13 – Colbourn tables Nov 2024 mirror)",
+    "https://github.com/ugroempi/CAs (ColbournTables.md, frozen Colbourn tables)",
+    "https://par.nsf.gov/servlets/purl/10358880 (Wagner, Colbourn, Simos, In-Parameter-Order strategies for CPHFs, Appl. Math. Comput. 421 (2022) 126952)",
+    "https://dblp.dagstuhl.de/rec/journals/adam/ColbournL18.html (Colbourn & Lanus 2018, Subspace restrictions and affine composition for CPHFs)",
+    "https://www.mdpi.com/2227-7390/12/12/1908 (Torres-Jimenez & Izquierdo-Marquez 2024, CPHFs of order 7 – v=7 only, not comparable)",
+    "https://keep.lib.asu.edu/system/files/c7/220288/Dougherty_asu_0010E_19361.pdf (Dougherty thesis, hash families)",
+    "https://math.nist.gov/coveringarrays/ (NIST tables)",
+    "eprint.iacr.org site search (no relevant covering-array results)"
+  ]
+}

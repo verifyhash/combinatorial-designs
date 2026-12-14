@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these covering array witnesses or verifiers, please cite this dataset."
+title: "New Strength-5 and Strength-6 Covering Array Upper Bounds over GF(11), GF(13), GF(16), GF(17), and GF(19)"
+authors:
+  - name: "VerifyHash Research"
+version: "1.12.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+doi: "10.5281/zenodo.25181354"
