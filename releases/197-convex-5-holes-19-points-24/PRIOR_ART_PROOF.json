@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-12-14T00:44:06Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The best published bound is h5(19) <= 26. It comes from Aichholzer, Balko, Hackl, Kynčl, Parada, Scheucher, Valtr, Vogtenhuber, \"A superlinear lower bound on the number of 5-holes\" (SoCG 2017 / JCTA; arXiv:1703.05253, Table 1). The same value is repeated in arXiv:2603.18484 (2026), Table 1, and in Scheucher's small-values table. I found no published 19-point set with 25 or fewer 5-holes; the only one is the bundle's own earlier dataset with 25.",
+  "sources_checked": [
+    "https://oeis.org/A276096 (terms through n=16; no n=19 term)",
+    "https://arxiv.org/abs/1703.05253 (Aichholzer et al., A superlinear lower bound on the number of 5-holes, Table 1: h5(19) <= 26)",
+    "https://arxiv.org/html/2603.18484v1 (Astudillo-Marbán & Solé-Pi, There are many 5-holes, 2026, Table 1: h5(19) <= 26)",
+    "https://page.math.tu-berlin.de/~scheuch/supplemental/ES/smallvalues (Scheucher small-values table; search snippet shows n=19 entry ending in 26; page now returns 404)",
+    "https://arxiv.org/pdf/2610.23553 (Nicolas, Visibility Sets, Empty Pentagons..., 2026; no h5(19) bound found)",
+    "https://arxiv.org/pdf/1807.10848 (Scheucher, Two disjoint 5-holes; not about h5(19))"
+  ]
+}
