@@ -1,0 +1,19 @@
+{
+  "title": "Point sets of 24 and 25 points with many crossing-free matchings",
+  "upload_type": "dataset",
+  "description": "Explicit integer point sets in general position showing a(24) >= 126535233 and a(25) >= 3000196924 for OEIS A063550 (largest number of crossing-free matchings with floor(n/2) segments), which lists only n <= 10.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.24.0",
+  "license": "MIT",
+  "keywords": [
+    "crossing-free matchings",
+    "plane matchings",
+    "point sets",
+    "discrete geometry",
+    "OEIS A063550"
+  ]
+}
