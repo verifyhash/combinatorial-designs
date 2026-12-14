@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T21:07:18Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A063550 (https://oeis.org/A063550) lists exact maxima only for n<=10 (a(10)=311). Aichholzer et al. (Algorithmica 2024, doi:10.1007/s00453-023-01147-7) give exhaustive counts from the order-type database for even n<=10 only. Asinowski & Rote (CGTA 68 (2018), arXiv:1502.04925) give asymptotic constructions (double zigzag chain about 3.0532^n; double 11-chain about 3.0840^n) but no exact counts at n=20, 21 or 22. I found no published explicit lower bound for a(20), a(21) or a(22).",
+  "sources_checked": [
+    "https://oeis.org/A063550",
+    "https://arxiv.org/abs/1502.04925",
+    "https://page.mi.fu-berlin.de/rote/Papers/pdf/Point+sets+with+many+non-crossing+matchings.pdf",
+    "https://link.springer.com/article/10.1007/s00453-023-01147-7",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10927806",
+    "https://arxiv.org/pdf/1902.09841",
+    "https://arxiv.org/pdf/1701.05909",
+    "https://arxiv.org/pdf/1012.5664"
+  ]
+}
