@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.13.0` | `2026-12-14T11:41:56Z` | **New Strength-4, Strength-5, and Strength-6 Covering Array Upper Bounds over GF(5), GF(7), GF(23), and GF(25)** | [`10.5281/zenodo.25190020`](https://doi.org/10.5281/zenodo.25190020) | [`releases/210-record-covering-arrays-cphf-wave8-t4-t5-t6/`](releases/210-record-covering-arrays-cphf-wave8-t4-t5-t6/) |
 | `v1.12.0` | `2026-12-14T07:30:49Z` | **New Strength-5 and Strength-6 Covering Array Upper Bounds over GF(11), GF(13), GF(16), GF(17), and GF(19)** | [`10.5281/zenodo.25181354`](https://doi.org/10.5281/zenodo.25181354) | [`releases/228-record-covering-arrays-cphf-wave11-t5-t6/`](releases/228-record-covering-arrays-cphf-wave11-t5-t6/) |
 | `v1.11.0` | `2026-12-14T05:23:52Z` | **New Strength-5 and Strength-6 Covering Array Upper Bounds over GF(13) and GF(9)** | [`10.5281/zenodo.25177417`](https://doi.org/10.5281/zenodo.25177417) | [`releases/219-record-covering-arrays-cphf-wave10-t5-t6/`](releases/219-record-covering-arrays-cphf-wave10-t5-t6/) |
 | `v1.10.0` | `2026-12-14T02:49:19Z` | **New Strength-4 Covering Array Upper Bounds over GF(16), GF(17), and GF(19) Beyond the Half-Ovoid Barrier** | [`10.5281/zenodo.25174263`](https://doi.org/10.5281/zenodo.25174263) | [`releases/208-record-covering-arrays-cphf-wave7-gf16-gf17-gf19/`](releases/208-record-covering-arrays-cphf-wave7-gf16-gf17-gf19/) |

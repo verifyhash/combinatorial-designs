@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T11:41:56Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "For t=4, v=23, k=266/267, the best prior N is 1,119,295 = 4(23^4-23)+23, from a 4-row Sherwood CPHF(4;529,23,4). The README credits this to Hashimoto/ca-tools. Colbourn's own table gives the weaker 1,119,361 ('CPHF IPO 4 (WCS)'). For t=4, v=25, k=314/315 the best prior is 1,562,425 from CPHF(4;625,25,4); Colbourn's table gives 1,562,497. For CAN(5,25,7) it is 62,419 (Colbourn table, '4,4-Restricted SCPHF RE', Torres-Jimenez & Izquierdo-Marquez). For CAN(6,17,5) it is 56,245 (Colbourn table, Torres-Jimenez & Izquierdo-Marquez 2020, restricted CPHF). Shokri-Moura-Stevens (arXiv:2510.13122) gives 3q^4-2 only for k <= (q^2+1)/2 = 265 or 313. Their full-ovoid bound 5q^4-4q^3-q^2+2q gives 1,350,054 for q=23 and 1,890,050 for q=25, both worse. All six new N are strictly smaller than every one of these.",
+  "sources_checked": [
+    "https://www.data2intelligence.de/ColbournTables/t4v23.html (Colbourn table t=4,v=23: smallest N for k=266 is 1,119,361 'CPHF IPO 4 (WCS)')",
+    "https://www.data2intelligence.de/ColbournTables/t4v25.html (t=4,v=25: k=314/315 -> 1,562,497)",
+    "https://www.data2intelligence.de/ColbournTables/t5v7.html (t=5,v=7: k=25 -> 62,419, '4,4-Restricted SCPHF RE (CL)')",
+    "https://www.data2intelligence.de/ColbournTables/t6v5.html (t=6,v=5: k=17 -> 56,245, TJ-IM restricted CPHF)",
+    "https://github.com/ugroempi/CAs/blob/main/ColbournTables.md",
+    "https://math.nist.gov/coveringarrays/ipof/tables/table.6.5.html (CA(6,17,5)=92,701)",
+    "https://arxiv.org/abs/2510.13122v2 (Shokri-Moura-Stevens: CA(3q^4-2;4,(q^2+1)/2,q) and CA(5q^4-4q^3-q^2+2q;4,q^2+1,q) -> 1,350,054 for q=23 and 1,890,050 for q=25, both worse than the new N)",
+    "https://par.nsf.gov/servlets/purl/10358880 (Torres-Jimenez et al. CPHF tables, AMC 2022)"
+  ]
+}
