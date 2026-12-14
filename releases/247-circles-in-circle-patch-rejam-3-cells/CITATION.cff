@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Equal circles in a circle: 3 table cells improved by local re-arrangement around a vacant site (n = 2476, 2578, 2580)"
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"
+doi: "10.5281/zenodo.25195912"
+version: "1.17.0"
+date-released: "2026-12-14"
+license: MIT

@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-14T13:56:19Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Packomania CCI table (E. Specht, update 30-Nov-2026). For n=2476 the best prior value is 0.018860007634 (ref [26], V. Patankar). For n=2578 the listed value is 0.018466978965, but monotonicity gives a stronger prior: dropping one circle from the n=2579 record (0.018467936050, ref [31]) yields 0.018467936050. For n=2580 the best prior value is 0.018467661905 (ref [31]). No packings or n-specific radii better than these were found in arXiv, GitHub or the 2026 Packomania news entries.",
+  "sources_checked": [
+    "https://www.packomania.com/cci/cci.html (live table, last update 30-Nov-2026; r(2475)=0.018861289021, r(2476)=0.018860007634, r(2477)=0.018859962616, r(2577)=0.018468481763, r(2578)=0.018466978965, r(2579)=0.018467936050, r(2580)=0.018467661905, r(2581)=0.018467606516)",
+    "https://packomania.com/cci/txt/cci2476.txt, cci2578.txt, cci2580.txt (and n-1 / n+1 neighbours 2475, 2477, 2577, 2579, 2581)",
+    "https://arxiv.org/abs/2303.02650 (Geometric Batch Optimization for Packing Equal Circles in a Circle on Large Scale, 2023)",
+    "https://arxiv.org/abs/math/0406098 (Lubachevsky & Graham, curved hexagonal packings)",
+    "https://arxiv.org/abs/2212.12287 (large congruent-circle packings in regular polygons/circle)",
+    "https://www.github.com/radevgit/packing",
+    "eprint.iacr.org (site-restricted search; no relevant results, as expected for a geometry dataset)"
+  ]
+}

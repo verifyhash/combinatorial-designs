@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.17.0` | `2026-12-14T13:56:19Z` | **Equal circles in a circle: 3 table cells improved by local re-arrangement around a vacant site (n = 2476, 2578, 2580)** | [`10.5281/zenodo.25195912`](https://doi.org/10.5281/zenodo.25195912) | [`releases/247-circles-in-circle-patch-rejam-3-cells/`](releases/247-circles-in-circle-patch-rejam-3-cells/) |
 | `v1.16.0` | `2026-12-14T13:54:00Z` | **Equal circles in a circle: 20 table cells improved by vacancy insertion (n = 1242 to 2575)** | [`10.5281/zenodo.25195807`](https://doi.org/10.5281/zenodo.25195807) | [`releases/245-circles-in-circle-vacancy-insertion-20-cells/`](releases/245-circles-in-circle-vacancy-insertion-20-cells/) |
 | `v1.15.0` | `2026-12-14T12:23:50Z` | **New Strength-5 and Strength-6 Covering Array Upper Bounds over GF(16), GF(17), GF(19), GF(23), and GF(25)** | [`10.5281/zenodo.25191523`](https://doi.org/10.5281/zenodo.25191523) | [`releases/238-record-covering-arrays-cphf-wave12-t5-t6/`](releases/238-record-covering-arrays-cphf-wave12-t5-t6/) |
 | `v1.14.0` | `2026-12-14T11:46:01Z` | **New Strength-5 and Strength-6 Covering Array Upper Bounds over GF(7), GF(8), and GF(11)** | [`10.5281/zenodo.25190190`](https://doi.org/10.5281/zenodo.25190190) | [`releases/217-record-covering-arrays-cphf-wave9-t5-t6/`](releases/217-record-covering-arrays-cphf-wave9-t5-t6/) |

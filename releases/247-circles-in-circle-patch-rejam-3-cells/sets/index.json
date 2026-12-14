@@ -1,0 +1,26 @@
+[
+ {
+  "n": 2476,
+  "prior_radius": "0.018860007634",
+  "new_radius": "0.018860967376",
+  "source_n": 2475,
+  "displaced": 70,
+  "gain": "9.597e-07"
+ },
+ {
+  "n": 2578,
+  "prior_radius": "0.018467936050",
+  "new_radius": "0.018468384245",
+  "source_n": 2577,
+  "displaced": 70,
+  "gain": "4.482e-07"
+ },
+ {
+  "n": 2580,
+  "prior_radius": "0.018467661905",
+  "new_radius": "0.018467934856",
+  "source_n": 2579,
+  "displaced": 70,
+  "gain": "2.730e-07"
+ }
+]
