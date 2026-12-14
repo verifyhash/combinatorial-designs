@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.25.0` | `2026-12-14T22:10:22Z` | **Eighteen New World-Record Z_4-Linear Ring Codes (Free and Non-Free Types 4^{k_1} 2^{k_2})** | [`10.5281/zenodo.25213609`](https://doi.org/10.5281/zenodo.25213609) | [`releases/269-record-z4-linear-ring-codes-lee-distance/`](releases/269-record-z4-linear-ring-codes-lee-distance/) |
 | `v1.24.0` | `2026-12-14T21:18:22Z` | **Point sets of 24 and 25 points with many crossing-free matchings** | [`10.5281/zenodo.25212408`](https://doi.org/10.5281/zenodo.25212408) | [`releases/271-crossing-free-matchings-24-25-points/`](releases/271-crossing-free-matchings-24-25-points/) |
 | `v1.23.0` | `2026-12-14T21:14:15Z` | **Point sets of 23 points with many crossing-free matchings** | [`10.5281/zenodo.25212303`](https://doi.org/10.5281/zenodo.25212303) | [`releases/270-crossing-free-matchings-23-points-430896504/`](releases/270-crossing-free-matchings-23-points-430896504/) |
 | `v1.22.0` | `2026-12-14T21:07:18Z` | **Point sets of 20, 21 and 22 points with many crossing-free matchings** | [`10.5281/zenodo.25212119`](https://doi.org/10.5281/zenodo.25212119) | [`releases/263-crossing-free-matchings-20-21-22-points/`](releases/263-crossing-free-matchings-20-21-22-points/) |

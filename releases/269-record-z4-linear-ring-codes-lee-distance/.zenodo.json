@@ -1,0 +1,32 @@
+{
+  "title": "Eighteen New World-Record Z_4-Linear Ring Codes (Free and Non-Free Types 4^{k_1} 2^{k_2})",
+  "upload_type": "software",
+  "description": "Explicit generator matrices over Z_4 = Z/4Z for 18 mutually independent Z_4-linear codes (12 free, 6 non-free) strictly improving the live quantumcodes.info/Z4 and Bayreuth Kiermaier-Zwanzger codedb/Z4 tables and their full propagated closure, with exhaustively verified nonlinear binary Gray images.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.25.0",
+  "keywords": [
+    "Z4-linear codes",
+    "quaternary ring codes",
+    "Lee distance",
+    "Gray map",
+    "nonlinear binary codes",
+    "quasi-cyclic codes",
+    "quasi-negacyclic codes",
+    "Hensel lifting",
+    "coding theory"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-z4-linear-ring-codes-lee-distance/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

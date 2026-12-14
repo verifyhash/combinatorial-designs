@@ -1,0 +1,605 @@
+{
+  "schema_version": 1,
+  "release_id": "269",
+  "code_count": 18,
+  "free_code_count": 12,
+  "non_free_code_count": 6,
+  "total_codewords_exhaustively_verified": 5935104,
+  "matches_grassl_binary_linear_count": 6,
+  "codes": [
+    {
+      "id": "z4_n24_4e6_d17",
+      "n": 24,
+      "binary_length": 48,
+      "k1": 6,
+      "k2": 0,
+      "k_bin": 12,
+      "size": 4096,
+      "structure": "2-generator 8-quasi-negacyclic over Z_4[x]/(x^3+1)",
+      "d_L": 17,
+      "A_dL": 54,
+      "d_H": 9,
+      "d_E2": 19,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 12,
+        "z4codes_any_type_same_size_dL": 16,
+        "bayreuth_codedb_dL": 16,
+        "propagated_envelope_dL": 16,
+        "propagated_source": "z4codes(24, 4^5 2^2)",
+        "gain_vs_propagated": 1,
+        "grassl_binary_linear_2n_k": [
+          17,
+          18
+        ],
+        "matches_grassl_binary_linear": true
+      },
+      "file": "codes/z4_n24_4e6_d17.json"
+    },
+    {
+      "id": "z4_n30_4e10_d17",
+      "n": 30,
+      "binary_length": 60,
+      "k1": 10,
+      "k2": 0,
+      "k_bin": 20,
+      "size": 1048576,
+      "structure": "1-generator 3-quasi-negacyclic over Z_4[x]/(x^10+1)",
+      "d_L": 17,
+      "A_dL": 580,
+      "d_H": 9,
+      "d_E2": 17,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 16,
+        "z4codes_any_type_same_size_dL": 16,
+        "bayreuth_codedb_dL": null,
+        "propagated_envelope_dL": 16,
+        "propagated_source": "z4codes(30, 4^10 2^0)",
+        "gain_vs_propagated": 1,
+        "grassl_binary_linear_2n_k": [
+          17,
+          20
+        ],
+        "matches_grassl_binary_linear": true
+      },
+      "file": "codes/z4_n30_4e10_d17.json"
+    },
+    {
+      "id": "z4_n34_4e9_d21",
+      "n": 34,
+      "binary_length": 68,
+      "k1": 9,
+      "k2": 0,
+      "k_bin": 18,
+      "size": 262144,
+      "structure": "Hensel-lifted 2-quasi-cyclic over Z_4[x]/(x^17-1)",
+      "d_L": 21,
+      "A_dL": 136,
+      "d_H": 11,
+      "d_E2": 24,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 20,
+        "z4codes_any_type_same_size_dL": 20,
+        "bayreuth_codedb_dL": null,
+        "propagated_envelope_dL": 20,
+        "propagated_source": "z4codes(34, 4^9 2^0)",
+        "gain_vs_propagated": 1,
+        "grassl_binary_linear_2n_k": [
+          24,
+          24
+        ],
+        "matches_grassl_binary_linear": false
+      },
+      "file": "codes/z4_n34_4e9_d21.json"
+    },
+    {
+      "id": "z4_n36_4e9_d24",
+      "n": 36,
+      "binary_length": 72,
+      "k1": 9,
+      "k2": 0,
+      "k_bin": 18,
+      "size": 262144,
+      "structure": "1-generator 4-quasi-cyclic over Z_4[x]/(x^9-1)",
+      "d_L": 24,
+      "A_dL": 1347,
+      "d_H": 12,
+      "d_E2": 26,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 14,
+        "z4codes_any_type_same_size_dL": 14,
+        "bayreuth_codedb_dL": null,
+        "propagated_envelope_dL": 22,
+        "propagated_source": "shortened shortened shortened z4codes(39, 4^12 2^0)",
+        "gain_vs_propagated": 2,
+        "grassl_binary_linear_2n_k": [
+          24,
+          26
+        ],
+        "matches_grassl_binary_linear": true
+      },
+      "file": "codes/z4_n36_4e9_d24.json"
+    },
+    {
+      "id": "z4_n36_4e9_2e1_d22",
+      "n": 36,
+      "binary_length": 72,
+      "k1": 9,
+      "k2": 1,
+      "k_bin": 19,
+      "size": 524288,
+      "structure": "Bordered 4-quasi-cyclic (order-2 row) over Z_4[x]/(x^9-1)",
+      "d_L": 22,
+      "A_dL": 99,
+      "d_H": 11,
+      "d_E2": 25,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 0,
+        "z4codes_any_type_same_size_dL": 18,
+        "bayreuth_codedb_dL": null,
+        "propagated_envelope_dL": 20,
+        "propagated_source": "subcode of punctured shortened shortened z4codes(39, 4^12 2^0)",
+        "gain_vs_propagated": 2,
+        "grassl_binary_linear_2n_k": [
+          24,
+          26
+        ],
+        "matches_grassl_binary_linear": false
+      },
+      "file": "codes/z4_n36_4e9_2e1_d22.json"
+    },
+    {
+      "id": "z4_n40_4e8_d28",
+      "n": 40,
+      "binary_length": 80,
+      "k1": 8,
+      "k2": 0,
+      "k_bin": 16,
+      "size": 65536,
+      "structure": "1-generator 5-quasi-cyclic over Z_4[x]/(x^8-1)",
+      "d_L": 28,
+      "A_dL": 108,
+      "d_H": 14,
+      "d_E2": 33,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 27,
+        "z4codes_any_type_same_size_dL": 27,
+        "bayreuth_codedb_dL": 27,
+        "propagated_envelope_dL": 27,
+        "propagated_source": "z4codes(40, 4^8 2^0)",
+        "gain_vs_propagated": 1,
+        "grassl_binary_linear_2n_k": [
+          30,
+          32
+        ],
+        "matches_grassl_binary_linear": false
+      },
+      "file": "codes/z4_n40_4e8_d28.json"
+    },
+    {
+      "id": "z4_n40_4e8_2e1_d27",
+      "n": 40,
+      "binary_length": 80,
+      "k1": 8,
+      "k2": 1,
+      "k_bin": 17,
+      "size": 131072,
+      "structure": "Bordered 5-quasi-cyclic (order-2 row) over Z_4[x]/(x^8-1)",
+      "d_L": 27,
+      "A_dL": 128,
+      "d_H": 14,
+      "d_E2": 31,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 0,
+        "z4codes_any_type_same_size_dL": 0,
+        "bayreuth_codedb_dL": null,
+        "propagated_envelope_dL": 26,
+        "propagated_source": "punctured punctured z4codes(42, 4^6 2^5)",
+        "gain_vs_propagated": 1,
+        "grassl_binary_linear_2n_k": [
+          28,
+          32
+        ],
+        "matches_grassl_binary_linear": false
+      },
+      "file": "codes/z4_n40_4e8_2e1_d27.json"
+    },
+    {
+      "id": "z4_n40_4e10_d25",
+      "n": 40,
+      "binary_length": 80,
+      "k1": 10,
+      "k2": 0,
+      "k_bin": 20,
+      "size": 1048576,
+      "structure": "1-generator 4-quasi-negacyclic over Z_4[x]/(x^10+1)",
+      "d_L": 25,
+      "A_dL": 424,
+      "d_H": 13,
+      "d_E2": 25,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 16,
+        "z4codes_any_type_same_size_dL": 16,
+        "bayreuth_codedb_dL": null,
+        "propagated_envelope_dL": 24,
+        "propagated_source": "punctured shortened z4codes(42, 4^10 2^2)",
+        "gain_vs_propagated": 1,
+        "grassl_binary_linear_2n_k": [
+          25,
+          30
+        ],
+        "matches_grassl_binary_linear": true
+      },
+      "file": "codes/z4_n40_4e10_d25.json"
+    },
+    {
+      "id": "z4_n48_4e8_d36",
+      "n": 48,
+      "binary_length": 96,
+      "k1": 8,
+      "k2": 0,
+      "k_bin": 16,
+      "size": 65536,
+      "structure": "1-generator 6-quasi-negacyclic over Z_4[x]/(x^8+1)",
+      "d_L": 36,
+      "A_dL": 1144,
+      "d_H": 18,
+      "d_E2": 42,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 34,
+        "z4codes_any_type_same_size_dL": 34,
+        "bayreuth_codedb_dL": 34,
+        "propagated_envelope_dL": 34,
+        "propagated_source": "z4codes(48, 4^8 2^0)",
+        "gain_vs_propagated": 2,
+        "grassl_binary_linear_2n_k": [
+          36,
+          40
+        ],
+        "matches_grassl_binary_linear": true
+      },
+      "file": "codes/z4_n48_4e8_d36.json"
+    },
+    {
+      "id": "z4_n48_4e8_2e1_d34",
+      "n": 48,
+      "binary_length": 96,
+      "k1": 8,
+      "k2": 1,
+      "k_bin": 17,
+      "size": 131072,
+      "structure": "Bordered 6-quasi-cyclic (order-2 row) over Z_4[x]/(x^8-1)",
+      "d_L": 34,
+      "A_dL": 272,
+      "d_H": 17,
+      "d_E2": 40,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 0,
+        "z4codes_any_type_same_size_dL": 0,
+        "bayreuth_codedb_dL": null,
+        "propagated_envelope_dL": 32,
+        "propagated_source": "parity-ext of parity-ext of parity-ext of z4codes(45, 4^8 2^1)",
+        "gain_vs_propagated": 2,
+        "grassl_binary_linear_2n_k": [
+          36,
+          40
+        ],
+        "matches_grassl_binary_linear": false
+      },
+      "file": "codes/z4_n48_4e8_2e1_d34.json"
+    },
+    {
+      "id": "z4_n48_4e9_d33",
+      "n": 48,
+      "binary_length": 96,
+      "k1": 9,
+      "k2": 0,
+      "k_bin": 18,
+      "size": 262144,
+      "structure": "Bordered 6-quasi-cyclic (order-4 row) over Z_4[x]/(x^8-1)",
+      "d_L": 33,
+      "A_dL": 192,
+      "d_H": 17,
+      "d_E2": 39,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 18,
+        "z4codes_any_type_same_size_dL": 18,
+        "bayreuth_codedb_dL": null,
+        "propagated_envelope_dL": 32,
+        "propagated_source": "parity-ext of parity-ext of parity-ext of z4codes(45, 4^9 2^0)",
+        "gain_vs_propagated": 1,
+        "grassl_binary_linear_2n_k": [
+          34,
+          39
+        ],
+        "matches_grassl_binary_linear": false
+      },
+      "file": "codes/z4_n48_4e9_d33.json"
+    },
+    {
+      "id": "z4_n49_4e7_2e1_d37",
+      "n": 49,
+      "binary_length": 98,
+      "k1": 7,
+      "k2": 1,
+      "k_bin": 15,
+      "size": 32768,
+      "structure": "Bordered 7-quasi-cyclic (order-2 row) over Z_4[x]/(x^7-1)",
+      "d_L": 37,
+      "A_dL": 98,
+      "d_H": 20,
+      "d_E2": 47,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 0,
+        "z4codes_any_type_same_size_dL": 36,
+        "bayreuth_codedb_dL": 36,
+        "propagated_envelope_dL": 36,
+        "propagated_source": "z4codes(49, 4^4 2^7)",
+        "gain_vs_propagated": 1,
+        "grassl_binary_linear_2n_k": [
+          39,
+          42
+        ],
+        "matches_grassl_binary_linear": false
+      },
+      "file": "codes/z4_n49_4e7_2e1_d37.json"
+    },
+    {
+      "id": "z4_n50_4e10_d34",
+      "n": 50,
+      "binary_length": 100,
+      "k1": 10,
+      "k2": 0,
+      "k_bin": 20,
+      "size": 1048576,
+      "structure": "1-generator 5-quasi-negacyclic over Z_4[x]/(x^10+1)",
+      "d_L": 34,
+      "A_dL": 1020,
+      "d_H": 18,
+      "d_E2": 38,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 17,
+        "z4codes_any_type_same_size_dL": 8,
+        "bayreuth_codedb_dL": null,
+        "propagated_envelope_dL": 32,
+        "propagated_source": "shortened shortened z4codes(52, 4^12 2^0)",
+        "gain_vs_propagated": 2,
+        "grassl_binary_linear_2n_k": [
+          34,
+          40
+        ],
+        "matches_grassl_binary_linear": true
+      },
+      "file": "codes/z4_n50_4e10_d34.json"
+    },
+    {
+      "id": "z4_n52_4e9_d37",
+      "n": 52,
+      "binary_length": 104,
+      "k1": 9,
+      "k2": 0,
+      "k_bin": 18,
+      "size": 262144,
+      "structure": "Extended Hensel-lifted 3-quasi-cyclic over Z_4[x]/(x^17-1) + parity col",
+      "d_L": 37,
+      "A_dL": 170,
+      "d_H": 19,
+      "d_E2": 46,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 21,
+        "z4codes_any_type_same_size_dL": 21,
+        "bayreuth_codedb_dL": null,
+        "propagated_envelope_dL": 36,
+        "propagated_source": "parity-ext of z4codes(51, 4^9 2^0)",
+        "gain_vs_propagated": 1,
+        "grassl_binary_linear_2n_k": [
+          38,
+          42
+        ],
+        "matches_grassl_binary_linear": false
+      },
+      "file": "codes/z4_n52_4e9_d37.json"
+    },
+    {
+      "id": "z4_n54_4e9_2e1_d37",
+      "n": 54,
+      "binary_length": 108,
+      "k1": 9,
+      "k2": 1,
+      "k_bin": 19,
+      "size": 524288,
+      "structure": "Bordered 6-quasi-cyclic (order-2 row) over Z_4[x]/(x^9-1)",
+      "d_L": 37,
+      "A_dL": 108,
+      "d_H": 19,
+      "d_E2": 43,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 12,
+        "z4codes_any_type_same_size_dL": 12,
+        "bayreuth_codedb_dL": null,
+        "propagated_envelope_dL": 36,
+        "propagated_source": "shortened z4codes(55, 4^10 2^1)",
+        "gain_vs_propagated": 1,
+        "grassl_binary_linear_2n_k": [
+          39,
+          44
+        ],
+        "matches_grassl_binary_linear": false
+      },
+      "file": "codes/z4_n54_4e9_2e1_d37.json"
+    },
+    {
+      "id": "z4_n56_4e8_d42",
+      "n": 56,
+      "binary_length": 112,
+      "k1": 8,
+      "k2": 0,
+      "k_bin": 16,
+      "size": 65536,
+      "structure": "1-generator 7-quasi-cyclic over Z_4[x]/(x^8-1)",
+      "d_L": 42,
+      "A_dL": 96,
+      "d_H": 23,
+      "d_E2": 51,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 41,
+        "z4codes_any_type_same_size_dL": 41,
+        "bayreuth_codedb_dL": 41,
+        "propagated_envelope_dL": 41,
+        "propagated_source": "z4codes(56, 4^8 2^0)",
+        "gain_vs_propagated": 1,
+        "grassl_binary_linear_2n_k": [
+          44,
+          48
+        ],
+        "matches_grassl_binary_linear": false
+      },
+      "file": "codes/z4_n56_4e8_d42.json"
+    },
+    {
+      "id": "z4_n56_4e8_2e1_d40",
+      "n": 56,
+      "binary_length": 112,
+      "k1": 8,
+      "k2": 1,
+      "k_bin": 17,
+      "size": 131072,
+      "structure": "Bordered 7-quasi-cyclic (order-2 row) over Z_4[x]/(x^8-1)",
+      "d_L": 40,
+      "A_dL": 2,
+      "d_H": 21,
+      "d_E2": 40,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 0,
+        "z4codes_any_type_same_size_dL": 0,
+        "bayreuth_codedb_dL": null,
+        "propagated_envelope_dL": 38,
+        "propagated_source": "punctured punctured punctured punctured punctured shortened shortened z4codes(63, 4^6 2^9)",
+        "gain_vs_propagated": 2,
+        "grassl_binary_linear_2n_k": [
+          42,
+          47
+        ],
+        "matches_grassl_binary_linear": false
+      },
+      "file": "codes/z4_n56_4e8_2e1_d40.json"
+    },
+    {
+      "id": "z4_n64_4e8_d50",
+      "n": 64,
+      "binary_length": 128,
+      "k1": 8,
+      "k2": 0,
+      "k_bin": 16,
+      "size": 65536,
+      "structure": "1-generator 8-quasi-negacyclic over Z_4[x]/(x^8+1)",
+      "d_L": 50,
+      "A_dL": 464,
+      "d_H": 28,
+      "d_E2": 62,
+      "gray_image_linear": false,
+      "nonlinearity_witness_rows": [
+        0,
+        1
+      ],
+      "prior_art": {
+        "z4codes_same_type_dL": 49,
+        "z4codes_any_type_same_size_dL": 49,
+        "bayreuth_codedb_dL": 49,
+        "propagated_envelope_dL": 49,
+        "propagated_source": "z4codes(64, 4^8 2^0)",
+        "gain_vs_propagated": 1,
+        "grassl_binary_linear_2n_k": [
+          52,
+          56
+        ],
+        "matches_grassl_binary_linear": false
+      },
+      "file": "codes/z4_n64_4e8_d50.json"
+    }
+  ]
+}

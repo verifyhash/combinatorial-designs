@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-14T22:10:22Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The strongest prior results are the live Aydin–Asamov–Lu–Onta Z4 database (quantumcodes.info/Z4, arXiv:2208.06832) and the Kiermaier–Zwanzger Bayreuth codedb/Z4, with the per-point values the README lists: for example (40,4^8,27), (48,4^8,34), (56,4^8,41), (64,4^8,49), (24, any type of size 2^12, 16). Recent arXiv work (2502.10697, 2608.12414) has no code with the same n and type 4^k1 2^k2 at d_L ≥ ours. The closest is 2502.10697's (64,4^7,56), which has a smaller type and does not propagate to (64,4^8).",
+  "sources_checked": [
+    "https://arxiv.org/abs/2208.06832 (Aydin–Lu–Onta, An Updated Database of Z4 Codes, 2022)",
+    "https://arxiv.org/abs/1505.03406 (Aydin–Asamov, A Database of Z4 Codes)",
+    "https://arxiv.org/abs/2608.12414 (Tang–Suprijanto, New optimal linear codes over Z4, Aug 2026: only types 4^2, 4^3)",
+    "https://arxiv.org/abs/2502.10697 (Wang–Li–Zeng–Tang, Lee weight distributions of linear codes over Z4, 2025: Table I has (36,4^6/4^7,28), (64,4^7,56), (64,4^6 2^1,56); none of these share n and type with a release code)",
+    "https://arxiv.org/abs/2203.12149 (Gao–Meng–Fu, generalized quasi-cyclic codes over Z4: theory only, no concrete code parameters)",
+    "https://arxiv.org/abs/1503.03394 (Kiermaier–Wassermann–Zwanzger, Z4-code with better-than-linear Gray image, IEEE TIT 2016)",
+    "https://arxiv.org/abs/math/0207208 (Hammons–Kumar–Calderbank–Sloane–Solé 1994)",
+    "https://arxiv.org/abs/2607.18471 (cyclic/constacyclic codes over Z4+iZ4)",
+    "http://quantumcodes.info/Z4/ (fetch failed: ECONNRESET)",
+    "site:eprint.iacr.org search (no relevant hits)"
+  ]
+}
