@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.8.0` | `2026-12-14T00:53:48Z` | **Point set with few convex 5-holes: 18 points with 20** | [`10.5281/zenodo.25171523`](https://doi.org/10.5281/zenodo.25171523) | [`releases/198-convex-5-holes-18-points-20/`](releases/198-convex-5-holes-18-points-20/) |
 | `v1.7.0` | `2026-12-14T00:44:06Z` | **Point set with few convex 5-holes: 19 points with 24** | [`10.5281/zenodo.25170897`](https://doi.org/10.5281/zenodo.25170897) | [`releases/197-convex-5-holes-19-points-24/`](releases/197-convex-5-holes-19-points-24/) |
 | `v1.6.0` | `2026-12-14T00:36:52Z` | **Point sets with few convex 5-holes: 19 points with 25 and 20 points with 32** | [`10.5281/zenodo.25170595`](https://doi.org/10.5281/zenodo.25170595) | [`releases/196-convex-5-holes-19-points-25-20-points-32/`](releases/196-convex-5-holes-19-points-25-20-points-32/) |
 | `v1.5.0` | `2026-12-13T22:36:39Z` | **A set of 32 points in the plane with 77 halving lines** | [`10.5281/zenodo.25168218`](https://doi.org/10.5281/zenodo.25168218) | [`releases/190-halving-lines-32-points-77/`](releases/190-halving-lines-32-points-77/) |

@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T00:53:48Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "h5(18) <= 21: Aichholzer et al., \"A superlinear lower bound on the number of 5-holes\" (SoCG 2017 / JCTA 2020, arXiv:1703.05253, Table 1). Scheucher's small-values page also lists h5(18) as \"..21\" (seen only in a search snippet; the page now returns 404). OEIS A276096 has no terms for n >= 17. I found nothing published with 20 or fewer 5-holes on 18 points.",
+  "sources_checked": [
+    "https://oeis.org/A276096",
+    "https://arxiv.org/abs/1703.05253",
+    "https://page.math.tu-berlin.de/~scheuch/supplemental/ES/smallvalues",
+    "https://arxiv.org/abs/2603.18484",
+    "https://arxiv.org/abs/2311.03645",
+    "https://arxiv.org/abs/1807.10848",
+    "https://arxiv.org/abs/1111.5656",
+    "https://drops.dagstuhl.de/opus/volltexte/2017/7200/"
+  ]
+}

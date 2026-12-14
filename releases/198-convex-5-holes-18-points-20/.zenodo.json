@@ -1,0 +1,19 @@
+{
+  "title": "Point set with few convex 5-holes: 18 points with 20",
+  "upload_type": "dataset",
+  "description": "An explicit integer point set in general position with 18 points spanning 20 convex 5-holes, below the published upper bound 21 on the minimum number h5(18) of convex 5-holes (OEIS A276096; arXiv:1703.05253, Table 1), with an exact zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.8.0",
+  "license": "MIT",
+  "keywords": [
+    "convex 5-holes",
+    "empty convex pentagons",
+    "point sets",
+    "discrete geometry",
+    "OEIS A276096"
+  ]
+}
