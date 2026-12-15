@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Kings on the n x n torus attacking at most four others: a(24) = 345, a(26) = 405, a(32) = 614, a(36) = 777 and a(19) >= 215"
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.46.0"
+doi: "10.5281/zenodo.25234604"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+license: MIT
+date-released: "2026-12-15"

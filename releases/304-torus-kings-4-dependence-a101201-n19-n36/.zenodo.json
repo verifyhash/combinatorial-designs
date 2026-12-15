@@ -1,0 +1,18 @@
+{
+  "title": "Kings on the n x n torus attacking at most four others: a(24) = 345, a(26) = 405, a(32) = 614, a(36) = 777 and a(19) >= 215",
+  "upload_type": "dataset",
+  "description": "Explicit sets of kings on n x n tori in which every king attacks at most four others, for n = 19, 24, 26, 32 and 36 (OEIS A101201), with a zero-dependency verifier. The boards for n = 24, 26, 32 and 36 meet the cited upper bound floor(3n^2/5); the board for n = 19 is a lower bound.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.46.0",
+  "license": "MIT",
+  "keywords": [
+    "kings graph",
+    "k-dependent set",
+    "torus",
+    "OEIS A101201"
+  ]
+}

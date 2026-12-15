@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-15T11:10:34Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A101201 (rev #39, Dec 11 2026, https://oeis.org/A101201) lists exact terms only through a(13) = 100 (a(12) = 86 and a(13) = 100 by Joel Cruz Cabrera) together with a(n) <= floor(3n^2/5) for n >= 3 and equality a(5k) = 15k^2 when 5 | n, backed by Joel Cruz Cabrera's Lean 4 proof of delta(4) = 3/5 (https://github.com/joelcanary/lattice-density-lean; https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000025). No published exact values or matching toroidal lower bounds exist for n = 19, 24, 26, 32, or 36 (2x2 tilings of smaller boards yield at most 344, 400, 612, and 776 for n = 24, 26, 32, 36 respectively).",
+  "sources_checked": [
+    "https://oeis.org/A101201",
+    "https://oeis.org/A101201/b101201.txt",
+    "https://github.com/joelcanary/lattice-density-lean",
+    "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000025",
+    "https://data.palomar-registry.org/entries/PALOMAR-2026-11-26-000025-v1.json",
+    "https://oeis.org/A400317",
+    "https://oeis.org/A103139",
+    "https://arxiv.org/abs/math/0608140",
+    "https://cs.uwaterloo.ca/journals/JIS/VOL12/Ionascu/ionascu.html"
+  ]
+}
