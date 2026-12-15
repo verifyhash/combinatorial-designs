@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Half-dependent kings on the 31 x 31 and 36 x 36 boards: 580 and 782 kings, improved lower bounds for OEIS A103139"
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.53.0"
+doi: "10.5281/zenodo.25234857"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+license: MIT
+date-released: "2026-12-15"
