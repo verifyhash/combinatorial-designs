@@ -1,0 +1,18 @@
+{
+  "title": "Kings on the 23 x 23 torus attacking at most four others: a(23) = 317",
+  "upload_type": "dataset",
+  "description": "An explicit set of 317 kings on the 23 x 23 torus in which every king attacks at most four others (OEIS A101201), with a zero-dependency verifier. The board meets the cited upper bound floor(3n^2/5).",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.49.0",
+  "license": "MIT",
+  "keywords": [
+    "kings graph",
+    "k-dependent set",
+    "torus",
+    "OEIS A101201"
+  ]
+}

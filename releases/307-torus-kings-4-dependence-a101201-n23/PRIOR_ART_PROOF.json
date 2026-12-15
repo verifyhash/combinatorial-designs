@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-15T11:14:56Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A101201 (rev #39, Dec 11 2026, https://oeis.org/A101201) lists exact values only through a(13) = 100 (a(12) = 86 corrected Nov 26 2026 and a(13) = 100 added Dec 11 2026 by Joel Cruz Cabrera) together with a(n) <= floor(3n^2/5) for n >= 3 and equality a(5k) = 15k^2 when 5 | n (from the Lean 4 density bound delta(4) = 3/5 in https://github.com/joelcanary/lattice-density-lean / PALOMAR-2026-11-26-000025); no value or construction for a(23) (prime, 5 does not divide 23) is listed or published.",
+  "sources_checked": [
+    "https://oeis.org/A101201",
+    "https://oeis.org/A101201/b101201.txt",
+    "https://oeis.org/history?seq=A101201",
+    "https://oeis.org/A400317",
+    "https://oeis.org/A103139",
+    "https://github.com/joelcanary/lattice-density-lean",
+    "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000025",
+    "https://data.palomar-registry.org/entries/PALOMAR-2026-11-26-000025-v1.json",
+    "https://arxiv.org/abs/math/0608140 (Ionascu, Pritikin, Wright, Amer. Math. Monthly 115 (2008), 820-836)"
+  ]
+}
