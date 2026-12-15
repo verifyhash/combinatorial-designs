@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-15T11:16:23Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A101201 (https://oeis.org/A101201, updated 2026-12-11) lists exact terms only through a(13) = 100 (with a(7) = 28 = floor(3*7^2/5) - 1) and cites Joel Cruz Cabrera's Lean 4 formalization (https://github.com/joelcanary/lattice-density-lean, Palomar PALOMAR-2026-11-26-000025 at https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000025) proving a(n) <= floor(3n^2/5) for n >= 3 with equality when 5 | n (a(5k) = 15k^2); no prior published construction attains floor(3n^2/5) for n = 7 (mod 10), n >= 57 (earlier VerifyHash boards cited in README reached floor(3n^2/5) - 1).",
+  "sources_checked": [
+    "https://oeis.org/A101201",
+    "https://oeis.org/A101201/b101201.txt",
+    "https://oeis.org/A400317",
+    "https://github.com/joelcanary/lattice-density-lean",
+    "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000025",
+    "https://data.palomar-registry.org/entries/PALOMAR-2026-11-26-000025-v1.json",
+    "https://arxiv.org/abs/math/0608140",
+    "https://github.com/verifyhash/combinatorial-designs",
+    "https://verifyhash.com/research/"
+  ]
+}
