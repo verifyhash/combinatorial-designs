@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.43.0` | `2026-12-15T11:07:55Z` | **Half-dependent kings on n x n boards: twelve improved lower bounds for OEIS A103139, n = 24 and 26 to 36** | [`10.5281/zenodo.25234519`](https://doi.org/10.5281/zenodo.25234519) | [`releases/300-kings-half-dependence-a103139-n24-n36-lower-bounds/`](releases/300-kings-half-dependence-a103139-n24-n36-lower-bounds/) |
 | `v1.42.0` | `2026-12-15T11:07:12Z` | **Half-dependent kings: a(17) >= 174, a(19) >= 217, a(20) >= 240, a(22) >= 290, a(23) >= 320, a(25) >= 377** | [`10.5281/zenodo.25234503`](https://doi.org/10.5281/zenodo.25234503) | [`releases/299-kings-half-dependence-a103139-n17-n25-lower-bounds/`](releases/299-kings-half-dependence-a103139-n17-n25-lower-bounds/) |
 | `v1.41.0` | `2026-12-15T11:06:51Z` | **154 half-dependent kings on the 16 x 16 board: a(16) >= 154** | [`10.5281/zenodo.25234470`](https://doi.org/10.5281/zenodo.25234470) | [`releases/298-kings-half-dependence-a103139-n16-lower-bound/`](releases/298-kings-half-dependence-a103139-n16-lower-bound/) |
 | `v1.40.0` | `2026-12-15T11:05:35Z` | **Record Digital (t, m, s)-Nets, Linear Ordered Orthogonal Arrays, and Dual NRT-Metric Codes over GF(7), GF(8), and GF(9)** | [`10.5281/zenodo.25234431`](https://doi.org/10.5281/zenodo.25234431) | [`releases/323-record-mint-digital-nets-gf7-gf8-gf9/`](releases/323-record-mint-digital-nets-gf7-gf8-gf9/) |

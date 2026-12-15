@@ -1,0 +1,24 @@
+{
+  "verified_at_utc": "2026-12-15T11:07:55Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A103139 (rev #30, May 9, 2021, https://oeis.org/A103139) gives exact values only through n=11 (a(11)=73) and lower bounds 345 (n=24), 405 (26), 438 (27), 471 (28), 504 (29), 540 (30), 576 (31), 614 (32), 654 (33), 693 (34), 735 (35), 777 (36); Eugen J. Ionascu, Dan Pritikin, and Stephen E. Wright, 'k-Dependence and Domination in Kings Graphs' (https://arxiv.org/abs/math/0608140, Amer. Math. Monthly 115 (2008), 820-836, https://www.jstor.org/stable/27642610) additionally exhibit a 694-king board for n=34 (Figure 1c), state h(K[n,n]) >= (3n^2 - 7)/5 for n <= 35 (which does not exceed the OEIS bounds at these sizes), and prove Theorem 1's (3n^2 + 3)/5 = 471 (n=28) and 654 (n=33). All 12 submitted boards strictly beat these best live records by +1 to +5 kings.",
+  "sources_checked": [
+    "https://oeis.org/A103139",
+    "https://oeis.org/search?q=id:A103139&fmt=text",
+    "https://oeis.org/history?seq=A103139",
+    "https://oeis.org/A103139/b103139.txt",
+    "https://arxiv.org/abs/math/0608140",
+    "https://arxiv.org/html/math/0608140v1",
+    "https://www.jstor.org/stable/27642610",
+    "https://cs.uwaterloo.ca/journals/JIS/VOL12/Ionascu/ionascu.html",
+    "https://arxiv.org/abs/0801.0833",
+    "https://arxiv.org/html/0801.0833v1",
+    "https://arxiv.org/abs/1201.4624",
+    "https://arxiv.org/html/1201.4624v1",
+    "https://cs.uwaterloo.ca/journals/JIS/VOL17/Eroh/eroh4.html",
+    "https://cs.uwaterloo.ca/journals/JIS/VOL17/Eroh/eroh4.tex",
+    "https://oeis.org/A101201",
+    "https://github.com/joelcanary/lattice-density-lean",
+    "https://api.openalex.org/works?filter=cites:W1849334364"
+  ]
+}
