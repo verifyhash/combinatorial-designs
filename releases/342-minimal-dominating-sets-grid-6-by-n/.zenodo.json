@@ -1,0 +1,12 @@
+{
+  "title": "Number of minimal dominating sets of the grid graph P_6 x P_n for n = 1..20",
+  "version": "1.72.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Exact counts of the minimal dominating sets of the grid graph P_6 x P_n for n = 1..20, including the previously unpublished values n = 13..20. Every value is re-derivable with the included zero-dependency verifier."
+}

@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-15T14:26:13Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A286847 (Andrew Howroyd, b-file https://oeis.org/A286847/b286847.txt, 153 terms covering antidiagonals m+n <= 18) publishes row m=6 only through T(6,12) = 155844519542; OEIS A290382 (main diagonal, updated Aug 2026 through a(12)) intersects row 6 only at T(6,6) = 349178, and no dedicated OEIS sequence or public repository covers P_6 x P_n for n >= 13.",
+  "sources_checked": [
+    "https://oeis.org/A286847",
+    "https://oeis.org/A286847/b286847.txt",
+    "https://oeis.org/A290382",
+    "https://oeis.org/A286848",
+    "https://oeis.org/A398747",
+    "https://mathworld.wolfram.com/MinimalDominatingSet.html",
+    "https://mathworld.wolfram.com/GridGraph.html",
+    "https://github.com/chrispbsmolen?tab=repositories"
+  ]
+}

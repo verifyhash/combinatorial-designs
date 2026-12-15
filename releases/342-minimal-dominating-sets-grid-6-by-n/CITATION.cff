@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Number of minimal dominating sets of the grid graph P_6 x P_n for n = 1..20"
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.72.0"
+doi: "10.5281/zenodo.25242449"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"

@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.72.0` | `2026-12-15T14:26:13Z` | **Number of minimal dominating sets of the grid graph P_6 x P_n for n = 1..20** | [`10.5281/zenodo.25242449`](https://doi.org/10.5281/zenodo.25242449) | [`releases/342-minimal-dominating-sets-grid-6-by-n/`](releases/342-minimal-dominating-sets-grid-6-by-n/) |
 | `v1.71.0` | `2026-12-15T14:24:01Z` | **Equilateral-triangle-free point sets in hexagonal sections of the triangular lattice of sides 31, 41, 45 and 49 (OEIS A350547)** | [`10.5281/zenodo.25242398`](https://doi.org/10.5281/zenodo.25242398) | [`releases/341-hexagonal-equilateral-free-a350547-n31-n41-n45-n49/`](releases/341-hexagonal-equilateral-free-a350547-n31-n41-n45-n49/) |
 | `v1.70.0` | `2026-12-15T14:18:26Z` | **Number of minimal dominating sets in the grid graph P_4 x P_n (n <= 46) and P_5 x P_n (n <= 34)** | [`10.5281/zenodo.25242261`](https://doi.org/10.5281/zenodo.25242261) | [`releases/340-minimal-dominating-sets-grid-graph-rows-4-5/`](releases/340-minimal-dominating-sets-grid-graph-rows-4-5/) |
 | `v1.69.0` | `2026-12-15T14:16:23Z` | **Equilateral-triangle-free point sets in side-21 and side-22 hexagonal sections of the triangular lattice (A350547)** | [`10.5281/zenodo.25242202`](https://doi.org/10.5281/zenodo.25242202) | [`releases/339-hexagonal-equilateral-free-a350547-n21-n22/`](releases/339-hexagonal-equilateral-free-a350547-n21-n22/) |
