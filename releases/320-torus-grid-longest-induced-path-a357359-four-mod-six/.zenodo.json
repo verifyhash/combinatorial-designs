@@ -1,0 +1,18 @@
+{
+  "title": "Long induced paths in the n X n torus grid for every n = 4 mod 6",
+  "upload_type": "dataset",
+  "description": "Explicit induced paths with 2n(n-1)/3 - 1 cells in the n X n torus grid graph (OEIS A357359) for every n = 4 mod 6, n >= 10, with a short proof, for example a(22) >= 307 and a(28) >= 503. Includes a zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.55.0",
+  "license": "MIT",
+  "keywords": [
+    "induced path",
+    "torus grid graph",
+    "OEIS A357359",
+    "graph theory"
+  ]
+}

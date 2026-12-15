@@ -1,0 +1,21 @@
+{
+  "verified_at_utc": "2026-12-15T11:19:36Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A357359 (https://oeis.org/A357359) lists exact terms only for n = 3..9 (a(9) = 50), with lower bounds a(n) >= A357358(n)-1 (data end at n = 14, https://oeis.org/A357358) and a(n) >= A331968(n-1) (data end at m = 17, explicit lower bound 2*floor(m/3)*(2m-3*floor(m/3)-2)+5 giving 271, 455, 687, 967, 1295, 1671, 2095, 2567 for n = 22, 28, 34, 40, 46, 52, 58, 64, https://oeis.org/A331968; A357234 notes a planar lower bound of 275 for m = 21, https://oeis.org/A357234). Kroger & Validi (arXiv:2612.04002, Dec 2026, https://arxiv.org/abs/2612.04002) prove exact toroidal optima a(10) = 59, a(20) = 259, and a(23) = 344, with no results for n = 4 (mod 6) at n >= 22. Beluhov (arXiv:2301.01152, https://arxiv.org/abs/2301.01152) proves only asymptotic 2mn/3 + O(m+n) for planar grids without explicit constants.",
+  "sources_checked": [
+    "https://oeis.org/A357359",
+    "https://oeis.org/A357358",
+    "https://oeis.org/A331968",
+    "https://oeis.org/A357234",
+    "https://oeis.org/A357357",
+    "https://oeis.org/A360917",
+    "https://arxiv.org/abs/2612.04002",
+    "https://arxiv.org/abs/2301.01152",
+    "https://arxiv.org/abs/2611.26640",
+    "https://arxiv.org/abs/2611.25268",
+    "https://arxiv.org/abs/2610.20034",
+    "https://arxiv.org/abs/2606.13155",
+    "https://arxiv.org/abs/2603.12400",
+    "https://arxiv.org/abs/2505.13640"
+  ]
+}
