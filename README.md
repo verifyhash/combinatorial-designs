@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.48.0` | `2026-12-15T11:13:58Z` | **Half-dependent kings on the 29 x 29 board: 508 kings, an improved lower bound for OEIS A103139** | [`10.5281/zenodo.25234697`](https://doi.org/10.5281/zenodo.25234697) | [`releases/306-kings-half-dependence-a103139-n29-k508/`](releases/306-kings-half-dependence-a103139-n29-k508/) |
 | `v1.47.0` | `2026-12-15T11:11:52Z` | **Half-dependent kings on the 22 x 22 board: a set of 291 kings, improved lower bound for OEIS A103139** | [`10.5281/zenodo.25234642`](https://doi.org/10.5281/zenodo.25234642) | [`releases/305-kings-half-dependence-a103139-n22-k291/`](releases/305-kings-half-dependence-a103139-n22-k291/) |
 | `v1.46.0` | `2026-12-15T11:10:34Z` | **Kings on the n x n torus attacking at most four others: a(24) = 345, a(26) = 405, a(32) = 614, a(36) = 777 and a(19) >= 215** | [`10.5281/zenodo.25234604`](https://doi.org/10.5281/zenodo.25234604) | [`releases/304-torus-kings-4-dependence-a101201-n19-n36/`](releases/304-torus-kings-4-dependence-a101201-n19-n36/) |
 | `v1.45.0` | `2026-12-15T11:09:11Z` | **Kings on the n x n torus attacking at most four others: a(21) = 264 and a(22) = 290** | [`10.5281/zenodo.25234570`](https://doi.org/10.5281/zenodo.25234570) | [`releases/303-torus-kings-4-dependence-a101201-n21-n22/`](releases/303-torus-kings-4-dependence-a101201-n21-n22/) |
