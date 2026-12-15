@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Half-dependent kings on the 22 x 22 board: a set of 291 kings, improved lower bound for OEIS A103139"
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.47.0"
+doi: "10.5281/zenodo.25234642"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+license: MIT
+date-released: "2026-12-15"

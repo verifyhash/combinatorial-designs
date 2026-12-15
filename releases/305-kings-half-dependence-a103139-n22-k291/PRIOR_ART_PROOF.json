@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-15T11:11:52Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A103139 (https://oeis.org/A103139, exact through n=11, comments listing lower bounds for n>=11) and Ionascu, Pritikin & Wright, 'k-Dependence and Domination in Kings Graphs' (https://arxiv.org/abs/math/0608140; Amer. Math. Monthly 115 (2008), 820-836, https://www.jstor.org/stable/27642610) both give a(22) >= 289 (README also notes an earlier VerifyHash dataset with 290 kings, which 291 strictly beats).",
+  "sources_checked": [
+    "https://oeis.org/A103139",
+    "https://oeis.org/A103139/internal",
+    "https://oeis.org/A103139/b103139.txt",
+    "https://arxiv.org/abs/math/0608140",
+    "https://www.jstor.org/stable/27642610",
+    "https://cs.uwaterloo.ca/journals/JIS/VOL12/Ionascu/ionascu.html",
+    "https://cs.uwaterloo.ca/journals/JIS/VOL17/Eroh/eroh4.html",
+    "https://arxiv.org/abs/1201.4624",
+    "https://api.openalex.org/works?filter=cites:W1849334364",
+    "https://zenodo.org/api/records?q=A103139"
+  ]
+}

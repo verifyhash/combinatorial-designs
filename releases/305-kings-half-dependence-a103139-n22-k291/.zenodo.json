@@ -1,0 +1,18 @@
+{
+  "title": "Half-dependent kings on the 22 x 22 board: a set of 291 kings, improved lower bound for OEIS A103139",
+  "upload_type": "dataset",
+  "description": "An explicit set of 291 kings on the 22 x 22 board in which every king attacks at most as many kings as empty squares, improving the published lower bound 289 for OEIS A103139 at n = 22, with a zero-dependency verifier. Lower bound only.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.47.0",
+  "license": "MIT",
+  "keywords": [
+    "kings graph",
+    "half-dependent set",
+    "OEIS A103139",
+    "discrete geometry"
+  ]
+}
