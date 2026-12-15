@@ -1,0 +1,18 @@
+{
+  "title": "No three adjacent ones in a line in a binary matrix: a(n) >= n^2/2 + 2 for even n and (n^2+3)/2 for odd n, all n >= 17 (OEIS A181018)",
+  "upload_type": "dataset",
+  "description": "A proved lower bound for OEIS A181018 for every n >= 17, above the general lower bounds in the entry: a(n) >= n^2/2 + 2 for even n and a(n) >= (n^2+3)/2 for odd n. Explicit matrices for n = 17..30, repeatable row and column bands that extend them to all larger n, and a zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.56.0",
+  "license": "MIT",
+  "keywords": [
+    "binary matrix",
+    "no three in a row",
+    "OEIS A181018",
+    "combinatorics"
+  ]
+}

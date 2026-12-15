@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-15T11:20:15Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A181018 (rev. #81, Oct 6 2025, https://oeis.org/A181018): exact terms end at a(16) = 130; strongest general lower bound for all n >= 17 is a(n) >= ceiling(n^2/2) via the 4x2 periodic block [1100; 0011] (Juhani Heino / Jaakko Himberg, Aug 11 2015), alongside a(n) >= ceiling(2n/3)^2 and a(3k) >= 2k(2k+1) (M. F. Hasler, Jul 17 2015).",
+  "sources_checked": [
+    "https://oeis.org/A181018",
+    "https://oeis.org/search?q=id:A181018&fmt=text",
+    "https://oeis.org/history?seq=A181018",
+    "https://oeis.org/A181018/a181018.py.txt",
+    "https://oeis.org/A181018/a181018.java.txt",
+    "https://oeis.org/A181019",
+    "https://oeis.org/A181019/b181019.txt",
+    "https://codegolf.stackexchange.com/questions/68678/tic-tac-toe-with-only-crosses",
+    "https://codegolf.stackexchange.com/questions/76633/tic-tac-toe-with-only-crosses-as-quick-as-possible"
+  ]
+}

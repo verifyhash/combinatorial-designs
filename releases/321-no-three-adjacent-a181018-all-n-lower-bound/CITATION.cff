@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "No three adjacent ones in a line in a binary matrix: a(n) >= n^2/2 + 2 for even n and (n^2+3)/2 for odd n, all n >= 17 (OEIS A181018)"
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.56.0"
+doi: "10.5281/zenodo.25234981"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+license: MIT
+date-released: "2026-12-15"
