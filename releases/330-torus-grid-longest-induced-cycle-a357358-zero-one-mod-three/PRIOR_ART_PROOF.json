@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-15T11:34:16Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A357358 (https://oeis.org/A357358, retrieved 2026-12-15): exact terms only for n = 3..14 (6, 8, 15, 20, 28, 40, 48, 58, 73, 88, 104, 126; Pontus von Brömssen & Elijah Beregovsky, 2022) and asymptotic a(n) ~ 2*n^2/3, with no terms for n >= 15 and no explicit general-n torus construction. Related planar grid results: OEIS A357357 (https://oeis.org/A357357) up to n = 17 (a_grid(15) = 140, a_grid(17) = 180, implying weaker (n-1)x(n-1) embeddings such as a_torus(16) >= 140 and a_torus(18) >= 180) and Nikolai Beluhov (2023, https://arxiv.org/abs/2301.01152, Proposition 3) giving 2mn/3 + O(m+n) for grid graphs.",
+  "sources_checked": [
+    "https://oeis.org/A357358",
+    "https://oeis.org/A357358/b357358.txt",
+    "https://oeis.org/A357357",
+    "https://oeis.org/A357359",
+    "https://oeis.org/A331968",
+    "https://oeis.org/A360915",
+    "https://arxiv.org/abs/2301.01152",
+    "https://arxiv.org/abs/2311.15899",
+    "https://arxiv.org/abs/2610.20034"
+  ]
+}

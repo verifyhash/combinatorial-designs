@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.62.0` | `2026-12-15T11:34:16Z` | **Longest induced cycles in the n X n torus grid: constructions for all n = 0, 1 mod 3, and a(19) = 228** | [`10.5281/zenodo.25235681`](https://doi.org/10.5281/zenodo.25235681) | [`releases/330-torus-grid-longest-induced-cycle-a357358-zero-one-mod-three/`](releases/330-torus-grid-longest-induced-cycle-a357358-zero-one-mod-three/) |
 | `v1.61.0` | `2026-12-15T11:31:13Z` | **Exact lower matching numbers of the n X n torus grid graph for n = 17, 19, 20, 22** | [`10.5281/zenodo.25235552`](https://doi.org/10.5281/zenodo.25235552) | [`releases/329-torus-grid-lower-matching-a378763/`](releases/329-torus-grid-lower-matching-a378763/) |
 | `v1.60.0` | `2026-12-15T11:30:36Z` | **Longest induced cycles in the n X n torus grid: exact values for all n = 2 mod 3 and n = 15** | [`10.5281/zenodo.25235509`](https://doi.org/10.5281/zenodo.25235509) | [`releases/328-torus-grid-longest-induced-cycle-a357358/`](releases/328-torus-grid-longest-induced-cycle-a357358/) |
 | `v1.59.0` | `2026-12-15T11:24:41Z` | **No three adjacent ones in a line in a binary matrix: a(n) <= n^2/2 + n/6 + O(1), so a(n) ~ n^2/2 (OEIS A181018)** | [`10.5281/zenodo.25235155`](https://doi.org/10.5281/zenodo.25235155) | [`releases/325-no-three-adjacent-a181018-all-n-upper-bound/`](releases/325-no-three-adjacent-a181018-all-n-upper-bound/) |
