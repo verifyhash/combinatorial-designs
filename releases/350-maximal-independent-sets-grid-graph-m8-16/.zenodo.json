@@ -1,0 +1,12 @@
+{
+  "title": "Maximal independent sets in the m x n rectangular grid graph: exact counts for m = 8..16",
+  "version": "1.79.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Exact values of T(m,n), the number of maximal independent sets in the m x n rectangular grid graph, for 8 <= m <= 16 and n beyond the range of every published table, together with an independent exact verifier."
+}

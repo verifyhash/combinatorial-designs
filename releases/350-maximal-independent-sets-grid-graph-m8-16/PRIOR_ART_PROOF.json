@@ -1,0 +1,25 @@
+{
+  "verified_at_utc": "2026-12-15T20:06:33Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A197054 b-file (Andrew Howroyd, 780 terms = first 39 antidiagonals, m+n<=40, https://oeis.org/A197054/b197054.txt); OEIS A293177 (52 terms, m<=10, n<=8, https://oeis.org/A293177); OEIS A197048 b-file (main diagonal T(n,n) for n<=22, https://oeis.org/A197048/b197048.txt); fixed-width OEIS b-files only for widths m<=7 (A000931, A006355, A197049-A197053); S. Oh, Discrete Math. 340 (2017) 2762-2768 (https://arxiv.org/abs/1709.03678) Table 1 (m<=10, n<=8) plus a 5-digit floating-point estimate 2.0932...x10^302 for T(8,380).",
+  "sources_checked": [
+    "https://oeis.org/A293177",
+    "https://oeis.org/A197054",
+    "https://oeis.org/A197054/b197054.txt",
+    "https://oeis.org/A197048",
+    "https://oeis.org/A197048/b197048.txt",
+    "https://oeis.org/A197049",
+    "https://oeis.org/A197049/b197049.txt",
+    "https://oeis.org/A197050",
+    "https://oeis.org/A197050/b197050.txt",
+    "https://oeis.org/A197051",
+    "https://oeis.org/A197051/b197051.txt",
+    "https://oeis.org/A197052",
+    "https://oeis.org/A197052/b197052.txt",
+    "https://oeis.org/A197053",
+    "https://oeis.org/A197053/b197053.txt",
+    "https://arxiv.org/abs/1709.03678",
+    "https://arxiv.org/abs/2506.22317",
+    "https://mathworld.wolfram.com/MaximalIndependentVertexSet.html"
+  ]
+}
