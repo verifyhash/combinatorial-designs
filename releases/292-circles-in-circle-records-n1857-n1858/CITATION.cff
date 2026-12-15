@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Improved Packings of Equal Circles in a Unit Circle for n = 1857, 1858"
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"
+doi: "10.5281/zenodo.25228301"
+version: "1.36.0"
+date-released: "2026-12-15"
+license: MIT

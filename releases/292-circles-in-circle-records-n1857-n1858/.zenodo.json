@@ -1,0 +1,18 @@
+{
+  "title": "Improved Packings of Equal Circles in a Unit Circle for n = 1857, 1858",
+  "upload_type": "dataset",
+  "description": "Equal-circle packings in the unit circle (n=1857, 1858) whose common radius strictly exceeds the best-known values listed on Packomania (30-Nov-2026). Exact integer verifier included.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.36.0",
+  "license": "MIT",
+  "keywords": [
+    "circle packing",
+    "equal circles in a circle",
+    "Packomania",
+    "exact verification"
+  ]
+}

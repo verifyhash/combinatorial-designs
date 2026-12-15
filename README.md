@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.36.0` | `2026-12-15T08:06:36Z` | **Improved Packings of Equal Circles in a Unit Circle for n = 1857, 1858** | [`10.5281/zenodo.25228301`](https://doi.org/10.5281/zenodo.25228301) | [`releases/292-circles-in-circle-records-n1857-n1858/`](releases/292-circles-in-circle-records-n1857-n1858/) |
 | `v1.35.0` | `2026-12-15T07:38:07Z` | **No three adjacent ones in a line in a binary matrix: a(19) = 182 and a(20) = 202 (OEIS A181018)** | [`10.5281/zenodo.25227550`](https://doi.org/10.5281/zenodo.25227550) | [`releases/315-no-three-adjacent-a181018-n19-n20-exact/`](releases/315-no-three-adjacent-a181018-n19-n20-exact/) |
 | `v1.34.0` | `2026-12-15T07:11:51Z` | **Improved Packings of Equal Circles in a Unit Circle for n = 1846, 1849, 1850** | [`10.5281/zenodo.25226900`](https://doi.org/10.5281/zenodo.25226900) | [`releases/290-circles-in-circle-records-n1846-n1850/`](releases/290-circles-in-circle-records-n1846-n1850/) |
 | `v1.33.0` | `2026-12-15T06:16:03Z` | **A point set of 21 points with many crossing-free matchings** | [`10.5281/zenodo.25225177`](https://doi.org/10.5281/zenodo.25225177) | [`releases/273-crossing-free-matchings-21-points-81668194/`](releases/273-crossing-free-matchings-21-points-81668194/) |
