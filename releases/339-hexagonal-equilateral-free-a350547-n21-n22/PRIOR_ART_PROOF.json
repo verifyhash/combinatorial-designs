@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-15T14:16:23Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "No published values or direct bounds exist for n >= 21. Live OEIS A350547 (https://oeis.org/A350547) lists exact values for n = 0..6 and bounds up to a(9) >= 60; Devin Liu (2026-12-11, https://zenodo.org/records/25098600) gives a(9) >= 61; Zachary DeStefano's companion table (https://mathmasterzach.pages.dev/Math/A350547.html) stops at a(20) >= 142; and the strongest prior published bound is monotonicity from VerifyHash's a(20) >= 158 (2026-12-15, https://zenodo.org/records/25239245, DOI 10.5281/zenodo.25239245), giving a(21), a(22) >= 158, strictly beaten by a(21) >= 167 and a(22) >= 175.",
+  "sources_checked": [
+    "https://oeis.org/A350547",
+    "https://oeis.org/history?seq=A350547",
+    "https://mathmasterzach.pages.dev/Math/A350547.html",
+    "https://zenodo.org/records/25239245",
+    "https://zenodo.org/records/25239266",
+    "https://zenodo.org/records/25239278",
+    "https://zenodo.org/records/25098600",
+    "https://oeis.org/A240114",
+    "https://oeis.org/A008893",
+    "https://github.com/verifyhash/combinatorial-designs/releases"
+  ]
+}

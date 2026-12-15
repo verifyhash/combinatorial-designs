@@ -1,0 +1,11 @@
+{
+  "title": "Equilateral-triangle-free point sets in side-21 and side-22 hexagonal sections of the triangular lattice (A350547)",
+  "version": "1.69.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ]
+}

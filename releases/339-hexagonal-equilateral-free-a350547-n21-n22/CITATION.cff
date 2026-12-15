@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Equilateral-triangle-free point sets in side-21 and side-22 hexagonal sections of the triangular lattice (A350547)"
+authors:
+  - name: "VerifyHash"
+version: "1.69.0"
+doi: "10.5281/zenodo.25242202"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
