@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-15T23:44:16Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Jehyun Lee and Melissa Keranen, 'Uniformly resolvable decompositions of K_v into 1-factors and odd n-star factors' (arXiv:2504.15148, 2025-04-21, https://arxiv.org/abs/2504.15148, Theorem 5.2): for odd n >= 3 and even m = v/(n+1) >= 4, settles (K_2,K_{1,n})-URD(v;r,s) only for r >= m + 2n - 1 (for v=180, n=5, m=30: r >= 39, i.e., s <= 84) and explicitly leaves r < m + 2n - 1 open; companion papers arXiv:2312.09371 (Australas. J. Combin. 92(2), 2025) and arXiv:2504.15142 settle only r=1 (inapplicable to v=180, where r == 9 mod 10).",
+  "sources_checked": [
+    "https://arxiv.org/abs/2504.15148",
+    "https://arxiv.org/html/2504.15148v1",
+    "https://arxiv.org/abs/2504.15142",
+    "https://arxiv.org/abs/2312.09371",
+    "https://doi.org/10.37099/mtu.dc.etdr/1940",
+    "https://export.arxiv.org/api/query?search_query=all:%22uniformly+resolvable%22&sortBy=submittedDate&sortOrder=descending&max_results=20",
+    "https://api.openalex.org/works?filter=title.search:%22uniformly+resolvable%22&sort=publication_year:desc&per-page=50",
+    "https://api.crossref.org/works?query.title=uniformly+resolvable+star&rows=25&sort=published&order=desc",
+    "https://api.github.com/search/repositories?q=user:verifyhash+urd+OR+resolvable"
+  ]
+}

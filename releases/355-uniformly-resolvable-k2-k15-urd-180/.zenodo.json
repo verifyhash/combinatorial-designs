@@ -1,0 +1,12 @@
+{
+  "title": "(K_2,K_{1,5})-URD(180;9,102)",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.84.0",
+  "license": "mit",
+  "description": "A verified uniformly resolvable decomposition of K_180 into 9 one-factors and 102 spanning K_{1,5}-factors, with a zero-dependency exact verifier."
+}

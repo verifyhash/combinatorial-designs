@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "(K_2,K_{1,5})-URD(180;9,102)"
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.84.0"
+doi: "10.5281/zenodo.25260205"
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
