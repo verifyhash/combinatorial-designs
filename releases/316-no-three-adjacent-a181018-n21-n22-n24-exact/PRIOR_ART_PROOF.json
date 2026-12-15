@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-15T08:14:59Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A181018 (https://oeis.org/A181018): exact data end at a(16)=130 (a(13)-a(16) by Peter J. Taylor, Jan 2016). For larger n it gives only the general lower bounds ceiling(2n/3)^2 (M. F. Hasler) and ceiling(n^2/2) (Juhani Heino, 2015), i.e. 221, 242 and 288 for n=21, 22 and 24. No published exact value or matching upper bound for these n was found.",
+  "sources_checked": [
+    "https://oeis.org/A181018 (full entry read via a fetch agent: 16 terms, ends at a(16)=130; lower bounds ceiling(2n/3)^2 and ceiling(n^2/2); no exact values or upper bounds for n>=17)",
+    "https://oeis.org/A181018/b181018.txt (read: only n=1..16)",
+    "https://oeis.org/A181018/a181018.java.txt (Peter J. Taylor DP program, read: main loop covers n=1..13 only)",
+    "https://oeis.org/A181018/a181018.py.txt (Manfred Scheucher LP generator, read: no values)",
+    "https://oeis.org/A181019 (rectangular table T(n,k) whose diagonal is A181018; seen in search results only)",
+    "https://oeis.org/A261212 (fully symmetric variant, a(n) <= A181018(n); seen in search results only)",
+    "https://arxiv.org/pdf/2609.25133 (certified no-three-in-line computations; search result only, concerns general collinearity, a different problem)",
+    "https://arxiv.org/pdf/2209.01447 (extensible no-three-in-line; search result only, different problem)",
+    "WebSearch restricted by query to eprint.iacr.org: no relevant result returned (the site operator may not have been honoured)",
+    "WebSearch for GitHub, Zenodo and VerifyHash datasets on A181018: no competing values found"
+  ]
+}
