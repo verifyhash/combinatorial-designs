@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-15T13:00:50Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A350547 (https://oeis.org/A350547) gives exact a(0..6) = 1,4,9,15,22,28,36 and lower bounds a(7)>=44, a(8)>=52, a(9)>=60; Devin Liu (2026-12-11, https://zenodo.org/records/25098600) gives a(9)>=61; Z. DeStefano (https://mathmasterzach.pages.dev/Math/A350547.html) gives the strongest live published lower bounds for n=10..20: a(10)>=66, a(11)>=74, a(12)>=82, a(13)>=94, a(14)>=98, a(15)>=106, a(16)>=116, a(17)>=126, a(18)>=132, a(19)>=136, a(20)>=142.",
+  "sources_checked": [
+    "https://oeis.org/A350547",
+    "https://oeis.org/search?q=id:A350547&fmt=text",
+    "https://oeis.org/A350547/b350547.txt",
+    "https://mathmasterzach.pages.dev/Math/A350547.html",
+    "https://zenodo.org/records/25098600",
+    "https://oeis.org/A240114",
+    "https://oeis.org/A008893",
+    "https://arxiv.org/abs/2405.12321"
+  ]
+}
