@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-15T23:06:22Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "J. Lee and M. Keranen, 'Uniformly resolvable decompositions of K_v into 1-factors and odd n-star factors' (arXiv:2504.15148v1, 21 Apr 2025, https://arxiv.org/abs/2504.15148), Theorem 5.1 settles (K_2, K_{1,n})-URD(K_v; r, s) for v = m(n+1) with odd n >= 3 and odd m >= 3 only for r >= m + n - 1 (explicitly excluding all r < m + n - 1); companion preprints J. Lee and M. Keranen, arXiv:2504.15142v1 (https://arxiv.org/abs/2504.15142) and arXiv:2312.09371 / Australas. J. Combin. 92(2) (2025) 116-141 (https://arxiv.org/abs/2312.09371) settle only r = 1; J. Lee's 2025 PhD dissertation (https://digitalcommons.mtu.edu/etdr/1940) confirms small r > 1 remains open for odd n >= 5.",
+  "sources_checked": [
+    "https://arxiv.org/abs/2504.15148",
+    "https://arxiv.org/html/2504.15148v1",
+    "https://arxiv.org/abs/2504.15142",
+    "https://arxiv.org/html/2504.15142v1",
+    "https://arxiv.org/abs/2312.09371",
+    "https://arxiv.org/html/2312.09371v1",
+    "https://digitalcommons.mtu.edu/etdr/1940",
+    "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2504.15148",
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.disc.2016.02.016",
+    "https://api.openalex.org/works?filter=title.search:%22uniformly+resolvable%22&sort=publication_year:desc&per-page=50",
+    "https://export.arxiv.org/api/query?search_query=all:%22uniformly+resolvable%22&sortBy=submittedDate&sortOrder=descending&max_results=30"
+  ]
+}

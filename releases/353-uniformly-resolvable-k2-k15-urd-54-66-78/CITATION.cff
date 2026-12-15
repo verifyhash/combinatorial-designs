@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these designs, please cite this record."
+title: "Uniformly resolvable (K_2, K_{1,5})-decompositions URD(K_v; r, s) of K_54, K_66 and K_78"
+authors:
+  - name: "VerifyHash"
+version: "1.82.0"
+doi: "10.5281/zenodo.25259085"
+date-released: 2026-12-15
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"

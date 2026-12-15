@@ -1,0 +1,12 @@
+{
+  "title": "Uniformly resolvable (K_2, K_{1,5})-decompositions URD(K_v; r, s) of K_54, K_66 and K_78",
+  "version": "1.82.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Explicit verified (K_2, K_{1,5})-URD(K_v; r, s) designs for (v,r,s) = (54,3,30), (66,5,36) and (78,7,42), each a partition of E(K_v) into r 1-factors and s K_{1,5}-factors."
+}

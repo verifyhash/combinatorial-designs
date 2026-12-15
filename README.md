@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.82.0` | `2026-12-15T23:06:22Z` | **Uniformly resolvable (K_2, K_{1,5})-decompositions URD(K_v; r, s) of K_54, K_66 and K_78** | [`10.5281/zenodo.25259085`](https://doi.org/10.5281/zenodo.25259085) | [`releases/353-uniformly-resolvable-k2-k15-urd-54-66-78/`](releases/353-uniformly-resolvable-k2-k15-urd-54-66-78/) |
 | `v1.81.0` | `2026-12-15T21:20:46Z` | **Maximal independent sets in the 11 x n and 12 x n king graphs, n <= 2000** | [`10.5281/zenodo.25255453`](https://doi.org/10.5281/zenodo.25255453) | [`releases/352-maximal-independent-sets-king-graph-11-12-x-n/`](releases/352-maximal-independent-sets-king-graph-11-12-x-n/) |
 | `v1.80.0` | `2026-12-15T20:43:10Z` | **Maximal independent sets in the m x n rectangular grid graph: exact counts for m = 17 and m = 18** | [`10.5281/zenodo.25254229`](https://doi.org/10.5281/zenodo.25254229) | [`releases/351-maximal-independent-sets-grid-graph-rows-17-18/`](releases/351-maximal-independent-sets-grid-graph-rows-17-18/) |
 | `v1.79.0` | `2026-12-15T20:06:33Z` | **Maximal independent sets in the m x n rectangular grid graph: exact counts for m = 8..16** | [`10.5281/zenodo.25253304`](https://doi.org/10.5281/zenodo.25253304) | [`releases/350-maximal-independent-sets-grid-graph-m8-16/`](releases/350-maximal-independent-sets-grid-graph-m8-16/) |
