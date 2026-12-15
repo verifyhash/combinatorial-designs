@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Long induced paths in the n X n torus grid for every multiple of 3"
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.54.0"
+doi: "10.5281/zenodo.25234907"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+license: MIT
+date-released: "2026-12-15"

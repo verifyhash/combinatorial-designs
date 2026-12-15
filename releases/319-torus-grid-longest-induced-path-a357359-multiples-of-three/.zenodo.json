@@ -1,0 +1,18 @@
+{
+  "title": "Long induced paths in the n X n torus grid for every multiple of 3",
+  "upload_type": "dataset",
+  "description": "An explicit induced path with (2n-3)(n+1)/3 cells in the n X n torus grid graph (OEIS A357359) for every n >= 12 divisible by 3, with proof, for example 375 cells for n = 24 and 476 for n = 27. Includes a zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.54.0",
+  "license": "MIT",
+  "keywords": [
+    "induced path",
+    "torus grid graph",
+    "OEIS A357359",
+    "graph theory"
+  ]
+}
