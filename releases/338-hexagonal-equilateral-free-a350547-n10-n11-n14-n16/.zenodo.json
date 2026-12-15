@@ -1,0 +1,17 @@
+{
+  "title": "Equilateral-triangle-free point sets in hexagonal sections of the triangular lattice: a(10) >= 67, a(11) >= 75, a(14) >= 100, a(16) >= 120 (OEIS A350547)",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.68.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "keywords": [
+    "OEIS A350547",
+    "triangular lattice",
+    "equilateral triangle free",
+    "combinatorics"
+  ]
+}

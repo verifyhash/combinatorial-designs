@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-15T13:42:26Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Z. DeStefano, Notes on A350547 (https://mathmasterzach.pages.dev/Math/A350547.html): a(10) >= 66, a(11) >= 74, a(14) >= 98, a(16) >= 116 (also a(12) >= 82, a(13) >= 94, a(15) >= 106, a(17) >= 126, a(18) >= 132, a(19) >= 136, a(20) >= 142). OEIS A350547 (https://oeis.org/A350547) lists exact a(0..6) = 1,4,9,15,22,28,36 and a(7) >= 44, a(8) >= 52, a(9) >= 60. Zenodo records cover only disjoint n: D. Liu (https://doi.org/10.5281/zenodo.25098600) gives a(9) >= 61; earlier VerifyHash datasets (https://doi.org/10.5281/zenodo.25239245, https://doi.org/10.5281/zenodo.25239266, https://doi.org/10.5281/zenodo.25239278) cover n = 12, 15, 17, 18, 19, 20.",
+  "sources_checked": [
+    "https://oeis.org/A350547",
+    "https://oeis.org/search?q=id:A350547&fmt=text",
+    "https://mathmasterzach.pages.dev/Math/A350547.html",
+    "https://oeis.org/A008893",
+    "https://oeis.org/A240114",
+    "https://doi.org/10.5281/zenodo.25098600",
+    "https://doi.org/10.5281/zenodo.25239245",
+    "https://doi.org/10.5281/zenodo.25239266",
+    "https://doi.org/10.5281/zenodo.25239278",
+    "https://zenodo.org/api/records?q=A350547",
+    "https://export.arxiv.org/api/query?search_query=all:A350547+OR+(all:equilateral+AND+all:hexagonal+AND+all:lattice+AND+all:triangle-free)"
+  ]
+}
