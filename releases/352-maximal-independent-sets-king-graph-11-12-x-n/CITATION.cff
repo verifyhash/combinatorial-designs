@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Maximal independent sets in the 11 x n and 12 x n king graphs, n <= 2000"
+authors:
+  - name: "VerifyHash"
+version: "1.81.0"
+date-released: "2026-12-15"
+license: MIT
+doi: "10.5281/zenodo.25255453"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"

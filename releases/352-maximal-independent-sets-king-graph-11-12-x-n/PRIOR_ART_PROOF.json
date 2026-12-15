@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-15T21:20:46Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A332347 (Andrew Howroyd, b-file b332347.txt, 496 terms covering antidiagonals m+n <= 32): T(11,n) published only for n <= 21 (max T(11,21) = 755812525343885682905563) and T(12,n) published only for n <= 20 (max T(12,20) = 5912522817179907812265262), https://oeis.org/A332347 and https://oeis.org/A332347/b332347.txt; row generating functions/recurrences published on OEIS only for m <= 4 (A000931, A107383, A332348, A332349), and main diagonal A288956 only for n <= 18 (https://oeis.org/A288956).",
+  "sources_checked": [
+    "https://oeis.org/A332347",
+    "https://oeis.org/A332347/b332347.txt",
+    "https://oeis.org/A332348",
+    "https://oeis.org/A332349",
+    "https://oeis.org/A288956",
+    "https://oeis.org/A107383",
+    "https://mathworld.wolfram.com/KingGraph.html",
+    "https://mathworld.wolfram.com/MaximalIndependentVertexSet.html",
+    "https://github.com/verifyhash",
+    "https://arxiv.org/ (API query for king graph maximal independent sets)",
+    "https://zenodo.org/ (API query for king graph maximal independent sets)"
+  ]
+}

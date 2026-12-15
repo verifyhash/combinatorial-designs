@@ -1,0 +1,11 @@
+{
+  "title": "Maximal independent sets in the 11 x n and 12 x n king graphs, n <= 2000",
+  "version": "1.81.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ]
+}
