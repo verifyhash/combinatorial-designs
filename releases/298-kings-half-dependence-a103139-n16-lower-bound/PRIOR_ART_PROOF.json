@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-15T11:06:51Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "a(16) >= 153 (lower bound for n=16; exact values end at n=11 with a(11)=73), listed in OEIS A103139 (https://oeis.org/A103139, rev. #30) and consistent with Ionascu, Pritikin & Wright (arXiv:math/0608140 / Amer. Math. Monthly 115, 2008), Howard, Ionascu & Woolbright (JIS 12, 2009), and Bullington, Eroh & Winters (JIS 17, 2014).",
+  "sources_checked": [
+    "https://oeis.org/A103139",
+    "https://oeis.org/search?q=id:A103139&fmt=text",
+    "https://oeis.org/history?seq=A103139",
+    "https://arxiv.org/abs/math/0608140",
+    "https://arxiv.org/pdf/math/0608140",
+    "https://cs.uwaterloo.ca/journals/JIS/VOL12/Ionascu/ionascu.pdf",
+    "https://arxiv.org/abs/1201.4624",
+    "https://cs.uwaterloo.ca/journals/JIS/VOL17/Eroh/eroh4.pdf"
+  ]
+}

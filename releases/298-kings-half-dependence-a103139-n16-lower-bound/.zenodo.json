@@ -1,0 +1,18 @@
+{
+  "title": "154 half-dependent kings on the 16 x 16 board: a(16) >= 154",
+  "upload_type": "dataset",
+  "description": "An explicit set of 154 kings on the 16 x 16 board in which every king attacks at most as many kings as empty squares, improving the lower bound 153 listed in OEIS A103139 for n = 16, with a zero-dependency verifier. Lower bound only.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.41.0",
+  "license": "MIT",
+  "keywords": [
+    "kings graph",
+    "half-dependent set",
+    "OEIS A103139",
+    "discrete geometry"
+  ]
+}
