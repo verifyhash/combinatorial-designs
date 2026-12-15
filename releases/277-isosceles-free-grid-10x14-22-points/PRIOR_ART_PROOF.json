@@ -1,0 +1,23 @@
+{
+  "verified_at_utc": "2026-12-15T02:49:23Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A271914 (https://oeis.org/A271914, b-file by C. W. Wu and A. C. Özgen, terms 1..253, n+k <= 23). T(10,14) is not listed. The best bound implied by monotonicity (Wu, arXiv:1605.00180, Lemma 4) is T(10,14) >= max(T(10,13), T(9,14)) = 20. No published explicit value or lower bound for T(10,14) was found.",
+  "sources_checked": [
+    "https://oeis.org/A271914 (live entry, comments, formulas, revision history)",
+    "https://oeis.org/A271914/b271914.txt (live b-file, parsed in full: terms 1..253, i.e. n+k <= 23)",
+    "https://oeis.org/A271914/a271914_2.txt (Özgen, witnesses and method for a(124), a(133), a(179)-a(253); definition and value tables read, pattern-searched for lower bounds beyond n+k = 23)",
+    "https://oeis.org/A271907 and https://oeis.org/A271907/a271907.txt (square-grid diagonal)",
+    "https://arxiv.org/abs/1605.00180 (C. W. Wu, Section 6: T(n,k) properties and constructions)",
+    "https://arxiv.org/abs/2611.35008 (Korsky, Avoiding Isosceles Triangles in the Integer Grid; asymptotic linear bound)",
+    "https://arxiv.org/abs/2610.04194 (Sparse coloring for isosceles-free grids; keyword search of text)",
+    "https://arxiv.org/abs/2606.26399 (Geometry-Aware MCTS; keyword search of text, square grids)",
+    "https://arxiv.org/abs/2511.02864 (AlphaEvolve, Problem 6.59; keyword search of text, square grids)",
+    "https://arxiv.org/abs/2503.11061 (Generative Modeling for Mathematical Discovery; keyword search of text, square grids)",
+    "https://arxiv.org/abs/2601.14465 (Avoiding configurations of small size in the square grid; keyword search of text)",
+    "https://github.com/juice-jpg/OEIS-A271914-H3-Proof (README: T(n,3) only)",
+    "https://github.com/lefttosolve2/open-math-agents/pull/83330 (T(6,12) >= 17 counterexample only)",
+    "https://lefttosolve.com/p/oeis-a271914",
+    "https://github.com/google-deepmind/alphaevolve_repository_of_problems/issues/31 (search result only; 100x100 square grid)",
+    "Zenodo and GitHub API searches for A271914 and isosceles grid sets; an eprint.iacr.org-targeted web search returned no relevant ePrint item"
+  ]
+}

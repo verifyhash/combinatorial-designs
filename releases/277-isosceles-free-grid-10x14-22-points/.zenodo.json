@@ -1,0 +1,12 @@
+{
+  "title": "22 points in the 10 x 14 grid with no isosceles triangle",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.29.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "description": "Witness that T(10,14) >= 22 for OEIS A271914 (isosceles-free point sets in rectangular grids); implied prior bound 20."
+}

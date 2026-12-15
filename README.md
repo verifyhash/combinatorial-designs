@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.29.0` | `2026-12-15T02:49:23Z` | **22 points in the 10 x 14 grid with no isosceles triangle** | [`10.5281/zenodo.25219670`](https://doi.org/10.5281/zenodo.25219670) | [`releases/277-isosceles-free-grid-10x14-22-points/`](releases/277-isosceles-free-grid-10x14-22-points/) |
 | `v1.28.0` | `2026-12-15T02:14:16Z` | **Sixteen Improved Lower Bounds for Permutation Codes Under the Kendall tau-Metric in S_7 and S_8** | [`10.5281/zenodo.25218996`](https://doi.org/10.5281/zenodo.25218996) | [`releases/285-record-kendall-tau-permutation-codes-s7-s8/`](releases/285-record-kendall-tau-permutation-codes-s7-s8/) |
 | `v1.27.0` | `2026-12-14T22:15:55Z` | **A point set of 17 points with 1,337,837 crossing-free matchings** | [`10.5281/zenodo.25213763`](https://doi.org/10.5281/zenodo.25213763) | [`releases/267-crossing-free-matchings-17-points-1337837/`](releases/267-crossing-free-matchings-17-points-1337837/) |
 | `v1.26.0` | `2026-12-14T22:13:25Z` | **Explicit Binary 3-Deletion-Correcting Codes of Lengths 16 and 18 (L_2(16,3) >= 44, L_2(18,3) >= 85)** | [`10.5281/zenodo.25213686`](https://doi.org/10.5281/zenodo.25213686) | [`releases/272-record-binary-3-deletion-codes-n16-n18/`](releases/272-record-binary-3-deletion-codes-n16-n18/) |
