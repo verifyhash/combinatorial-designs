@@ -1,0 +1,19 @@
+{
+  "title": "Number of maximal matchings in the grid graph P_m x P_n for 4 <= m <= 11 and m + n >= 25",
+  "version": "1.85.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Exact values of the number of maximal matchings (maximal independent edge sets) of the grid graph P_m x P_n for 4 <= m <= 11 and m + n >= 25, together with a self-contained exact verifier.",
+  "keywords": [
+    "maximal matching",
+    "grid graph",
+    "graph theory",
+    "enumeration",
+    "OEIS A288026"
+  ]
+}

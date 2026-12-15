@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.85.0` | `2026-12-15T23:50:51Z` | **Number of maximal matchings in the grid graph P_m x P_n for 4 <= m <= 11 and m + n >= 25** | [`10.5281/zenodo.25260393`](https://doi.org/10.5281/zenodo.25260393) | [`releases/356-maximal-matchings-grid-graphs/`](releases/356-maximal-matchings-grid-graphs/) |
 | `v1.84.0` | `2026-12-15T23:44:16Z` | **(K_2,K_{1,5})-URD(180;9,102)** | [`10.5281/zenodo.25260205`](https://doi.org/10.5281/zenodo.25260205) | [`releases/355-uniformly-resolvable-k2-k15-urd-180/`](releases/355-uniformly-resolvable-k2-k15-urd-180/) |
 | `v1.83.0` | `2026-12-15T23:13:53Z` | **Maximum induced trees in the n x n grid graph, n = 16 to 20** | [`10.5281/zenodo.25259398`](https://doi.org/10.5281/zenodo.25259398) | [`releases/354-max-induced-tree-grid-16-to-20/`](releases/354-max-induced-tree-grid-16-to-20/) |
 | `v1.82.0` | `2026-12-15T23:06:22Z` | **Uniformly resolvable (K_2, K_{1,5})-decompositions URD(K_v; r, s) of K_54, K_66 and K_78** | [`10.5281/zenodo.25259085`](https://doi.org/10.5281/zenodo.25259085) | [`releases/353-uniformly-resolvable-k2-k15-urd-54-66-78/`](releases/353-uniformly-resolvable-k2-k15-urd-54-66-78/) |

@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-15T23:50:51Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A288026 (https://oeis.org/A288026, b-file https://oeis.org/A288026/b288026.txt) contains 276 terms covering complete antidiagonals m + n <= 24; separate rows exist only for m = 1 (A182097/A000931), m = 2 up to n = 500 (https://oeis.org/A286945), and m = 3 up to n = 200 (https://oeis.org/A288028); the main diagonal T(n,n) is published up to n = 16 in OEIS A287595 (https://oeis.org/A287595, b-file https://oeis.org/A287595/b287595.txt). No published values were found for any cell with 4 <= m <= 11 and m + n >= 25.",
+  "sources_checked": [
+    "https://oeis.org/A288026",
+    "https://oeis.org/A288026/b288026.txt",
+    "https://oeis.org/A287595",
+    "https://oeis.org/A287595/b287595.txt",
+    "https://oeis.org/A288028",
+    "https://oeis.org/A288028/b288028.txt",
+    "https://oeis.org/A286945",
+    "https://oeis.org/A286945/b286945.txt",
+    "https://arxiv.org/abs/1909.12419",
+    "https://arxiv.org/html/1909.12419v2",
+    "https://mathworld.wolfram.com/MaximalIndependentEdgeSet.html"
+  ]
+}
