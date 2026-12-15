@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Number of maximal independent vertex sets in the 12 x 12 and 13 x 13 torus grid graphs"
+authors:
+  - name: "VerifyHash"
+version: "1.77.0"
+date-released: "2026-12-15"
+license: MIT
+doi: "10.5281/zenodo.25248643"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"
+keywords:
+  - combinatorics
+  - graph theory
+  - maximal independent set
+  - torus grid graph
+  - OEIS A321250

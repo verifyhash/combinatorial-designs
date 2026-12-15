@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-15T17:22:27Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A321250 (revision #40, 2026-06-28, https://oeis.org/A321250) lists exact terms a(1)..a(11) only, with largest known term a(11) = 682849731586 contributed by Jash Doshi (2026-06-23, also documented in https://github.com/c0mpli/maya/blob/main/contributions.md); no pending OEIS draft exists and arXiv:2506.22317 (https://arxiv.org/abs/2506.22317) gives parity only (Theorem 2.6) with no exact counts for a(12) or a(13).",
+  "sources_checked": [
+    "https://oeis.org/A321250",
+    "https://oeis.org/search?q=id:A321250&fmt=text",
+    "https://oeis.org/A321250/b321250.txt",
+    "https://oeis.org/history?seq=A321250",
+    "https://oeis.org/draft/A321250",
+    "https://github.com/c0mpli/maya/blob/main/contributions.md",
+    "https://arxiv.org/abs/2506.22317",
+    "https://arxiv.org/html/2506.22317v1",
+    "https://oeis.org/A027683",
+    "https://oeis.org/A197048",
+    "https://mathworld.wolfram.com/MaximalIndependentVertexSet.html",
+    "https://mathworld.wolfram.com/TorusGridGraph.html"
+  ]
+}

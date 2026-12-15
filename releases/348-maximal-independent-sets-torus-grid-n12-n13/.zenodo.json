@@ -1,0 +1,19 @@
+{
+  "title": "Number of maximal independent vertex sets in the 12 x 12 and 13 x 13 torus grid graphs",
+  "description": "Exact values of the number of maximal independent vertex sets of the n x n torus grid graph C_n x C_n for n = 12 and n = 13, extending OEIS A321250 (previously published only for n <= 11), together with a zero-dependency exact verification script.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.77.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "keywords": [
+    "combinatorics",
+    "graph theory",
+    "maximal independent set",
+    "torus grid graph",
+    "OEIS A321250"
+  ]
+}

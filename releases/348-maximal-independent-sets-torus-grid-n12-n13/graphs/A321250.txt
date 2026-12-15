@@ -1,0 +1,16 @@
+# Number of maximal independent vertex sets in the n X n torus grid graph C_n [] C_n.
+# OEIS A321250. Columns: n  a(n)
+# n = 1..11 are the prior published values; n = 12 and n = 13 are new.
+1 1
+2 2
+3 6
+4 42
+5 220
+6 3644
+7 62272
+8 1794762
+9 83280570
+10 6210321492
+11 682849731586
+12 122265164050812
+13 34294930940467990
