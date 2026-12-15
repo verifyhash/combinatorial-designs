@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.66.0` | `2026-12-15T13:01:16Z` | **A350547: a(17) >= 128 — equilateral-triangle-free point set in the hexagonal section of side 17** | [`10.5281/zenodo.25239266`](https://doi.org/10.5281/zenodo.25239266) | [`releases/336-hexagonal-equilateral-free-a350547-n17/`](releases/336-hexagonal-equilateral-free-a350547-n17/) |
 | `v1.65.0` | `2026-12-15T13:00:50Z` | **Equilateral-triangle-free point sets in hexagonal sections of the triangular lattice: a(12) >= 85, a(15) >= 112, a(18) >= 140, a(20) >= 158 (OEIS A350547)** | [`10.5281/zenodo.25239245`](https://doi.org/10.5281/zenodo.25239245) | [`releases/335-hexagonal-equilateral-free-a350547-n12-n15-n18-n20/`](releases/335-hexagonal-equilateral-free-a350547-n12-n15-n18-n20/) |
 | `v1.64.0` | `2026-12-15T11:35:08Z` | **Longest induced cycle in the n x n torus grid graph: n = 15 and n = 16** | [`10.5281/zenodo.25235715`](https://doi.org/10.5281/zenodo.25235715) | [`releases/333-torus-grid-longest-induced-cycle-n15-n16/`](releases/333-torus-grid-longest-induced-cycle-n15-n16/) |
 | `v1.63.0` | `2026-12-15T11:34:40Z` | **Induced cycles of length n(2n-1)/3 in the n x n torus grid graph (OEIS A357358)** | [`10.5281/zenodo.25235703`](https://doi.org/10.5281/zenodo.25235703) | [`releases/331-torus-grid-longest-induced-cycle-a357358/`](releases/331-torus-grid-longest-induced-cycle-a357358/) |

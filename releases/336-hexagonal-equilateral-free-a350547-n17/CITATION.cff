@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "A350547: a(17) >= 128 — equilateral-triangle-free point set in the hexagonal section of side 17"
+authors:
+  - name: "VerifyHash"
+version: "1.66.0"
+doi: "10.5281/zenodo.25239266"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"

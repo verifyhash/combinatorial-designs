@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-15T13:01:16Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "a(17) >= 126 by Zachary DeStefano, 'A350547: Equilateral Triangle-Free Hexagon Lattices', https://mathmasterzach.pages.dev/Math/A350547.html (OEIS https://oeis.org/A350547 lists exact values a(0..6) = 1, 4, 9, 15, 22, 28, 36 and bounds a(7..9) >= 44, 52, 60; Devin Liu, 2026-12-11, https://zenodo.org/records/25098600 improves only a(9) >= 61).",
+  "sources_checked": [
+    "https://oeis.org/A350547",
+    "https://oeis.org/A350547/b350547.txt",
+    "https://oeis.org/history?seq=A350547",
+    "https://mathmasterzach.pages.dev/Math/A350547.html",
+    "https://zenodo.org/records/25098600",
+    "https://arxiv.org/ (API query for A350547 and equilateral triangle-free hexagonal grids)",
+    "https://github.com/ (API search for A350547 and verifyhash repositories)"
+  ]
+}

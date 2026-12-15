@@ -1,0 +1,11 @@
+{
+  "title": "A350547: a(17) >= 128 — equilateral-triangle-free point set in the hexagonal section of side 17",
+  "version": "1.66.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ]
+}
