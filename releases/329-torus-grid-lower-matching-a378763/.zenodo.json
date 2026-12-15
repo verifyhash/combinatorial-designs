@@ -1,0 +1,18 @@
+{
+  "title": "Exact lower matching numbers of the n X n torus grid graph for n = 17, 19, 20, 22",
+  "upload_type": "dataset",
+  "description": "The minimum size of a maximal matching of the n X n torus grid graph (OEIS A378763) is 98, 122, 135, 163 for n = 17, 19, 20, 22. Includes the matchings, machine-checkable lower bound proofs and a zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.61.0",
+  "license": "MIT",
+  "keywords": [
+    "maximal matching",
+    "edge domination",
+    "torus grid graph",
+    "OEIS A378763"
+  ]
+}

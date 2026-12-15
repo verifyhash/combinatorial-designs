@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-15T11:31:13Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A378763 (https://oeis.org/A378763, rev #25) lists exact terms only for n=3..16 (3,6,9,12,17,22,27,34,42,48,58,67,75,87), comment a(18)=108, and formula a(n)=n^2/3 when 3|n (giving a(21)=147) with general lower bound a(n) >= ceil(n^2/3) (97, 121, 134, 162 for n=17, 19, 20, 22) and no published exact values for n=17, 19, 20, 22.",
+  "sources_checked": [
+    "https://oeis.org/A378763",
+    "https://oeis.org/A378763/b378763.txt",
+    "https://oeis.org/history?seq=A378763",
+    "https://oeis.org/A280984",
+    "https://mathworld.wolfram.com/LowerMatchingNumber.html",
+    "https://mathworld.wolfram.com/TorusGridGraph.html",
+    "https://www.bjmc.lu.lv/fileadmin/user_upload/lu_portal/projekti/bjmc/Contents/8_4_02_Cibulis.pdf"
+  ]
+}

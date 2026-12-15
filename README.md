@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.61.0` | `2026-12-15T11:31:13Z` | **Exact lower matching numbers of the n X n torus grid graph for n = 17, 19, 20, 22** | [`10.5281/zenodo.25235552`](https://doi.org/10.5281/zenodo.25235552) | [`releases/329-torus-grid-lower-matching-a378763/`](releases/329-torus-grid-lower-matching-a378763/) |
 | `v1.60.0` | `2026-12-15T11:30:36Z` | **Longest induced cycles in the n X n torus grid: exact values for all n = 2 mod 3 and n = 15** | [`10.5281/zenodo.25235509`](https://doi.org/10.5281/zenodo.25235509) | [`releases/328-torus-grid-longest-induced-cycle-a357358/`](releases/328-torus-grid-longest-induced-cycle-a357358/) |
 | `v1.59.0` | `2026-12-15T11:24:41Z` | **No three adjacent ones in a line in a binary matrix: a(n) <= n^2/2 + n/6 + O(1), so a(n) ~ n^2/2 (OEIS A181018)** | [`10.5281/zenodo.25235155`](https://doi.org/10.5281/zenodo.25235155) | [`releases/325-no-three-adjacent-a181018-all-n-upper-bound/`](releases/325-no-three-adjacent-a181018-all-n-upper-bound/) |
 | `v1.58.0` | `2026-12-15T11:23:20Z` | **An upper bound for induced paths in the n X n torus grid, n = 1 mod 3** | [`10.5281/zenodo.25235077`](https://doi.org/10.5281/zenodo.25235077) | [`releases/324-torus-grid-longest-induced-path-a357359-one-mod-three-upper/`](releases/324-torus-grid-longest-induced-path-a357359-one-mod-three-upper/) |
