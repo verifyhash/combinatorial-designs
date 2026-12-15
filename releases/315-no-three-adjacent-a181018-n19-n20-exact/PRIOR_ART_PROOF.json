@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-15T07:38:07Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A181018 (https://oeis.org/A181018): exact terms only up to a(16)=130 (Peter J. Taylor, Jan 2016). For n=19 and n=20 the strongest published result found is the lower bound a(n) >= ceiling(n^2/2) (Heino, crediting Jaakko Himberg, 2015), giving 181 and 200. No published exact value or nontrivial upper bound for n=19 or n=20 was found.",
+  "sources_checked": [
+    "https://oeis.org/A181018 (data end at a(16)=130; formulas ceiling(2n/3)^2, 2k(2k+1) for n=3k, ceiling(n^2/2); no values for n>=17)",
+    "https://oeis.org/A181018/b181018.txt (n=1..16 only)",
+    "https://oeis.org/A181018/a181018.java.txt (Peter J. Taylor's row DP; main loop covers n=1..13, no hard-coded values for n>=17)",
+    "https://oeis.org/A181018/a181018.py.txt (Scheucher's integer-programming generator; no results for n>=17)",
+    "https://oeis.org/A181019 and https://oeis.org/A181019/b181019.txt (rectangular table; 496 antidiagonal terms, diagonal reaches n=16 only)",
+    "https://oeis.org/A181020 (n x (n+1), n<=10)",
+    "https://oeis.org/A181021 (n x (n+2), n<=10)",
+    "https://oeis.org/A260090 (search result only: related king-graph sequence, a different problem)",
+    "https://arxiv.org/pdf/2512.11469 (search result only: no-three-in-line, a different problem)",
+    "https://arxiv.org/pdf/2507.04007 (search result only: independent sets in grid graph variants, a different problem)",
+    "WebSearch queries covering eprint/arXiv, GitHub, Code Golf and Zenodo: no a(19) or a(20) value found"
+  ]
+}

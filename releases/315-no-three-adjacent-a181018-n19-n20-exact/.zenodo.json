@@ -1,0 +1,18 @@
+{
+  "title": "No three adjacent ones in a line in a binary matrix: a(19) = 182 and a(20) = 202 (OEIS A181018)",
+  "upload_type": "dataset",
+  "description": "Exact values a(19) = 182 and a(20) = 202 for OEIS A181018 (data currently end at a(16) = 130): explicit matrices attaining the values and a zero-dependency verifier that checks them and proves that no larger matrix exists.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.35.0",
+  "license": "MIT",
+  "keywords": [
+    "binary matrix",
+    "no three in a row",
+    "OEIS A181018",
+    "combinatorics"
+  ]
+}
