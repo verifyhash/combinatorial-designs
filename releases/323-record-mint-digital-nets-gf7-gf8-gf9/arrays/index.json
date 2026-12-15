@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0",
+  "object_type": "digital_tms_nets_and_linear_ooas",
+  "summary": {
+    "num_records": 5,
+    "total_new_exact_cells_beyond_all_prior_art": 10,
+    "total_new_exact_cells_beyond_mint": 20
+  },
+  "records": [
+    {
+      "id": "net_gf7_t1_m5_s17",
+      "field_q": 7,
+      "field_representation": {
+        "name": "GF(7)",
+        "polynomial": "prime field Z/7Z",
+        "encoding": "integers 0..6 representing residue classes modulo 7"
+      },
+      "t": 1,
+      "m": 5,
+      "s": 17,
+      "strength_k": 4,
+      "num_points": 16807,
+      "weak_compositions_count": 4845,
+      "all_generators_invertible": true,
+      "ooa_parameters": "OOA(7^5, 17, F_7, T=4, k=4)",
+      "dual_nrt_code": {
+        "blocks_s": 17,
+        "block_length_T": 4,
+        "total_length": 68,
+        "dimension": 63,
+        "exact_nrt_min_distance": 5,
+        "notation": "[(17, 4), 63, 5]_7"
+      },
+      "prior_art": {
+        "mint_s_best": 13,
+        "quantavane_2026_11_15_s_best": 15,
+        "quantavane_url": "https://quantavane.com/achievements/nets-and-orthogonal-arrays/mint-digital-1-5-s-net-over-f-7/",
+        "mint_s_upper_bound": 28,
+        "mint_t_lower_bound": 1,
+        "mint_t_prior_ub_at_s": 2,
+        "mint_lb_reason": "No (0, 5, s)-net exists in base 7 for s >= 9 (index-unity OA / Bush bound s <= q + 1 = 8)."
+      },
+      "improvement_over_mint_s": 4,
+      "improvement_over_quantavane_s": 2,
+      "newly_closed_s_vs_all_prior_art": [
+        16,
+        17
+      ],
+      "newly_closed_s_vs_mint": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "file": "arrays/net_gf7_t1_m5_s17.json"
+    },
+    {
+      "id": "net_gf8_t1_m5_s19",
+      "field_q": 8,
+      "field_representation": {
+        "name": "GF(8)",
+        "polynomial": "F_2[x] / (x^3 + x + 1)",
+        "encoding": "integer a = a0 + 2*a1 + 4*a2 in 0..7 representing a0 + a1*x + a2*x^2"
+      },
+      "t": 1,
+      "m": 5,
+      "s": 19,
+      "strength_k": 4,
+      "num_points": 32768,
+      "weak_compositions_count": 7315,
+      "all_generators_invertible": true,
+      "ooa_parameters": "OOA(8^5, 19, F_8, T=4, k=4)",
+      "dual_nrt_code": {
+        "blocks_s": 19,
+        "block_length_T": 4,
+        "total_length": 76,
+        "dimension": 71,
+        "exact_nrt_min_distance": 5,
+        "notation": "[(19, 4), 71, 5]_8"
+      },
+      "prior_art": {
+        "mint_s_best": 14,
+        "quantavane_2026_11_15_s_best": 17,
+        "quantavane_url": "https://quantavane.com/achievements/nets-and-orthogonal-arrays/mint-digital-1-5-s-net-over-f-8/",
+        "mint_s_upper_bound": 34,
+        "mint_t_lower_bound": 1,
+        "mint_t_prior_ub_at_s": 2,
+        "mint_lb_reason": "No (0, 5, s)-net exists in base 8 for s >= 10 (mutually orthogonal hypercube / generalized Rao bound s <= q + 1 = 9)."
+      },
+      "improvement_over_mint_s": 5,
+      "improvement_over_quantavane_s": 2,
+      "newly_closed_s_vs_all_prior_art": [
+        18,
+        19
+      ],
+      "newly_closed_s_vs_mint": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "file": "arrays/net_gf8_t1_m5_s19.json"
+    },
+    {
+      "id": "net_gf9_t1_m5_s20",
+      "field_q": 9,
+      "field_representation": {
+        "name": "GF(9)",
+        "polynomial": "F_3[i] / (i^2 + 1)",
+        "encoding": "integer a = a0 + 3*a1 in 0..8 (a0, a1 in {0,1,2}) representing a0 + a1*i"
+      },
+      "t": 1,
+      "m": 5,
+      "s": 20,
+      "strength_k": 4,
+      "num_points": 59049,
+      "weak_compositions_count": 8855,
+      "all_generators_invertible": true,
+      "ooa_parameters": "OOA(9^5, 20, F_9, T=4, k=4)",
+      "dual_nrt_code": {
+        "blocks_s": 20,
+        "block_length_T": 4,
+        "total_length": 80,
+        "dimension": 75,
+        "exact_nrt_min_distance": 5,
+        "notation": "[(20, 4), 75, 5]_9"
+      },
+      "prior_art": {
+        "mint_s_best": 16,
+        "quantavane_2026_11_15_s_best": 18,
+        "quantavane_url": "https://quantavane.com/achievements/nets-and-orthogonal-arrays/mint-digital-1-5-s-net-over-f-9/",
+        "mint_s_upper_bound": 42,
+        "mint_t_lower_bound": 1,
+        "mint_t_prior_ub_at_s": 2,
+        "mint_lb_reason": "No (0, 5, s)-net exists in base 9 for s >= 11 (index-unity OA / Bush bound s <= q + 1 = 10)."
+      },
+      "improvement_over_mint_s": 4,
+      "improvement_over_quantavane_s": 2,
+      "newly_closed_s_vs_all_prior_art": [
+        19,
+        20
+      ],
+      "newly_closed_s_vs_mint": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "file": "arrays/net_gf9_t1_m5_s20.json"
+    },
+    {
+      "id": "net_gf7_t2_m6_s34",
+      "field_q": 7,
+      "field_representation": {
+        "name": "GF(7)",
+        "polynomial": "prime field Z/7Z",
+        "encoding": "integers 0..6 representing residue classes modulo 7"
+      },
+      "t": 2,
+      "m": 6,
+      "s": 34,
+      "strength_k": 4,
+      "num_points": 117649,
+      "weak_compositions_count": 66045,
+      "all_generators_invertible": true,
+      "ooa_parameters": "OOA(7^6, 34, F_7, T=4, k=4)",
+      "dual_nrt_code": {
+        "blocks_s": 34,
+        "block_length_T": 4,
+        "total_length": 136,
+        "dimension": 130,
+        "exact_nrt_min_distance": 5,
+        "notation": "[(34, 4), 130, 5]_7"
+      },
+      "prior_art": {
+        "mint_s_best": 30,
+        "quantavane_2026_11_15_s_best": 31,
+        "quantavane_url": "https://quantavane.com/achievements/nets-and-orthogonal-arrays/mint-digital-2-6-s-net-over-f-7/",
+        "mint_s_upper_bound": 79,
+        "mint_t_lower_bound": 2,
+        "mint_t_prior_ub_at_s": 3,
+        "mint_lb_reason": "No (1, 6, s)-net exists in base 7 for s >= 28 (OOA linear programming bound for OOA(7^6, 28, 7, 2, 5): M >= 136119 > 7^6 = 117649)."
+      },
+      "improvement_over_mint_s": 4,
+      "improvement_over_quantavane_s": 3,
+      "newly_closed_s_vs_all_prior_art": [
+        32,
+        33,
+        34
+      ],
+      "newly_closed_s_vs_mint": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "file": "arrays/net_gf7_t2_m6_s34.json"
+    },
+    {
+      "id": "net_gf8_t2_m6_s39",
+      "field_q": 8,
+      "field_representation": {
+        "name": "GF(8)",
+        "polynomial": "F_2[x] / (x^3 + x + 1)",
+        "encoding": "integer a = a0 + 2*a1 + 4*a2 in 0..7 representing a0 + a1*x + a2*x^2"
+      },
+      "t": 2,
+      "m": 6,
+      "s": 39,
+      "strength_k": 4,
+      "num_points": 262144,
+      "weak_compositions_count": 111930,
+      "all_generators_invertible": true,
+      "ooa_parameters": "OOA(8^6, 39, F_8, T=4, k=4)",
+      "dual_nrt_code": {
+        "blocks_s": 39,
+        "block_length_T": 4,
+        "total_length": 156,
+        "dimension": 150,
+        "exact_nrt_min_distance": 5,
+        "notation": "[(39, 4), 150, 5]_8"
+      },
+      "prior_art": {
+        "mint_s_best": 36,
+        "quantavane_2026_11_15_s_best": 38,
+        "quantavane_url": "https://quantavane.com/achievements/nets-and-orthogonal-arrays/mint-digital-2-6-s-net-over-f-8/",
+        "mint_s_upper_bound": 101,
+        "mint_t_lower_bound": 2,
+        "mint_t_prior_ub_at_s": 3,
+        "mint_lb_reason": "No (1, 6, s)-net exists in base 8 for s >= 34 (OOA linear programming bound for OOA(8^6, 34, 8, 2, 5): M >= 167247872/625 > 8^6 = 262144)."
+      },
+      "improvement_over_mint_s": 3,
+      "improvement_over_quantavane_s": 1,
+      "newly_closed_s_vs_all_prior_art": [
+        39
+      ],
+      "newly_closed_s_vs_mint": [
+        37,
+        38,
+        39
+      ],
+      "file": "arrays/net_gf8_t2_m6_s39.json"
+    }
+  ]
+}

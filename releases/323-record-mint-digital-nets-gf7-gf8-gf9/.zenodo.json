@@ -1,0 +1,31 @@
+{
+  "title": "Record Digital (t, m, s)-Nets, Linear Ordered Orthogonal Arrays, and Dual NRT-Metric Codes over GF(7), GF(8), and GF(9)",
+  "upload_type": "software",
+  "description": "Five explicit full-rank digital (t, m, s)-nets over GF(7), GF(8), and GF(9) — (1,5,17)_7, (1,5,19)_8, (1,5,20)_9, (2,6,34)_7, and (2,6,39)_8 — strictly improving upon both MinT and November 2026 Quantavane records and permanently settling 10 new exact t_opt(m,s,q) = t_LB optimality cells beyond all prior art (20 beyond MinT).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.40.0",
+  "keywords": [
+    "digital nets",
+    "(t m s)-nets",
+    "ordered orthogonal arrays",
+    "NRT codes",
+    "Rosenbloom-Tsfasman metric",
+    "MinT",
+    "finite fields",
+    "combinatorics"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-mint-digital-nets-gf7-gf8-gf9/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
