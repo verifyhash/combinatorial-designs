@@ -1,0 +1,18 @@
+{
+  "title": "Kings on n x n tori attacking at most four others: a(n) = floor(3n^2/5) for all n = 2 or 6 (mod 10), n >= 6",
+  "upload_type": "dataset",
+  "description": "Boards proving that the maximum number of kings on an n x n torus, each attacking at most four others (OEIS A101201), reaches the cited upper bound floor(3n^2/5) for every n = 2 or 6 (mod 10) with n >= 6, with a short proof and a zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.50.0",
+  "license": "MIT",
+  "keywords": [
+    "kings graph",
+    "k-dependent set",
+    "torus",
+    "OEIS A101201"
+  ]
+}
