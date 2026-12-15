@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-15T08:45:38Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A357359 (https://oeis.org/A357359): exact terms only for n=3..9, the general upper bound a(n) <= (2n^2-1)/3, and a(n) >= A357358(n)-1. Since A357358(14)=126, this already gave a(14) >= 125, which equals the README formula at n=14; the README does not present n=14 as new. The Pike-Zou decycling number ceil((mn+2)/3) for C_m x C_n (m,n not 4), as quoted in arXiv:2501.06902, gives an induced forest bound of (2n^2-2)/3 for n = 2 mod 3. That equals floor((2n^2-1)/3), e.g. 450 at n=26, and is weaker than the bundle's bound of 441. No published exact value or matching bound was found for n = 26, 29, ..., 50 or for the general family.",
+  "sources_checked": [
+    "https://oeis.org/A357359 (read via fetch: data a(3..9) = 5,8,14,21,28,39,50; bound (2n^2-1)/3; lower bounds from A357358 and A331968)",
+    "https://oeis.org/A357358 (read via fetch: longest induced cycle in the n X n torus, data for n=3..14)",
+    "https://oeis.org/A357358/b357358.txt (read via fetch)",
+    "https://oeis.org/A331968 (read via fetch: planar grid snake analogue)",
+    "https://arxiv.org/abs/2610.20034 (Alkauskas, HTML version read via fetch: planar board only, no torus)",
+    "https://arxiv.org/abs/2301.01152 (Beluhov, partly read via fetch: king and knight graphs and planar boards; no torus content found, later sections seen only as a summary)",
+    "https://epubs.siam.org/doi/10.1137/S089548010444016X (Pike and Zou, Decycling Cartesian Products of Two Cycles; paywalled, formula seen only as quoted in arXiv:2501.06902)",
+    "https://arxiv.org/abs/2501.06902 (search extract only: quotes the Pike-Zou formula)",
+    "https://arxiv.org/abs/0706.0309 (search extract only: Riskin, decycling of products of cycles)",
+    "https://arxiv.org/abs/math/0412530 (search extract only: run length of Hamiltonian cycles in toroidal grids, a different quantity)",
+    "Web search covering eprint.iacr.org and GitHub: no relevant hit, though the site filters did not appear to restrict the results"
+  ]
+}

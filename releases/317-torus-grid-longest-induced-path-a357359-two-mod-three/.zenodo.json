@@ -1,0 +1,18 @@
+{
+  "title": "Longest induced paths in the n X n torus grid: exact values for n = 2 mod 3",
+  "upload_type": "dataset",
+  "description": "Proof that the longest induced path in the n X n torus grid graph (OEIS A357359) has at most (2n-3)(n+1)/3 cells for all n = 2 mod 3, n >= 5, with explicit paths attaining it for all n = 5 mod 6 and for all n = 2 mod 6 up to 302, for example a(26) = 441 and a(29) = 550. Includes a zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.38.0",
+  "license": "MIT",
+  "keywords": [
+    "induced path",
+    "torus grid graph",
+    "OEIS A357359",
+    "graph theory"
+  ]
+}
