@@ -1,0 +1,18 @@
+{
+  "title": "Maximal independent vertex sets in the n x n torus grid graph: exact values for n = 12 to 18 (OEIS A321250)",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.78.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "keywords": [
+    "maximal independent set",
+    "torus grid graph",
+    "A321250",
+    "exact enumeration",
+    "graph theory"
+  ]
+}

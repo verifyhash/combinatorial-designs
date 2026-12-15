@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.78.0` | `2026-12-15T17:34:26Z` | **Maximal independent vertex sets in the n x n torus grid graph: exact values for n = 12 to 18 (OEIS A321250)** | [`10.5281/zenodo.25249005`](https://doi.org/10.5281/zenodo.25249005) | [`releases/349-maximal-independent-sets-torus-grid-n12-n18/`](releases/349-maximal-independent-sets-torus-grid-n12-n18/) |
 | `v1.77.0` | `2026-12-15T17:22:27Z` | **Number of maximal independent vertex sets in the 12 x 12 and 13 x 13 torus grid graphs** | [`10.5281/zenodo.25248643`](https://doi.org/10.5281/zenodo.25248643) | [`releases/348-maximal-independent-sets-torus-grid-n12-n13/`](releases/348-maximal-independent-sets-torus-grid-n12-n13/) |
 | `v1.76.0` | `2026-12-15T16:26:33Z` | **Number of dominating induced trees in the grid graph P_m x P_n: exact values for m = 5..10, n up to 120** | [`10.5281/zenodo.25246599`](https://doi.org/10.5281/zenodo.25246599) | [`releases/347-dominating-induced-trees-grid-a360846/`](releases/347-dominating-induced-trees-grid-a360846/) |
 | `v1.75.0` | `2026-12-15T15:27:23Z` | **Number of minimum dominating sets of the grid graphs P_8 x P_n and P_9 x P_n for n = 1..120 (OEIS A350820)** | [`10.5281/zenodo.25244764`](https://doi.org/10.5281/zenodo.25244764) | [`releases/345-minimum-dominating-sets-grid-p8-p9-n120/`](releases/345-minimum-dominating-sets-grid-p8-p9-n120/) |

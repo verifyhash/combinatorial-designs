@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Maximal independent vertex sets in the n x n torus grid graph: exact values for n = 12 to 18 (OEIS A321250)"
+authors:
+  - name: "VerifyHash"
+version: "1.78.0"
+date-released: "2026-12-15"
+license: MIT
+doi: "10.5281/zenodo.25249005"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"

@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-15T17:34:26Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A321250 (https://oeis.org/A321250, updated 2026-06-28) gives exact terms only up to n = 11: a(11) = 682849731586 (contributed by Jash Doshi, 2026-06-23), with keywords 'nonn,more' and no extended b-file; arXiv:2506.22317 (https://arxiv.org/abs/2506.22317) studies MIS statistics on grid-like graphs without publishing exact counts for C_n x C_n at n >= 12.",
+  "sources_checked": [
+    "https://oeis.org/A321250",
+    "https://oeis.org/search?q=id:A321250&fmt=text",
+    "https://oeis.org/A321250/b321250.txt",
+    "https://oeis.org/search?q=42,220,3644,62272&fmt=text",
+    "https://oeis.org/search?q=maximal+independent+torus+grid&fmt=text",
+    "https://arxiv.org/abs/2506.22317",
+    "https://mathworld.wolfram.com/TorusGridGraph.html"
+  ]
+}
