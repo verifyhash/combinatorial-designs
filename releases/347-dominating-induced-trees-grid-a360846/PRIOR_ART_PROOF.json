@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-15T16:26:33Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A360846 by Andrew Howroyd (Feb 2023, https://oeis.org/A360846 and https://oeis.org/A360846/b360846.txt): 435 terms covering antidiagonals 1..29 (all cells with m+n<=30), with only the symmetry formula T(n,m)=T(m,n) and no closed form or recurrence for m>=3; main diagonal OEIS A360847 (https://oeis.org/A360847) gives n<=14 (m+n<=28), and OEIS A360848 (https://oeis.org/A360848) covers only row m=2.",
+  "sources_checked": [
+    "https://oeis.org/A360846",
+    "https://oeis.org/A360846/b360846.txt",
+    "https://oeis.org/A360847",
+    "https://oeis.org/A360848",
+    "https://oeis.org/search?q=%22dominating+induced+trees%22&fmt=text",
+    "https://oeis.org/search?q=766,7629,78981,820308&fmt=text",
+    "https://oeis.org/search?q=2685,46032,820308,14605388&fmt=text"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Number of dominating induced trees in the grid graph P_m x P_n: exact values for m = 5..10, n up to 120",
+  "version": "1.76.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "keywords": [
+    "grid graph",
+    "dominating set",
+    "induced tree",
+    "enumeration",
+    "OEIS A360846"
+  ],
+  "description": "Exact values of T(m,n), the number of dominating induced trees in the grid graph P_m x P_n, for m = 5..10 and n up to 120 (585 cells, all with m+n >= 31). OEIS A360846 publishes only antidiagonals 1..29 (m+n <= 30) and states no closed form. Includes a zero-dependency exact verifier that reproduces all published A360846 terms in range and every new value."
+}
