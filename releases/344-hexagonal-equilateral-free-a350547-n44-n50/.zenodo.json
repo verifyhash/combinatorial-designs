@@ -1,0 +1,19 @@
+{
+  "title": "Equilateral-triangle-free point sets in hexagonal sections of the triangular lattice, side lengths n = 44 to 50 (OEIS A350547)",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.74.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "keywords": [
+    "OEIS A350547",
+    "equilateral triangle free",
+    "triangular lattice",
+    "hexagonal section",
+    "Eisenstein integers",
+    "extremal combinatorics"
+  ]
+}

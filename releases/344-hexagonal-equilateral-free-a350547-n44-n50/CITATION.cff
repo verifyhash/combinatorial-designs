@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Equilateral-triangle-free point sets in hexagonal sections of the triangular lattice, side lengths n = 44 to 50 (OEIS A350547)"
+authors:
+  - name: "VerifyHash"
+version: "1.74.0"
+date-released: "2026-12-15"
+license: MIT
+doi: "10.5281/zenodo.25243209"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"

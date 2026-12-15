@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-15T14:46:27Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A350547 (https://oeis.org/A350547) gives exact values only for n=0..6 (up to a(6)=36) and lower bounds a(7)>=44, a(8)>=52, a(9)>=60; Zachary DeStefano's companion table (https://mathmasterzach.pages.dev/Math/A350547.html) stops at a(20)>=142. The strongest live published prior records for n>=40 are VerifyHash combinatorial-designs v1.71.0 (https://zenodo.org/records/25242398 / https://github.com/verifyhash/combinatorial-designs/tree/main/releases/341-hexagonal-equilateral-free-a350547-n31-n41-n45-n49), establishing a(41)>=335, a(45)>=375, and a(49)>=425 (with monotonicity giving 335 for n=44, 375 for n=46..48, and 425 for n=50; the README also conservatively cites a(40)>=352 from a pending/unlinked n23-n40 dataset).",
+  "sources_checked": [
+    "https://oeis.org/A350547",
+    "https://oeis.org/search?q=id:A350547&fmt=text",
+    "https://mathmasterzach.pages.dev/Math/A350547.html",
+    "https://zenodo.org/records/25242398",
+    "https://github.com/verifyhash/combinatorial-designs/tree/main/releases/341-hexagonal-equilateral-free-a350547-n31-n41-n45-n49",
+    "https://oeis.org/A240114",
+    "https://oeis.org/A008893",
+    "https://arxiv.org/abs/2611.20408",
+    "https://arxiv.org/abs/2405.12321"
+  ]
+}
