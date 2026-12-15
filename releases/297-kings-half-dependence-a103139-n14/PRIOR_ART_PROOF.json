@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-15T05:21:58Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "For n=14, the best published lower bound found is 117 (comment in OEIS A103139, https://oeis.org/A103139). The best finite-board upper bound found is (7n^2+4n)/11, giving a(14) <= 129 (Howard, Ionascu, Woolbright, 'Introduction to the Prisoners and Guards Game', J. Integer Sequences 12 (2009) 09.1.3, https://arxiv.org/abs/0801.0833). Published exact values end at n=11, a(11)=73 (Ionascu, Pritikin, Wright, https://arxiv.org/abs/math/0608140, Table 1). No published exact value or proof of optimality for n=14 was found.",
+  "sources_checked": [
+    "https://oeis.org/A103139 (read via fetch agent: data ends at a(11)=73; comment lists lower bounds 73, 86, 102, 117, ...; page last modified 2026-12-14)",
+    "https://arxiv.org/abs/math/0608140 (Ionascu, Pritikin, Wright; Table 1 gives exact values for n=1..11 only; later sections seen only in summary)",
+    "https://arxiv.org/html/0801.0833v1 (Howard, Ionascu, Woolbright; partially read; Cor. 4.3 P(n) <= (2n^2+n)/3)",
+    "https://arxiv.org/abs/0801.0833 (search result only; abstract states upper bound (7n^2+4n)/11)",
+    "https://cs.uwaterloo.ca/journals/JIS/VOL12/Ionascu/ionascu.html (abstract page)",
+    "https://cs.uwaterloo.ca/journals/JIS/VOL17/Eroh/eroh4.html (Prisoners and Guards on Rectangular Boards; abstract read, PDF body not readable)",
+    "https://oeis.org/A260090 (different problem: each king attacks at most one other)",
+    "https://msp.org/involve/2016/9-4/involve-v9-n4-p10-s.pdf (attempted, connection reset, NOT read)",
+    "WebSearch restricted to site:eprint.iacr.org: no ePrint results",
+    "WebSearch for GitHub/Zenodo copies of a(12)=86, a(13)=102, a(14)=117: nothing relevant found"
+  ]
+}
