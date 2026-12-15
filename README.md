@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.34.0` | `2026-12-15T07:11:51Z` | **Improved Packings of Equal Circles in a Unit Circle for n = 1846, 1849, 1850** | [`10.5281/zenodo.25226900`](https://doi.org/10.5281/zenodo.25226900) | [`releases/290-circles-in-circle-records-n1846-n1850/`](releases/290-circles-in-circle-records-n1846-n1850/) |
 | `v1.33.0` | `2026-12-15T06:16:03Z` | **A point set of 21 points with many crossing-free matchings** | [`10.5281/zenodo.25225177`](https://doi.org/10.5281/zenodo.25225177) | [`releases/273-crossing-free-matchings-21-points-81668194/`](releases/273-crossing-free-matchings-21-points-81668194/) |
 | `v1.32.0` | `2026-12-15T05:29:03Z` | **Isosceles-free subset of the 19x19 grid: 34 points (OEIS A271907)** | [`10.5281/zenodo.25223516`](https://doi.org/10.5281/zenodo.25223516) | [`releases/280-isosceles-free-grid-19-lower-bound/`](releases/280-isosceles-free-grid-19-lower-bound/) |
 | `v1.31.0` | `2026-12-15T05:21:58Z` | **Maximum half-dependent sets of kings on the 14 x 14 board: a(14) = 117** | [`10.5281/zenodo.25223235`](https://doi.org/10.5281/zenodo.25223235) | [`releases/297-kings-half-dependence-a103139-n14/`](releases/297-kings-half-dependence-a103139-n14/) |
