@@ -1,0 +1,23 @@
+{
+  "verified_at_utc": "2026-12-15T02:55:33Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A271914 b-file (Azmi C. Özgen, terms 1..253; terms 1..178 from Chai Wah Wu), https://oeis.org/A271914/b271914.txt, complete only through n+k=23. The neighbours T(4,19)=T(5,18)=20, T(8,15)=T(9,14)=20 and T(10,13)=T(11,12)=20 give, by monotonicity (Wu, arXiv:1605.00180, Lemma 4), a lower bound of 20 for each of T(5,19), T(9,15), T(11,13). No source found states a bound of 21 or more for these cells. The only n+k=24 value found is T(12,12)=20 (A271907), which implies nothing for them.",
+  "sources_checked": [
+    "https://oeis.org/A271914 (entry, last modified 2026-11-29; full text read)",
+    "https://oeis.org/A271914/b271914.txt (downloaded; 253 terms, through n+k=23)",
+    "https://oeis.org/A271914/a271914_2.txt (Özgen witnesses and method; coverage ends at n+k=23)",
+    "https://oeis.org/A271907 and https://oeis.org/A271907/a271907.txt (square diagonal, T(12,12)=20)",
+    "https://arxiv.org/abs/1605.00180 (C. W. Wu; Section 6, Lemma 4 on T(n,k) read)",
+    "https://arxiv.org/abs/2611.35008 (Korsky, square grids; text keyword-searched)",
+    "https://arxiv.org/abs/2601.14465 (survey on avoiding configurations in the square grid; text keyword-searched)",
+    "https://arxiv.org/abs/2610.04194 (Song, isosceles-free grids; text keyword-searched)",
+    "https://arxiv.org/abs/2606.26399 (Geometry-Aware MCTS; text keyword-searched)",
+    "https://arxiv.org/abs/2411.00566 (PatternBoost; search excerpts only)",
+    "https://arxiv.org/abs/2511.02864 (AlphaEvolve problem 6.59; search excerpts only)",
+    "https://github.com/google-deepmind/alphaevolve_repository_of_problems/issues/10",
+    "https://github.com/google-deepmind/alphaevolve_repository_of_problems/issues/31",
+    "https://github.com/Liftof/local-exchange-profiles (README and partial file list)",
+    "https://github.com/Kevin11Kaikai/grid_no_isosceles_bigbang (README and partial file list)",
+    "eprint.iacr.org via site-restricted WebSearch: no relevant ePrint result returned"
+  ]
+}

@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.30.0` | `2026-12-15T02:55:33Z` | **Isosceles-free point sets: T(5,19), T(9,15), T(11,13) >= 22 (OEIS A271914)** | [`10.5281/zenodo.25219808`](https://doi.org/10.5281/zenodo.25219808) | [`releases/282-isosceles-free-grid-antidiagonal-24-lower-bounds/`](releases/282-isosceles-free-grid-antidiagonal-24-lower-bounds/) |
 | `v1.29.0` | `2026-12-15T02:49:23Z` | **22 points in the 10 x 14 grid with no isosceles triangle** | [`10.5281/zenodo.25219670`](https://doi.org/10.5281/zenodo.25219670) | [`releases/277-isosceles-free-grid-10x14-22-points/`](releases/277-isosceles-free-grid-10x14-22-points/) |
 | `v1.28.0` | `2026-12-15T02:14:16Z` | **Sixteen Improved Lower Bounds for Permutation Codes Under the Kendall tau-Metric in S_7 and S_8** | [`10.5281/zenodo.25218996`](https://doi.org/10.5281/zenodo.25218996) | [`releases/285-record-kendall-tau-permutation-codes-s7-s8/`](releases/285-record-kendall-tau-permutation-codes-s7-s8/) |
 | `v1.27.0` | `2026-12-14T22:15:55Z` | **A point set of 17 points with 1,337,837 crossing-free matchings** | [`10.5281/zenodo.25213763`](https://doi.org/10.5281/zenodo.25213763) | [`releases/267-crossing-free-matchings-17-points-1337837/`](releases/267-crossing-free-matchings-17-points-1337837/) |

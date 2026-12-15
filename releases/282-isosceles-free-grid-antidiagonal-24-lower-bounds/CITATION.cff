@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this result, please cite it as below."
+title: "Isosceles-free point sets: T(5,19), T(9,15), T(11,13) >= 22 (OEIS A271914)"
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.30.0"
+doi: "10.5281/zenodo.25219808"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+license: MIT
+date-released: "2026-12-14"
