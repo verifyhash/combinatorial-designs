@@ -1,0 +1,18 @@
+{
+  "title": "Equilateral-triangle-free point sets in a side-19 hexagonal section of the triangular lattice (A350547): a(19) >= 148",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.67.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "keywords": [
+    "A350547",
+    "equilateral triangle free",
+    "triangular lattice",
+    "hexagonal section",
+    "extremal combinatorics"
+  ]
+}

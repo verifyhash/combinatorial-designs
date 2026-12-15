@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-15T13:01:39Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "a(19) >= 136 on Zachary DeStefano's companion table (https://mathmasterzach.pages.dev/Math/A350547.html); OEIS A350547 (https://oeis.org/A350547, rev #27, Jan 21, 2022) lists only exact values for n=0..6 and lower bounds through a(9) >= 60.",
+  "sources_checked": [
+    "https://oeis.org/A350547",
+    "https://oeis.org/search?q=id:A350547&fmt=text",
+    "https://oeis.org/history?seq=A350547",
+    "https://oeis.org/search?q=A350547+-id:A350547&fmt=text",
+    "https://mathmasterzach.pages.dev/Math/A350547.html",
+    "https://oeis.org/search?q=id:A240114&fmt=text",
+    "https://oeis.org/search?q=id:A008893&fmt=text",
+    "https://arxiv.org/abs/2405.12321"
+  ]
+}
