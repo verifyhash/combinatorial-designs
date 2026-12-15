@@ -1,0 +1,12 @@
+{
+  "title": "Number of minimum dominating sets of the grid graphs P_8 x P_n and P_9 x P_n for n = 1..120 (OEIS A350820)",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.75.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "description": "Exact values of the domination number gamma(P_m x P_n) and of the number T(m,n) of minimum dominating sets of the grid graph P_m x P_n for m = 8, 9 and n = 1..120, with an independent zero-dependency verifier. 169 of the values lie beyond the published range m+n <= 44 of OEIS A350820."
+}

@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-15T15:27:23Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A350820 b-file (946 terms, Stephan Mertens / Andrew Howroyd, https://oeis.org/A350820 and https://oeis.org/A350820/b350820.txt) and Stephan Mertens, 'Domination Polynomials of the Grid, the Cylinder, the Torus, and the King Graph' (arXiv:2408.08053, https://arxiv.org/abs/2408.08053, Tables 3 & 5), which cover exactly m+n <= 44 (row m=8 up to n=36 with T(8,36)=218568, row m=9 up to n=35 with T(9,35)=781563); OEIS A347632 (https://oeis.org/A347632) covers only the diagonal n=1..22.",
+  "sources_checked": [
+    "https://oeis.org/A350820",
+    "https://oeis.org/A350820/b350820.txt",
+    "https://oeis.org/A347632",
+    "https://oeis.org/A350823",
+    "https://oeis.org/A350823/b350823.txt",
+    "https://arxiv.org/abs/2408.08053",
+    "https://arxiv.org/html/2408.08053v1",
+    "https://mathworld.wolfram.com/MinimumDominatingSet.html",
+    "https://www.ovgu.de/mertens/research/domination"
+  ]
+}
