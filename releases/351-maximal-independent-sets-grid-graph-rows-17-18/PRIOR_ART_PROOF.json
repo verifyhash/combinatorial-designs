@@ -1,0 +1,22 @@
+{
+  "verified_at_utc": "2026-12-15T20:43:10Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A197054 b-file by Andrew Howroyd (https://oeis.org/A197054/b197054.txt, 780 terms = first 39 antidiagonals covering m + n <= 40, stopping at T(17, 23) and T(18, 22)); OEIS A197048 b-file (https://oeis.org/A197048/b197048.txt, main diagonal T(n, n) for n <= 22); OEIS A293177 (https://oeis.org/A293177, 52 terms for m <= 10, n <= 8); OEIS A197049-A197053 (fixed widths m = 3..7); S. Oh, Discrete Math. 340(12) (2017) 2762-2768 (https://arxiv.org/abs/1709.03678); and prior VerifyHash release 350 (https://github.com/verifyhash/combinatorial-designs/tree/main/releases/350-maximal-independent-sets-grid-graph-m8-16, covering m = 8..16 only).",
+  "sources_checked": [
+    "https://oeis.org/A293177",
+    "https://oeis.org/A197054",
+    "https://oeis.org/A197054/b197054.txt",
+    "https://oeis.org/A197048",
+    "https://oeis.org/A197048/b197048.txt",
+    "https://oeis.org/A197049",
+    "https://oeis.org/A197050",
+    "https://oeis.org/A197051",
+    "https://oeis.org/A197052",
+    "https://oeis.org/A197053",
+    "https://arxiv.org/abs/1709.03678",
+    "https://arxiv.org/abs/2506.22317",
+    "https://mathworld.wolfram.com/MaximalIndependentVertexSet.html",
+    "https://verifyhash.com/research/",
+    "https://github.com/verifyhash/combinatorial-designs/tree/main/releases/350-maximal-independent-sets-grid-graph-m8-16"
+  ]
+}

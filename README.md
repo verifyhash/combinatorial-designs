@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.80.0` | `2026-12-15T20:43:10Z` | **Maximal independent sets in the m x n rectangular grid graph: exact counts for m = 17 and m = 18** | [`10.5281/zenodo.25254229`](https://doi.org/10.5281/zenodo.25254229) | [`releases/351-maximal-independent-sets-grid-graph-rows-17-18/`](releases/351-maximal-independent-sets-grid-graph-rows-17-18/) |
 | `v1.79.0` | `2026-12-15T20:06:33Z` | **Maximal independent sets in the m x n rectangular grid graph: exact counts for m = 8..16** | [`10.5281/zenodo.25253304`](https://doi.org/10.5281/zenodo.25253304) | [`releases/350-maximal-independent-sets-grid-graph-m8-16/`](releases/350-maximal-independent-sets-grid-graph-m8-16/) |
 | `v1.78.0` | `2026-12-15T17:34:26Z` | **Maximal independent vertex sets in the n x n torus grid graph: exact values for n = 12 to 18 (OEIS A321250)** | [`10.5281/zenodo.25249005`](https://doi.org/10.5281/zenodo.25249005) | [`releases/349-maximal-independent-sets-torus-grid-n12-n18/`](releases/349-maximal-independent-sets-torus-grid-n12-n18/) |
 | `v1.77.0` | `2026-12-15T17:22:27Z` | **Number of maximal independent vertex sets in the 12 x 12 and 13 x 13 torus grid graphs** | [`10.5281/zenodo.25248643`](https://doi.org/10.5281/zenodo.25248643) | [`releases/348-maximal-independent-sets-torus-grid-n12-n13/`](releases/348-maximal-independent-sets-torus-grid-n12-n13/) |

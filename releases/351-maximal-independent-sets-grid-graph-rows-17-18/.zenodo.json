@@ -1,0 +1,12 @@
+{
+  "title": "Maximal independent sets in the m x n rectangular grid graph: exact counts for m = 17 and m = 18",
+  "version": "1.80.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Exact values of T(m,n), the number of maximal independent sets (independent dominating sets) in the m x n rectangular grid graph P_m box P_n, for m = 17 (n = 1..45) and m = 18 (n = 1..40). 40 of the 85 cells lie beyond every published table (OEIS A293177 stops at m = 10; the A197054 b-file covers only m + n <= 40). Includes a dependency-free exact verifier."
+}
