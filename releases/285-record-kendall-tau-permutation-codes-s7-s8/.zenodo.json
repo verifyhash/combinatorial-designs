@@ -1,0 +1,29 @@
+{
+  "title": "Sixteen Improved Lower Bounds for Permutation Codes Under the Kendall tau-Metric in S_7 and S_8",
+  "upload_type": "software",
+  "description": "Sixteen explicit, exhaustively verified permutation codes in S_7 (6 codes) and S_8 (10 codes) strictly improving the best published lower bounds for P(n, d) under the Kendall tau-metric in Table II of Parvaresh et al. (IEEE Trans. Inf. Theory, June 2025), including P(7,3)>=609 (+21), P(7,4)>=357 (+21), P(8,3)>=4032 (+280), P(8,4)>=2352 (+112), P(8,5)>=714 (+42), P(8,7)>=194 (+26), P(8,8)>=140 (+25), and P(8,10)>=56 (+8).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.28.0",
+  "keywords": [
+    "Kendall tau metric",
+    "permutation codes",
+    "rank modulation",
+    "coding theory",
+    "symmetric group",
+    "combinatorial bounds"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-kendall-tau-permutation-codes-s7-s8/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
