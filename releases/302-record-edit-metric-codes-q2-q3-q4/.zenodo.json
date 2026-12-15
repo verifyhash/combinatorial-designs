@@ -1,0 +1,30 @@
+{
+  "title": "Thirteen New Record Fixed-Length Edit-Metric Codes E_q(n, d) for q in {2, 3, 4}",
+  "upload_type": "software",
+  "description": "Thirteen explicit fixed-length edit-metric (Levenshtein) codes over quaternary DNA (q=4), ternary (q=3), and binary (q=2) alphabets strictly improving the 2026-12-05 Houghten-Yeung lower-bound tables: E_4(9,4)>=544 (+24), E_4(9,5)>=112 (+12), E_4(10,5)>=256 (+7), E_3(7,4)>=23 (narrowing UB=24 to gap 1), E_3(8,4)>=51 (+6), E_3(9,4)>=105 (+8), E_3(9,5)>=29 (+3), E_3(10,4)>=237 (+23), E_3(10,5)>=57 (+3), E_3(11,4)>=531 (+6), E_3(11,7)>=15 (+2), E_3(12,7)>=24 (+4), and E_2(12,4)>=56 (+1). Includes exact distance distributions, exact automorphism group orders inside S_q x C_2, and a standalone zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.39.0",
+  "keywords": [
+    "edit-metric codes",
+    "Levenshtein distance",
+    "DNA codes",
+    "ternary codes",
+    "coding theory",
+    "error-correcting codes",
+    "combinatorics"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-edit-metric-codes-q2-q3-q4/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

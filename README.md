@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.39.0` | `2026-12-15T10:28:34Z` | **Thirteen New Record Fixed-Length Edit-Metric Codes E_q(n, d) for q in {2, 3, 4}** | [`10.5281/zenodo.25233017`](https://doi.org/10.5281/zenodo.25233017) | [`releases/302-record-edit-metric-codes-q2-q3-q4/`](releases/302-record-edit-metric-codes-q2-q3-q4/) |
 | `v1.38.0` | `2026-12-15T08:45:38Z` | **Longest induced paths in the n X n torus grid: exact values for n = 2 mod 3** | [`10.5281/zenodo.25229279`](https://doi.org/10.5281/zenodo.25229279) | [`releases/317-torus-grid-longest-induced-path-a357359-two-mod-three/`](releases/317-torus-grid-longest-induced-path-a357359-two-mod-three/) |
 | `v1.37.0` | `2026-12-15T08:14:59Z` | **No three adjacent ones in a line in a binary matrix: a(21) = 222, a(22) = 244 and a(24) = 290 (OEIS A181018)** | [`10.5281/zenodo.25228533`](https://doi.org/10.5281/zenodo.25228533) | [`releases/316-no-three-adjacent-a181018-n21-n22-n24-exact/`](releases/316-no-three-adjacent-a181018-n21-n22-n24-exact/) |
 | `v1.36.0` | `2026-12-15T08:06:36Z` | **Improved Packings of Equal Circles in a Unit Circle for n = 1857, 1858** | [`10.5281/zenodo.25228301`](https://doi.org/10.5281/zenodo.25228301) | [`releases/292-circles-in-circle-records-n1857-n1858/`](releases/292-circles-in-circle-records-n1857-n1858/) |
