@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-15T11:34:40Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Live OEIS A357358 (rev #18, Dec 14 2022, https://oeis.org/A357358 and https://oeis.org/A357358/b357358.txt) lists a(3..14) = 6, 8, 15, 20, 28, 40, 48, 58, 73, 88, 104, 126 (with a(11) = 73 contributed by Elijah Beregovsky, Dec 11 2022) and lists no terms for n >= 15; live OEIS A357359 (https://oeis.org/A357359) gives only asymptotic a(n) ~ 2*n^2/3 and upper bound a(n) <= (2*n^2-1)/3.",
+  "sources_checked": [
+    "https://oeis.org/A357358",
+    "https://oeis.org/search?q=id:A357358&fmt=text",
+    "https://oeis.org/A357358/b357358.txt",
+    "https://oeis.org/A357359",
+    "https://oeis.org/A357357",
+    "https://oeis.org/A297669",
+    "https://oeis.org/A331968",
+    "https://oeis.org/A360915",
+    "https://mathworld.wolfram.com/TorusGridGraph.html",
+    "https://arxiv.org/abs/2301.01152",
+    "https://arxiv.org/abs/2610.20034"
+  ]
+}

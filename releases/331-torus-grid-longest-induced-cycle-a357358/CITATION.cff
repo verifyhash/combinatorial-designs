@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Induced cycles of length n(2n-1)/3 in the n x n torus grid graph (OEIS A357358)"
+authors:
+  - name: "VerifyHash"
+version: "1.63.0"
+date-released: "2026-12-15"
+license: MIT
+doi: "10.5281/zenodo.25235703"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"

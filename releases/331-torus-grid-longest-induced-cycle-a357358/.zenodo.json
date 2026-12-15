@@ -1,0 +1,19 @@
+{
+  "title": "Induced cycles of length n(2n-1)/3 in the n x n torus grid graph (OEIS A357358)",
+  "description": "Verified witnesses showing that the n x n torus grid graph C_n x C_n contains an induced cycle on n(2n-1)/3 vertices for every n = 2 (mod 3) with 5 <= n <= 50, so a(n) >= n(2n-1)/3 for these n (OEIS A357358). In particular an induced cycle on 77 vertices for n = 11, exceeding the published a(11) = 73, and the previously unlisted values a(17) >= 187, a(20) >= 260, a(23) >= 345, a(26) >= 442, a(29) >= 551, a(32) >= 672. Includes a zero-dependency exact verifier with fail-closed mutation tests.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.63.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "keywords": [
+    "A357358",
+    "induced cycle",
+    "torus grid graph",
+    "combinatorics",
+    "graph theory"
+  ]
+}
