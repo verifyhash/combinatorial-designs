@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Maximum induced trees in the n x n grid graph, n = 16 to 20"
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.83.0"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+doi: "10.5281/zenodo.25259398"

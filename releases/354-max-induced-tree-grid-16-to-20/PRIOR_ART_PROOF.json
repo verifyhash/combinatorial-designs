@@ -1,0 +1,20 @@
+{
+  "verified_at_utc": "2026-12-15T23:13:53Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A360921 (https://oeis.org/A360921, last updated 2026-09-28; b-file https://oeis.org/A360921/b360921.txt) lists exactly 15 terms a(1..15) = 1, 3, 7, 12, 19, 26, 36, 46, 59, 72, 87, 102, 120, 138, 159 with keyword 'more' and marks a(n) = n^2 - A354673(n) as a Conjecture (Andrew Howroyd, 2026-07-25); OEIS A360920 (https://oeis.org/A360920) stops on the main diagonal at T(15,15) = 159. The complementary decycling number A354673(n) (induced forests, connectivity not required) is proved for all n >= 3 in G. Alkauskas, 'Maximal subsets of n x n board without cycles', arXiv:2610.20034 (2026-10-14, https://arxiv.org/abs/2610.20034), which does not mention A360921 or claim connectivity of its constructions.",
+  "sources_checked": [
+    "https://oeis.org/A360921",
+    "https://oeis.org/A360921/b360921.txt",
+    "https://oeis.org/A360920",
+    "https://oeis.org/A360920/b360920.txt",
+    "https://oeis.org/A360919",
+    "https://oeis.org/A354673",
+    "https://oeis.org/A398270",
+    "https://oeis.org/A398271",
+    "https://oeis.org/A239231",
+    "https://arxiv.org/abs/2610.20034",
+    "https://arxiv.org/html/2610.20034v1",
+    "https://mathworld.wolfram.com/FeedbackVertexSetNumber.html",
+    "https://mathworld.wolfram.com/GridGraph.html"
+  ]
+}

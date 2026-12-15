@@ -1,0 +1,20 @@
+{
+  "title": "Maximum induced trees in the n x n grid graph, n = 16 to 20",
+  "description": "Explicit induced trees with 180, 203, 226, 252 and 278 vertices in the 16x16, 17x17, 18x18, 19x19 and 20x20 grid graphs, attaining the proven upper bound n^2 - A354673(n) and thereby determining OEIS A360921(n) for n = 16..20, previously unpublished. Includes a dependency-free verifier with fail-closed mutation tests.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.83.0",
+  "license": "mit",
+  "upload_type": "dataset",
+  "keywords": [
+    "grid graph",
+    "induced tree",
+    "decycling number",
+    "feedback vertex set",
+    "A360921",
+    "A354673"
+  ]
+}
