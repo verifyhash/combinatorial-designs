@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-15T11:23:20Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A357359 (https://oeis.org/A357359, Pontus von Bromssen, Oct 2022) lists exact terms only through a(9) = 50 and gives the general upper bound a(n) <= floor((2n^2 - 1)/3) (yielding 240, 322, 416, 522, 640, 770, 912, 1066 for n = 19..40, n = 1 mod 3); Pike & Zou (2005, SIAM J. Discrete Math. 19(3), 551-563, https://epubs.siam.org/doi/10.1137/S0895480103437530) give decycling number ceil((n^2 + 2)/3) for C_n □ C_n (n != 4), implying only the same induced-forest upper bound (2n^2 - 2)/3 for n = 1 (mod 3). The claimed bound strictly improves these by floor((4n - 7)/15) (i.e., by 5 to 11 for n = 19..40).",
+  "sources_checked": [
+    "https://oeis.org/A357359",
+    "https://oeis.org/A357358",
+    "https://oeis.org/A331968",
+    "https://oeis.org/A357357",
+    "https://oeis.org/A357234",
+    "https://arxiv.org/abs/2301.01152",
+    "https://arxiv.org/abs/2610.20034",
+    "https://epubs.siam.org/doi/10.1137/S0895480103437530",
+    "https://zenodo.org/api/records?q=A357359"
+  ]
+}
