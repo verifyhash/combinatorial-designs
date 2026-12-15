@@ -1,0 +1,18 @@
+{
+  "title": "Half-dependent kings: a(17) >= 174, a(19) >= 217, a(20) >= 240, a(22) >= 290, a(23) >= 320, a(25) >= 377",
+  "upload_type": "dataset",
+  "description": "Explicit sets of kings on n x n boards in which every king attacks at most as many kings as empty squares, improving the lower bounds listed in OEIS A103139 for n = 17, 19, 20, 22, 23 and 25, with a zero-dependency verifier. Lower bounds only.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.42.0",
+  "license": "MIT",
+  "keywords": [
+    "kings graph",
+    "half-dependent set",
+    "OEIS A103139",
+    "discrete geometry"
+  ]
+}

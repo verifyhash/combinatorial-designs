@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-15T11:07:12Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A103139 (https://oeis.org/A103139, rev #30, live DB 2026-12-14): exact terms end at a(11) = 73, and the lower-bound comment lists a(17) >= 173, a(19) >= 216, a(20) >= 239, a(22) >= 289, a(23) >= 318, a(25) >= 375. Ionascu, Pritikin & Wright (arXiv:math/0608140 / Amer. Math. Monthly 115 (2008), 820-836, https://arxiv.org/abs/math/0608140) report a(n) >= (3n^2 - 7)/5 for n <= 35 (giving ceilings 172, 216, 239, 289, 316, 374) and h(K[n,n]) >= (3n^2 + 3)/5 = 318 for n = 23. No stronger public bounds for non-toroidal A103139 were found in subsequent literature (Howard-Ionascu-Woolbright JIS 2009, Bullington-Eroh-Winters JIS 2014, arXiv:1201.4624, or Joel Cruz Cabrera's Nov/Dec 2026 toroidal A101201 / Palomar entry PALOMAR-2026-11-26-000025).",
+  "sources_checked": [
+    "https://oeis.org/A103139",
+    "https://oeis.org/search?q=id:A103139&fmt=text",
+    "https://oeis.org/history?seq=A103139",
+    "https://arxiv.org/abs/math/0608140",
+    "https://cs.uwaterloo.ca/journals/JIS/VOL12/Ionascu/ionascu.html",
+    "https://cs.uwaterloo.ca/journals/JIS/VOL12/Ionascu/ionascu.pdf",
+    "https://arxiv.org/abs/1201.4624",
+    "https://cs.uwaterloo.ca/journals/JIS/vol17.html",
+    "https://oeis.org/A101201",
+    "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000025",
+    "https://github.com/joelcanary/lattice-density-lean",
+    "https://api.openalex.org/works?filter=cites:W1849334364"
+  ]
+}

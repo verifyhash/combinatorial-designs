@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Half-dependent kings: a(17) >= 174, a(19) >= 217, a(20) >= 240, a(22) >= 290, a(23) >= 320, a(25) >= 377"
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.42.0"
+doi: "10.5281/zenodo.25234503"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+license: MIT
+date-released: "2026-12-15"
