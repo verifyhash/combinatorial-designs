@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-15T11:22:45Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A357359 (https://oeis.org/A357359, retrieved 2026-12-15) lists exact terms only through a(9) = 50 and general upper bound a(n) <= floor((2n^2 - 1)/3) (= 2n^2/3 - 1 for 3 | n, giving 383..1535 for n = 24..48); Pike & Zou (2005), 'Decycling Cartesian products of two cycles' (SIAM J. Discrete Math. 19(3), 651-663) establishes decycling number ceil((n^2 + 2)/3) for n != 4, which yields the same induced-forest upper bound 2n^2/3 - 1 when 3 | n.",
+  "sources_checked": [
+    "https://oeis.org/A357359",
+    "https://oeis.org/search?q=id:A357359&fmt=text",
+    "https://oeis.org/search?q=id:A357358&fmt=text",
+    "https://oeis.org/search?q=id:A331968&fmt=text",
+    "https://oeis.org/search?q=id:A357357&fmt=text",
+    "https://oeis.org/search?q=id:A357234&fmt=text",
+    "https://arxiv.org/abs/2301.01152",
+    "https://arxiv.org/abs/2610.20034",
+    "David A. Pike and Yubo Zou (2005), Decycling Cartesian products of two cycles, SIAM J. Discrete Math. 19(3), 651-663"
+  ]
+}

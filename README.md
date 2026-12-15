@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.57.0` | `2026-12-15T11:22:45Z` | **An upper bound for induced paths in the n X n torus grid, n divisible by 3** | [`10.5281/zenodo.25235059`](https://doi.org/10.5281/zenodo.25235059) | [`releases/322-torus-grid-longest-induced-path-a357359-multiples-of-three-upper/`](releases/322-torus-grid-longest-induced-path-a357359-multiples-of-three-upper/) |
 | `v1.56.0` | `2026-12-15T11:20:15Z` | **No three adjacent ones in a line in a binary matrix: a(n) >= n^2/2 + 2 for even n and (n^2+3)/2 for odd n, all n >= 17 (OEIS A181018)** | [`10.5281/zenodo.25234981`](https://doi.org/10.5281/zenodo.25234981) | [`releases/321-no-three-adjacent-a181018-all-n-lower-bound/`](releases/321-no-three-adjacent-a181018-all-n-lower-bound/) |
 | `v1.55.0` | `2026-12-15T11:19:36Z` | **Long induced paths in the n X n torus grid for every n = 4 mod 6** | [`10.5281/zenodo.25234967`](https://doi.org/10.5281/zenodo.25234967) | [`releases/320-torus-grid-longest-induced-path-a357359-four-mod-six/`](releases/320-torus-grid-longest-induced-path-a357359-four-mod-six/) |
 | `v1.54.0` | `2026-12-15T11:17:51Z` | **Long induced paths in the n X n torus grid for every multiple of 3** | [`10.5281/zenodo.25234907`](https://doi.org/10.5281/zenodo.25234907) | [`releases/319-torus-grid-longest-induced-path-a357359-multiples-of-three/`](releases/319-torus-grid-longest-induced-path-a357359-multiples-of-three/) |
