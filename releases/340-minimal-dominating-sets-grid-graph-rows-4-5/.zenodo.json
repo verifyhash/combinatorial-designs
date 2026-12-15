@@ -1,0 +1,12 @@
+{
+  "title": "Number of minimal dominating sets in the grid graph P_4 x P_n (n <= 46) and P_5 x P_n (n <= 34)",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.70.0",
+  "license": "MIT",
+  "description": "Exact values of T(m,n), the number of minimal dominating sets in the grid graph P_m x P_n, for m=4 (n=1..46) and m=5 (n=1..34), extending the published table (OEIS A286847, antidiagonals 1..17, i.e. m+n<=18) by 53 new cells. Includes a zero-dependency exact verifier."
+}

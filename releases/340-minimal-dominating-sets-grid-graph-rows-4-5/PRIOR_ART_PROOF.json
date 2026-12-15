@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-12-15T14:18:26Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A286847 (https://oeis.org/A286847) and its live b-file by Andrew Howroyd (https://oeis.org/A286847/b286847.txt, 153 terms = antidiagonals 1..17, covering m+n <= 18), which publish row 4 only up to T(4,14) = 500260465 and row 5 only up to T(5,13) = 12429415244; OEIS A290382 (https://oeis.org/A290382) covers only the main diagonal T(n,n) for n=0..12, and dedicated row sequences exist only for rows 1-3 (A253412, A290379, A286848).",
+  "sources_checked": [
+    "https://oeis.org/A286847",
+    "https://oeis.org/A286847/b286847.txt",
+    "https://oeis.org/A290382",
+    "https://oeis.org/A286848",
+    "https://mathworld.wolfram.com/MinimalDominatingSet.html",
+    "https://arxiv.org/abs/2408.08053"
+  ]
+}

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Number of minimal dominating sets in the grid graph P_4 x P_n (n <= 46) and P_5 x P_n (n <= 34)"
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.70.0"
+doi: "10.5281/zenodo.25242261"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://github.com/verifyhash/minimal-dominating-sets-grid-graph-rows-4-5"
