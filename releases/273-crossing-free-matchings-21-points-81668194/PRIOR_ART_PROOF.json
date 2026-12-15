@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-15T06:16:03Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "No published explicit count or point set for n=21 was found; OEIS A063550 lists only n<=10. Strongest comparable constructions are the Garcia-Noy-Tejel double chain (Comput. Geom. 16 (2000) 211-221), which I computed as 34,818,960 at 11+10, and the Asinowski-Rote double zigzag chain (Comput. Geom. 68 (2018) 7-33, arXiv:1502.04925), which the paper does not evaluate at n=21. My own 11+10 realisation of the zigzag chain gives up to 42,818,494, the best among the with-corner r-chain variants I sampled. Both are below 81,668,194.",
+  "sources_checked": [
+    "https://oeis.org/A063550 (read via fetch agent: data stops at n=10, no bounds for n>=11)",
+    "https://arxiv.org/abs/1502.04925 (Asinowski & Rote; PDF text keyword-searched locally and HTML v1 partly read/partly summarised: no explicit matching count at n=21 found)",
+    "https://arxiv.org/abs/1701.05909 (You; abstract: sharper recurrences for crossing-free matchings)",
+    "https://people.inf.ethz.ch/emo/PublFiles/CrossFreeMatch_SODA17th_06.pdf (Sharir & Welzl; PDF text confirms O(10.05^n) perfect, O(10.43^n) all matchings)",
+    "https://research-collection.ethz.ch/handle/20.500.11850/39870?show=full (search result only)",
+    "https://portal.mardi4nfdi.de/wiki/Publication:1594599 (Garcia-Noy-Tejel record, search result only; paper itself not read)",
+    "https://link.springer.com/article/10.1007/s00453-023-01147-7 (k-crossing matchings, exact data for n<=10; search result only)",
+    "https://arxiv.org/abs/1604.05350 (counting crossing-free geometric graphs; search result only)",
+    "site:eprint.iacr.org and site:github.com searches: no relevant hits from those domains",
+    "Aichholzer's TU Graz counting page: timed out, not checked"
+  ]
+}

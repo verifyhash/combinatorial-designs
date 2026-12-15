@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.33.0` | `2026-12-15T06:16:03Z` | **A point set of 21 points with many crossing-free matchings** | [`10.5281/zenodo.25225177`](https://doi.org/10.5281/zenodo.25225177) | [`releases/273-crossing-free-matchings-21-points-81668194/`](releases/273-crossing-free-matchings-21-points-81668194/) |
 | `v1.32.0` | `2026-12-15T05:29:03Z` | **Isosceles-free subset of the 19x19 grid: 34 points (OEIS A271907)** | [`10.5281/zenodo.25223516`](https://doi.org/10.5281/zenodo.25223516) | [`releases/280-isosceles-free-grid-19-lower-bound/`](releases/280-isosceles-free-grid-19-lower-bound/) |
 | `v1.31.0` | `2026-12-15T05:21:58Z` | **Maximum half-dependent sets of kings on the 14 x 14 board: a(14) = 117** | [`10.5281/zenodo.25223235`](https://doi.org/10.5281/zenodo.25223235) | [`releases/297-kings-half-dependence-a103139-n14/`](releases/297-kings-half-dependence-a103139-n14/) |
 | `v1.30.0` | `2026-12-15T02:55:33Z` | **Isosceles-free point sets: T(5,19), T(9,15), T(11,13) >= 22 (OEIS A271914)** | [`10.5281/zenodo.25219808`](https://doi.org/10.5281/zenodo.25219808) | [`releases/282-isosceles-free-grid-antidiagonal-24-lower-bounds/`](releases/282-isosceles-free-grid-antidiagonal-24-lower-bounds/) |
