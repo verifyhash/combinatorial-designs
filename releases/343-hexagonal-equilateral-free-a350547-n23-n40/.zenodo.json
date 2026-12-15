@@ -1,0 +1,12 @@
+{
+  "title": "Equilateral-triangle-free point sets in hexagonal sections of the triangular lattice: n = 23, 24, 26, 28, 30, 32, 34, 36, 38, 40",
+  "version": "1.73.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Explicit point sets in the hexagonal section of side n of the triangular lattice containing no three points that form an equilateral triangle (OEIS A350547), establishing a(23) >= 179, a(24) >= 189, a(26) >= 206, a(28) >= 228, a(30) >= 250, a(32) >= 264, a(34) >= 288, a(36) >= 312, a(38) >= 335, a(40) >= 352. Includes a zero-dependency exhaustive verifier."
+}

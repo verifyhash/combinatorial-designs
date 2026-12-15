@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Equilateral-triangle-free point sets in hexagonal sections of the triangular lattice: n = 23, 24, 26, 28, 30, 32, 34, 36, 38, 40"
+authors:
+  - name: "VerifyHash"
+version: "1.73.0"
+date-released: "2026-12-15"
+license: MIT
+doi: "10.5281/zenodo.25242911"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"

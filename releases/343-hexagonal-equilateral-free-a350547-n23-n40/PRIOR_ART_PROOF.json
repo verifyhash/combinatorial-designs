@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-15T14:38:27Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Live OEIS A350547 (https://oeis.org/A350547) lists exact terms only for n = 0..6 and lower bounds up to a(9) >= 60; Devin Liu (https://zenodo.org/records/25098600) gives a(9) >= 61; Zachary DeStefano's companion table (https://mathmasterzach.pages.dev/Math/A350547.html) stops at a(20) >= 142; Polansky's 2019 thesis (https://www.sas.rochester.edu/mth/undergraduate/honorspaperspdfs/zachpolansky19.pdf) gives 144 points at scale 49. The strongest live prior bounds for n = 23..40 come from monotonicity via VerifyHash's published releases in verifyhash/combinatorial-designs: a(22) >= 175 (v1.69.0, https://github.com/verifyhash/combinatorial-designs/releases/tag/v1.69.0, https://zenodo.org/records/25242202) giving >= 175 for n = 23..30, and a(31) >= 201 (v1.71.0, https://github.com/verifyhash/combinatorial-designs/releases/tag/v1.71.0, https://zenodo.org/records/25242398; also a(41) >= 335, a(45) >= 375, a(49) >= 425) giving >= 201 for n = 32..40. All 10 new bounds (179, 189, 206, 228, 250, 264, 288, 312, 335, 352) strictly improve upon these.",
+  "sources_checked": [
+    "https://oeis.org/A350547",
+    "https://oeis.org/history?seq=A350547",
+    "https://oeis.org/A240114",
+    "https://mathmasterzach.pages.dev/Math/A350547.html",
+    "https://zenodo.org/records/25098600",
+    "https://zenodo.org/records/25242202",
+    "https://zenodo.org/records/25242398",
+    "https://github.com/verifyhash/combinatorial-designs/releases/tag/v1.69.0",
+    "https://github.com/verifyhash/combinatorial-designs/releases/tag/v1.71.0",
+    "https://www.sas.rochester.edu/mth/undergraduate/honorspaperspdfs/zachpolansky19.pdf",
+    "https://arxiv.org/abs/2405.00923",
+    "https://arxiv.org/abs/2611.20408"
+  ]
+}
