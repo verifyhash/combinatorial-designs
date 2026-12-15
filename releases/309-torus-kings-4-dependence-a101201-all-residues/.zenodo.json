@@ -1,0 +1,18 @@
+{
+  "title": "Kings on n x n tori attacking at most four others: a(n) = floor(3n^2/5) for n = 1, 3, 4, 8 (mod 10), and within one for n = 7, 9 (mod 10)",
+  "upload_type": "dataset",
+  "description": "Boards and a short proof for the maximum number a(n) of kings on an n x n torus, each attacking at most four others (OEIS A101201). For n = 1, 3, 4, 8 (mod 10) and n >= 18 the cited upper bound floor(3n^2/5) is reached; for n = 7, 9 (mod 10) and n >= 17 the boards are one king below it. Includes a zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.51.0",
+  "license": "MIT",
+  "keywords": [
+    "kings graph",
+    "k-dependent set",
+    "torus",
+    "OEIS A101201"
+  ]
+}

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Kings on n x n tori attacking at most four others: a(n) = floor(3n^2/5) for n = 1, 3, 4, 8 (mod 10), and within one for n = 7, 9 (mod 10)"
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.51.0"
+doi: "10.5281/zenodo.25234814"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+license: MIT
+date-released: "2026-12-15"

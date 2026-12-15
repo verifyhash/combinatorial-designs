@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-15T11:15:46Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A101201 (https://oeis.org/A101201, last updated Dec 11, 2026) lists exact values only through a(13) = 100 (0, 2, 5, 9, 15, 21, 28, 37, 47, 60, 71, 86, 100), together with Joel Cruz Cabrera's upper bound a(n) <= floor(3n^2/5) for n >= 3 (Lean 4 formalization at https://github.com/joelcanary/lattice-density-lean, PALOMAR-2026-11-26-000025) and equality only for 5 | n (a(5k) = 15k^2); Ionascu, Pritikin & Wright (Amer. Math. Monthly 115(9), 2008, https://arxiv.org/abs/math/0608140) gave only the asymptotic bounds 3/5 <= tau_4 <= 0.608956.",
+  "sources_checked": [
+    "https://oeis.org/A101201",
+    "https://oeis.org/A101201/b101201.txt",
+    "https://oeis.org/A101201/a101201.txt",
+    "https://oeis.org/A400317",
+    "https://github.com/joelcanary/lattice-density-lean",
+    "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000025",
+    "https://arxiv.org/abs/math/0608140",
+    "https://zenodo.org/api/records?q=A101201"
+  ]
+}
