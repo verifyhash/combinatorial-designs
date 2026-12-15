@@ -1,0 +1,12 @@
+{
+  "title": "Isosceles-free subset of the 19x19 grid: 34 points (OEIS A271907)",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.32.0",
+  "license": "MIT",
+  "description": "Explicit 34-point subset of the 19 x 19 grid with no three points forming an isosceles triangle of nonzero area, giving a(19) >= 34 for OEIS A271907."
+}

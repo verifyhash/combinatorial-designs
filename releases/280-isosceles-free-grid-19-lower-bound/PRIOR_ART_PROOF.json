@@ -1,0 +1,23 @@
+{
+  "verified_at_utc": "2026-12-15T05:29:03Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "a(19) >= 32. This follows by monotonicity from f(18) = 32, plotted in Figure 13 of PatternBoost (Charton, Ellenberg, Wagner, Williamson, arXiv:2411.00566, Section 4.1) under the stricter convention that also forbids flat isosceles triples. Figure 13 has no point at n=19 or n=20; the next plotted value is f(21) = 36, which gives no lower bound for n=19. The README discloses the 32 bound. No published value of 34 or more for n=19 was found.",
+  "sources_checked": [
+    "https://oeis.org/A271907 (terms through a(12)=20; no n=19 term or lower bound)",
+    "https://oeis.org/A271907/a271907.txt (Ozgen witness file; states that collinear triples are allowed)",
+    "https://oeis.org/A271914 (nonzero-area convention; b-file does not reach T(19,19))",
+    "https://arxiv.org/abs/2411.00566 (PatternBoost, Section 4.1 and Figures 11-13; the Figure 13 source image was inspected and has no point at n=19 or n=20)",
+    "https://arxiv.org/abs/2511.02864 (AlphaEvolve, Problem 6.59; values for n=16, 32, 64, 100 only)",
+    "https://arxiv.org/abs/2503.11061 (Generative Modeling for Mathematical Discovery, Table 5 and Figures 3, 9, 13; no n=19 table entry)",
+    "https://arxiv.org/abs/2606.26399 (Geometry-Aware MCTS, Figure 6e; ratio about 1.5n near n=19, i.e. about 29 points)",
+    "https://arxiv.org/abs/2611.35008 (Avoiding Isosceles Triangles in the Integer Grid; asymptotic Omega(n); text searched, not read in full)",
+    "https://arxiv.org/abs/2601.14465 (Avoiding configurations of small size in the square grid; text searched, not read in full)",
+    "https://github.com/google-deepmind/alphaevolve_repository_of_problems/issues/10 (58 points at n=32)",
+    "https://github.com/google-deepmind/alphaevolve_repository_of_problems/issues/31 (168 points at n=100)",
+    "https://github.com/hashkanna/mendel-evolve (records file; the entries viewed cover n=16, 32, 64, 100)",
+    "https://github.com/Kevin11Kaikai/grid_no_isosceles_bigbang (small-n sweep: 28 at n=18, 31 at n=20)",
+    "https://github.com/colpg/proving-ground-isosceles-grid (n=32 only)",
+    "https://zenodo.org/api/records?q=isosceles+grid&size=20 (no comparable record in the first 20 results)",
+    "A web search restricted to eprint.iacr.org returned no ePrint results"
+  ]
+}
