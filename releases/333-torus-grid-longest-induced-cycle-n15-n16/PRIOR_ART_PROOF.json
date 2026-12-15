@@ -1,0 +1,22 @@
+{
+  "verified_at_utc": "2026-12-15T11:35:08Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Live OEIS A357358 (https://oeis.org/A357358, last revised 2022-12-14, retrieved 2026-12-15) lists only exact terms a(3..14) = 6, 8, 15, 20, 28, 40, 48, 58, 73, 88, 104, 126 with no listed terms or lower bounds for n=15 or n=16. The strongest live implied prior-art lower bounds come from embedding the planar grid induced cycles of OEIS A357357 (https://oeis.org/A357357, a(14)=120, a(15)=140, Andrew Howroyd 2023) into C_n [] C_n via P_{n-1} [] P_{n-1} (one empty row and column), yielding A357358(15) >= 120 and A357358(16) >= 140; both are strictly beaten by the bundle's non-contractible torus cycles of lengths 135 and 144. Asymptotically, Beluhov (2023, https://arxiv.org/abs/2301.01152, Proposition 3) proves 2mn/3 + O(m+n) for P_m [] P_n without explicit finite-n torus bounds.",
+  "sources_checked": [
+    "https://oeis.org/A357358",
+    "https://oeis.org/history?seq=A357358",
+    "https://oeis.org/A357358/b357358.txt",
+    "https://oeis.org/A357357",
+    "https://oeis.org/A357357/b357357.txt",
+    "https://oeis.org/A357359",
+    "https://oeis.org/A360915",
+    "https://oeis.org/A331968",
+    "https://arxiv.org/abs/2301.01152",
+    "https://arxiv.org/abs/2311.15899",
+    "https://arxiv.org/abs/2610.20034",
+    "https://arxiv.org/abs/2611.26640",
+    "https://arxiv.org/abs/2603.12400",
+    "https://mathworld.wolfram.com/TorusGridGraph.html",
+    "https://en.wikipedia.org/wiki/Induced_path"
+  ]
+}

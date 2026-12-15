@@ -1,0 +1,21 @@
+{
+  "title": "Longest induced cycle in the n x n torus grid graph: n = 15 and n = 16",
+  "description": "Verified explicit induced cycles in the Cartesian products C_15 [] C_15 and C_16 [] C_16 (n x n torus grid graphs), of lengths 135 and 144 respectively, establishing A357358(15) >= 135 and A357358(16) >= 144. OEIS A357358 lists only a(3..14), so both terms are open in the live sequence. Includes a zero-dependency verifier with fail-closed mutation tests.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.64.0",
+  "license": {
+    "id": "MIT"
+  },
+  "upload_type": "dataset",
+  "keywords": [
+    "torus grid graph",
+    "induced cycle",
+    "chordless cycle",
+    "A357358",
+    "combinatorics"
+  ]
+}
