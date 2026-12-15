@@ -1,0 +1,4 @@
+{"n_from": 61, "extra_doubled_odd": 11,
+ "strips": [{"width": 10, "period": 8, "from": 3, "even": 4, "odd": 6},
+            {"width": 11, "period": 8, "from": 13, "even": 6, "odd": 5},
+            {"width": 12, "period": 8, "from": 6, "even": 4, "odd": 4}]}

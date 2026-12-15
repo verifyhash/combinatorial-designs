@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-15T11:24:41Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "OEIS A181018 (rev #81, Oct 6 2025, https://oeis.org/A181018) and A181019 (https://oeis.org/A181019, b181019.txt up to n+k=32): exact values up to a(16) = 130 (Peter J. Taylor, Jan 2016) and lower bound a(n) >= ceil(n^2/2) (Juhani Heino / Jaakko Himberg, Aug 2015), with no general upper bound formula; finite-block tiling from the lowest-density published entry T(15,15) = a(15) = 114 gives density 114/225 = 0.50667 (and a(16) = 130 gives 130/256 = 0.50781), strictly worse than the bundle's a(n) = n^2/2 + O(n) bound.",
+  "sources_checked": [
+    "https://oeis.org/A181018",
+    "https://oeis.org/A181018/a181018.java.txt",
+    "https://oeis.org/A181018/a181018.py.txt",
+    "https://oeis.org/A181019",
+    "https://oeis.org/A181019/b181019.txt",
+    "https://oeis.org/A261212",
+    "https://oeis.org/A260090",
+    "https://oeis.org/A381749",
+    "https://oeis.org/A219760",
+    "https://oeis.org/A225623",
+    "https://export.arxiv.org/api/query?search_query=all:A181018&max_results=10"
+  ]
+}
