@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.95.0` | `2026-12-16T11:40:59Z` | **Smallest maximal set of binary mutually orthogonal frequency squares of order 8: mu(8) <= 15** | [`10.5281/zenodo.25288039`](https://doi.org/10.5281/zenodo.25288039) | [`releases/367-smallest-maximal-binary-mofs-order-8/`](releases/367-smallest-maximal-binary-mofs-order-8/) |
 | `v1.94.0` | `2026-12-16T09:06:15Z` | **Proper transposed sesqui arrays (20,15,16), (28,21,8) and (30,24,25)** | [`10.5281/zenodo.25279308`](https://doi.org/10.5281/zenodo.25279308) | [`releases/366-proper-transposed-sesqui-arrays-20-15-16-28-21-8-30-24-25/`](releases/366-proper-transposed-sesqui-arrays-20-15-16-28-21-8-30-24-25/) |
 | `v1.93.0` | `2026-12-16T08:50:17Z` | **Integer Heffter array sets IHS(5,3;4) and IHS(7,3;3)** | [`10.5281/zenodo.25278267`](https://doi.org/10.5281/zenodo.25278267) | [`releases/365-integer-heffter-array-sets-ihs-m-3-c/`](releases/365-integer-heffter-array-sets-ihs-m-3-c/) |
 | `v1.92.0` | `2026-12-16T06:00:16Z` | **A completely quasi-uniform nested Steiner quadruple system of order 22** | [`10.5281/zenodo.25271719`](https://doi.org/10.5281/zenodo.25271719) | [`releases/364-completely-quasi-uniform-nested-steiner-quadruple-system-22/`](releases/364-completely-quasi-uniform-nested-steiner-quadruple-system-22/) |

@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-16T11:40:59Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "3 <= mu(8) <= 49 from Cavenagh, Mammoliti, and Wanless, 'Maximal sets of mutually orthogonal frequency squares', arXiv:2009.03475 (Des. Codes Cryptogr. 89, 2021, 525-558): lower bound mu(n) > 2 for n = 0 (mod 4) (Theorem 19) and upper bound mu(n) <= 49 for n = 8 (mod 16) (Corollary 9, which for n = 8 is the complete set size (8-1)^2 = 49); confirmed still unimproved for balanced binary MOFS(8;4,4) through Bodkin, Cavenagh, and Wanless (arXiv:2511.00921, Nov 2025) and live arXiv search on 2026-12-16.",
+  "sources_checked": [
+    "https://arxiv.org/abs/2009.03475",
+    "https://arxiv.org/abs/2511.00921",
+    "https://arxiv.org/abs/2212.01746",
+    "https://arxiv.org/abs/1912.08972",
+    "https://arxiv.org/abs/2003.03920",
+    "https://arxiv.org/abs/2212.10706",
+    "https://users.monash.edu.au/~iwanless/data/",
+    "https://bridges.monash.edu/articles/thesis/The_combinatorics_of_binary_matrices/32631462"
+  ]
+}

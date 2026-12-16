@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Smallest maximal set of binary mutually orthogonal frequency squares of order 8: mu(8) <= 15"
+authors:
+  - name: "VerifyHash"
+version: "1.95.0"
+doi: "10.5281/zenodo.25288039"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"

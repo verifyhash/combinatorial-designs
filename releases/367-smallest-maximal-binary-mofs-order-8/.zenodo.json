@@ -1,0 +1,19 @@
+{
+  "title": "Smallest maximal set of binary mutually orthogonal frequency squares of order 8: mu(8) <= 15",
+  "version": "1.95.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Fifteen binary frequency squares of type (8;4,4) that are pairwise orthogonal and admit no orthogonal mate of the same type, establishing mu(8) <= 15 for the smallest type-maximal set of binary MOFS(8;4). Includes an exhaustive zero-dependency-style verification script.",
+  "keywords": [
+    "frequency squares",
+    "mutually orthogonal frequency squares",
+    "MOFS",
+    "maximal sets",
+    "combinatorial design theory"
+  ]
+}
