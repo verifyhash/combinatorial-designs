@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-16T06:00:16Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Xiao-Nan Lu, 'Completely (Quasi-)Uniform Nested Boolean Steiner Quadruple Systems', arXiv:2509.06663v3 (revised 2025-11-09, https://arxiv.org/html/2509.06663v3) / Journal of Combinatorial Designs 34(3):139-156 (2026, https://doi.org/10.1002/jcd.22016): Section 5 explicitly states that completely quasi-uniform nested SQS(v) for admissible v = 4 (mod 6) were known only for v = 10 (Example 5.1) and Boolean orders v = 2^m with even m >= 4 (v = 16, 64, 256, ..., Theorem 3.7; with v = 16 also constructed in Chee et al., J. Combin. Des. 33(5):177-187, 2025, https://arxiv.org/abs/2410.14417 Example 4.18), leaving v = 22 as the smallest open order.",
+  "sources_checked": [
+    "https://arxiv.org/abs/2509.06663",
+    "https://arxiv.org/html/2509.06663v3",
+    "https://doi.org/10.1002/jcd.22016",
+    "https://arxiv.org/abs/2410.14417",
+    "https://arxiv.org/html/2410.14417v1",
+    "https://arxiv.org/abs/2505.23881",
+    "https://arxiv.org/html/2505.23881v1",
+    "https://arxiv.org/abs/2610.25951",
+    "https://arxiv.org/abs/2612.09476",
+    "https://api.crossref.org/works/10.1002/jcd.22016"
+  ]
+}

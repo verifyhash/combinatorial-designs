@@ -1,0 +1,12 @@
+{
+  "title": "A completely quasi-uniform nested Steiner quadruple system of order 22",
+  "version": "1.92.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "An explicit completely quasi-uniform nested Steiner quadruple system of order 22: 385 nested quadruples on 22 points, every triple covered exactly once, every one of the 231 pairs occurring as a nested pair with multiplicity 3 (154 pairs) or 4 (77 pairs). Includes a zero-dependency exact verifier."
+}
