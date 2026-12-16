@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-16T00:38:16Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Jehyun Lee and Melissa Keranen, 'Uniformly resolvable decompositions of K_v into 1-factors and odd n-star factors' (arXiv:2504.15148, https://arxiv.org/abs/2504.15148, Apr 2025) establishes (K2,K1,n)-URD(v;r,s) for odd n>=3 and v=m(n+1) only for r >= m+n-1 (odd m>=3, Theorem 5.1) and r >= m+2n-1 (even m>=4, Theorem 5.2), explicitly leaving smaller r open; combined with Lee & Keranen (arXiv:2504.15142, https://arxiv.org/abs/2504.15142, Apr 2025) and Australas. J. Combin. 92(2) (2025) / arXiv:2312.09371 (https://arxiv.org/abs/2312.09371) which settle only the extremal r=1 case (v = 2(n+1) mod n(n+1)).",
+  "sources_checked": [
+    "https://arxiv.org/abs/2504.15148",
+    "https://arxiv.org/src/2504.15148",
+    "https://arxiv.org/abs/2504.15142",
+    "https://arxiv.org/src/2504.15142",
+    "https://arxiv.org/abs/2312.09371",
+    "https://digitalcommons.mtu.edu/etdr/1940/",
+    "https://doi.org/10.37099/mtu.dc.etdr/1940",
+    "https://api.openalex.org/works?search=uniformly+resolvable+decompositions+star+factors",
+    "https://api.crossref.org/works?query=uniformly+resolvable+decompositions+star+factors"
+  ]
+}

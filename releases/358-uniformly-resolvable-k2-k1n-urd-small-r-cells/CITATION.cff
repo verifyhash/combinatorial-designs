@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these designs, please cite this record."
+title: "Uniformly resolvable (K2,K1,n)-URD(v;r,s) designs with small r for n = 5, 7, 9, 11"
+authors:
+  - name: "VerifyHash"
+version: "1.87.0"
+date-released: "2026-12-16"
+license: MIT
+doi: "10.5281/zenodo.25262045"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
