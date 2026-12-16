@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-16T14:10:17Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Lepine & Sajna (J. Combin. Des. 27, 2019, pp. 420-447, https://doi.org/10.1002/jcd.21656) solved HOP(2m_1,...,2m_t) for uniform cycle lengths, all m_i == 0 (mod 4), odd n with OP solved or t=2 or (n <= 60, m_1 >= 3 via Salassa et al. 2021), and n <= 9; Jerade & Sajna (arXiv:2407.00204v1, https://arxiv.org/abs/2407.00204v1; JCMCC 128, 2025/2026, https://doi.org/10.61091/jcmcc128-06) extended complete small cases to all n <= 20; Akbari (https://arxiv.org/abs/2603.05736 and https://arxiv.org/abs/2607.01130) solved generalized HOP cases only for t=1, restricted t=2, or odd n with m <= 10; and an earlier Zenodo dataset (https://zenodo.org/records/25294390) covered n = 22, 24, 26. Non-uniform even n in {30, 32} with t >= 3 and not all m_i == 0 (mod 4) remained open.",
+  "sources_checked": [
+    "https://arxiv.org/abs/2407.00204v1",
+    "https://arxiv.org/pdf/2407.00204v1",
+    "https://arxiv.org/abs/2603.05736",
+    "https://arxiv.org/pdf/2603.05736v1",
+    "https://arxiv.org/abs/2607.01130",
+    "https://arxiv.org/pdf/2607.01130v1",
+    "https://doi.org/10.1002/jcd.21656",
+    "https://doi.org/10.61091/jcmcc128-06",
+    "https://arxiv.org/abs/2407.21745",
+    "https://zenodo.org/records/25294390"
+  ]
+}

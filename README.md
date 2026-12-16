@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.97.0` | `2026-12-16T14:10:17Z` | **Honeymoon Oberwolfach Problem: solutions for n = 30 and n = 32** | [`10.5281/zenodo.25295097`](https://doi.org/10.5281/zenodo.25295097) | [`releases/372-honeymoon-oberwolfach-problem-solutions-n-30-32/`](releases/372-honeymoon-oberwolfach-problem-solutions-n-30-32/) |
 | `v1.96.0` | `2026-12-16T13:50:17Z` | **Honeymoon Oberwolfach Problem: solutions for n = 22, 24, 26** | [`10.5281/zenodo.25294390`](https://doi.org/10.5281/zenodo.25294390) | [`releases/371-honeymoon-oberwolfach-problem-solutions-n-22-24-26/`](releases/371-honeymoon-oberwolfach-problem-solutions-n-22-24-26/) |
 | `v1.95.0` | `2026-12-16T11:40:59Z` | **Smallest maximal set of binary mutually orthogonal frequency squares of order 8: mu(8) <= 15** | [`10.5281/zenodo.25288039`](https://doi.org/10.5281/zenodo.25288039) | [`releases/367-smallest-maximal-binary-mofs-order-8/`](releases/367-smallest-maximal-binary-mofs-order-8/) |
 | `v1.94.0` | `2026-12-16T09:06:15Z` | **Proper transposed sesqui arrays (20,15,16), (28,21,8) and (30,24,25)** | [`10.5281/zenodo.25279308`](https://doi.org/10.5281/zenodo.25279308) | [`releases/366-proper-transposed-sesqui-arrays-20-15-16-28-21-8-30-24-25/`](releases/366-proper-transposed-sesqui-arrays-20-15-16-28-21-8-30-24-25/) |

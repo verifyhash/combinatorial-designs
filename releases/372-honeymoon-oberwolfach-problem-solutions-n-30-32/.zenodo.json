@@ -1,0 +1,17 @@
+{
+  "title": "Honeymoon Oberwolfach Problem: solutions for n = 30 and n = 32",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.97.0",
+  "license": "MIT",
+  "keywords": [
+    "Honeymoon Oberwolfach Problem",
+    "2-factorization",
+    "cycle decomposition",
+    "combinatorial design"
+  ]
+}

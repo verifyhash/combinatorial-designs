@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Honeymoon Oberwolfach Problem: solutions for n = 30 and n = 32"
+authors:
+  - name: "VerifyHash"
+version: "1.97.0"
+date-released: "2026-12-16"
+license: MIT
+doi: "10.5281/zenodo.25295097"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"
