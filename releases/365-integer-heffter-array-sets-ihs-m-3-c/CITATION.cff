@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite as below."
+title: "Integer Heffter array sets IHS(5,3;4) and IHS(7,3;3)"
+authors:
+  - name: "VerifyHash"
+version: "1.93.0"
+doi: "10.5281/zenodo.25278267"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+license: MIT

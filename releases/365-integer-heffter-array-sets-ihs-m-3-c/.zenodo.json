@@ -1,0 +1,13 @@
+{
+  "title": "Integer Heffter array sets IHS(5,3;4) and IHS(7,3;3)",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.93.0",
+  "license": {
+    "id": "MIT"
+  },
+  "upload_type": "dataset"
+}

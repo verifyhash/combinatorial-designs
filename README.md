@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.93.0` | `2026-12-16T08:50:17Z` | **Integer Heffter array sets IHS(5,3;4) and IHS(7,3;3)** | [`10.5281/zenodo.25278267`](https://doi.org/10.5281/zenodo.25278267) | [`releases/365-integer-heffter-array-sets-ihs-m-3-c/`](releases/365-integer-heffter-array-sets-ihs-m-3-c/) |
 | `v1.92.0` | `2026-12-16T06:00:16Z` | **A completely quasi-uniform nested Steiner quadruple system of order 22** | [`10.5281/zenodo.25271719`](https://doi.org/10.5281/zenodo.25271719) | [`releases/364-completely-quasi-uniform-nested-steiner-quadruple-system-22/`](releases/364-completely-quasi-uniform-nested-steiner-quadruple-system-22/) |
 | `v1.91.0` | `2026-12-16T04:20:16Z` | **Orthogonal double covers of K_31, K_43 and K_47 by Hamiltonian paths** | [`10.5281/zenodo.25267562`](https://doi.org/10.5281/zenodo.25267562) | [`releases/363-odc-k31-k43-k47-hamiltonian-paths/`](releases/363-odc-k31-k43-k47-hamiltonian-paths/) |
 | `v1.90.0` | `2026-12-16T02:06:16Z` | **Uniformly resolvable (K_2, K_{1,n})-URD(v; r, s) designs for (v,r) = (120,9), (240,9), (480,9), (224,13), (360,17)** | [`10.5281/zenodo.25264384`](https://doi.org/10.5281/zenodo.25264384) | [`releases/362-uniformly-resolvable-k2-k1n-urd-v120-240-480-224-360/`](releases/362-uniformly-resolvable-k2-k1n-urd-v120-240-480-224-360/) |

@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-12-16T08:50:17Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Morini & Pellegrini, 'An update on the existence of integer Heffter arrays' (arXiv:2510.08302v1, Oct 2025, https://arxiv.org/abs/2510.08302), building on Pellegrini & Traetta (J. Combin. Des. 33, 2025, https://arxiv.org/abs/2407.15183, https://doi.org/10.1002/jcd.21983): Theorem B proves IHS(m,n;c) exists for (1) m,n even, (2) m=0 (mod 4) and n odd, (3) m=2 (mod 4) and n>=7 odd, (4) m,n>=7 odd; Problem 1 explicitly leaves open constructing IHS(m,3;c) for odd m with gcd(m,3)=1, mc=0,1 (mod 4), with only c=1 (tight integer Heffter arrays) previously known and no c>=2 instances recorded in subsequent 2025-2026 arXiv or Crossref literature.",
+  "sources_checked": [
+    "https://arxiv.org/abs/2510.08302",
+    "https://arxiv.org/html/2510.08302v1",
+    "https://arxiv.org/abs/2407.15183",
+    "https://doi.org/10.1002/jcd.21983",
+    "https://export.arxiv.org/api/query?search_query=all:Heffter&sortBy=submittedDate&sortOrder=descending&max_results=20",
+    "https://api.crossref.org/works?query.title=Heffter&sort=published&order=desc&rows=20"
+  ]
+}
