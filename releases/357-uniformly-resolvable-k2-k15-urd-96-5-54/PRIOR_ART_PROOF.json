@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-16T00:20:16Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Jehyun Lee and Melissa Keranen, 'Uniformly resolvable decompositions of K_v into 1-factors and odd n-star factors' (arXiv:2504.15148v1, 21 Apr 2025, https://arxiv.org/abs/2504.15148), Theorem 5.2: for v = m(n+1) with odd n >= 3 and even m >= 4, existence of (K2, K1,n)-URD(v; r, s) is established only for r >= m + 2n - 1 (for n = 5, m = 16, v = 96: r >= 25), explicitly excluding all pairs with r < 25. Companion results for r = 1 (arXiv:2312.09371 / Australas. J. Combin. 92(2), 2025, https://arxiv.org/abs/2312.09371; arXiv:2504.15142, https://arxiv.org/abs/2504.15142) do not apply to v = 96 (which is 6 mod 30, so r_min = 5).",
+  "sources_checked": [
+    "https://arxiv.org/abs/2504.15148",
+    "https://arxiv.org/html/2504.15148v1",
+    "https://arxiv.org/abs/2504.15142",
+    "https://arxiv.org/html/2504.15142v1",
+    "https://arxiv.org/abs/2312.09371",
+    "https://arxiv.org/html/2312.09371v1",
+    "https://export.arxiv.org/api/query?search_query=all:%22uniformly+resolvable%22+AND+(all:star+OR+all:K_2)",
+    "https://api.openalex.org/works?filter=title.search:%22uniformly+resolvable%22"
+  ]
+}

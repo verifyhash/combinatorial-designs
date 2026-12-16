@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Uniformly resolvable (K2, K1,5)-URD(96; 5, 54)"
+authors:
+  - name: "VerifyHash"
+version: "1.86.0"
+doi: "10.5281/zenodo.25261371"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"

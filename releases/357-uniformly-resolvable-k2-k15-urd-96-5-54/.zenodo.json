@@ -1,0 +1,12 @@
+{
+  "title": "Uniformly resolvable (K2, K1,5)-URD(96; 5, 54)",
+  "version": "1.86.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Explicit verified decomposition of K_96 into 5 perfect matchings and 54 spanning K_{1,5}-star factors, i.e. a (K2,K1,5)-URD(96; 5, 54)."
+}
