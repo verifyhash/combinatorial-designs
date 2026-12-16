@@ -1,0 +1,12 @@
+{
+  "title": "A (K2, K1,5)-uniformly resolvable decomposition URD(24; 3, 12)",
+  "version": "1.88.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Explicit, machine-verified (K2,K_{1,5})-uniformly resolvable decomposition of K_24 into 3 one-factors and 12 K_{1,5}-factors, i.e. a (K2,K_{1,5})-URD(24;3,12). Includes a zero-dependency exact verifier."
+}

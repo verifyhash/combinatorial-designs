@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-16T01:32:16Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Lee & Keranen (Apr 2025), 'Uniformly resolvable decompositions of K_v into 1-factors and odd n-star factors', arXiv:2504.15148 (https://arxiv.org/abs/2504.15148), Theorem 5.2 solves (K_2, K_{1,n})-URD(v; r, s) for v = m(n+1) (odd n >= 3, even m >= 4) only for r >= m + 2n - 1 (for n = 5, v = 24, m = 4: r >= 13, covering only (24; 23, 0) and (24; 13, 6) and explicitly excluding r < 13). Companion results Lee & Keranen (AJC 92(2) 2025 / arXiv:2312.09371, https://arxiv.org/abs/2312.09371) and Lee & Keranen (arXiv:2504.15142, https://arxiv.org/abs/2504.15142) solve only r = 1 (requiring v == 12 mod 30 for n = 5, excluding v = 24); Lee's 2025 PhD dissertation (https://doi.org/10.37099/mtu.dc.etdr/1940) confirms the small-r (r >= 3) regime remains open.",
+  "sources_checked": [
+    "https://arxiv.org/abs/2504.15148",
+    "https://arxiv.org/html/2504.15148v1",
+    "https://arxiv.org/abs/2504.15142",
+    "https://arxiv.org/html/2504.15142v1",
+    "https://arxiv.org/abs/2312.09371",
+    "https://arxiv.org/html/2312.09371v1",
+    "https://doi.org/10.37099/mtu.dc.etdr/1940",
+    "https://ajc.maths.uq.edu.au/volumes/92",
+    "https://ajc.maths.uq.edu.au/volumes/97",
+    "https://api.openalex.org/works?filter=title.search:%22uniformly+resolvable%22&sort=publication_year:desc&per-page=50",
+    "https://zenodo.org/api/records?q=uniformly+resolvable+24+OR+5-star+OR+K1,5&size=10"
+  ]
+}

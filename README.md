@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.88.0` | `2026-12-16T01:32:16Z` | **A (K2, K1,5)-uniformly resolvable decomposition URD(24; 3, 12)** | [`10.5281/zenodo.25263607`](https://doi.org/10.5281/zenodo.25263607) | [`releases/359-urd-k2-5star-24-3-12/`](releases/359-urd-k2-5star-24-3-12/) |
 | `v1.87.0` | `2026-12-16T00:38:16Z` | **Uniformly resolvable (K2,K1,n)-URD(v;r,s) designs with small r for n = 5, 7, 9, 11** | [`10.5281/zenodo.25262045`](https://doi.org/10.5281/zenodo.25262045) | [`releases/358-uniformly-resolvable-k2-k1n-urd-small-r-cells/`](releases/358-uniformly-resolvable-k2-k1n-urd-small-r-cells/) |
 | `v1.86.0` | `2026-12-16T00:20:16Z` | **Uniformly resolvable (K2, K1,5)-URD(96; 5, 54)** | [`10.5281/zenodo.25261371`](https://doi.org/10.5281/zenodo.25261371) | [`releases/357-uniformly-resolvable-k2-k15-urd-96-5-54/`](releases/357-uniformly-resolvable-k2-k15-urd-96-5-54/) |
 | `v1.85.0` | `2026-12-15T23:50:51Z` | **Number of maximal matchings in the grid graph P_m x P_n for 4 <= m <= 11 and m + n >= 25** | [`10.5281/zenodo.25260393`](https://doi.org/10.5281/zenodo.25260393) | [`releases/356-maximal-matchings-grid-graphs/`](releases/356-maximal-matchings-grid-graphs/) |
