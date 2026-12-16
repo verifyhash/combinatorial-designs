@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "R-harmonious sequences for all nine non-abelian groups of order 16"
+authors:
+  - name: "VerifyHash"
+version: "1.99.0"
+doi: "10.5281/zenodo.25305922"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"

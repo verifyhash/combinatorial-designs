@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.99.0` | `2026-12-16T20:26:16Z` | **R-harmonious sequences for all nine non-abelian groups of order 16** | [`10.5281/zenodo.25305922`](https://doi.org/10.5281/zenodo.25305922) | [`releases/381-r-harmonious-groups-order-16/`](releases/381-r-harmonious-groups-order-16/) |
 | `v1.98.0` | `2026-12-16T15:28:16Z` | **Quaternary conference matrix of order 58** | [`10.5281/zenodo.25297699`](https://doi.org/10.5281/zenodo.25297699) | [`releases/375-quaternary-conference-matrix-order-58/`](releases/375-quaternary-conference-matrix-order-58/) |
 | `v1.97.0` | `2026-12-16T14:10:17Z` | **Honeymoon Oberwolfach Problem: solutions for n = 30 and n = 32** | [`10.5281/zenodo.25295097`](https://doi.org/10.5281/zenodo.25295097) | [`releases/372-honeymoon-oberwolfach-problem-solutions-n-30-32/`](releases/372-honeymoon-oberwolfach-problem-solutions-n-30-32/) |
 | `v1.96.0` | `2026-12-16T13:50:17Z` | **Honeymoon Oberwolfach Problem: solutions for n = 22, 24, 26** | [`10.5281/zenodo.25294390`](https://doi.org/10.5281/zenodo.25294390) | [`releases/371-honeymoon-oberwolfach-problem-solutions-n-22-24-26/`](releases/371-honeymoon-oberwolfach-problem-solutions-n-22-24-26/) |

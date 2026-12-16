@@ -1,0 +1,12 @@
+{
+  "title": "R-harmonious sequences for all nine non-abelian groups of order 16",
+  "version": "1.99.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Explicit, independently verifiable R-harmonious sequences for the five non-abelian groups of order 16 (SD16, M4(2), Z_2^2:Z_4, Q_8 x Z_2, D_8 o Z_4) whose R-harmonious status was previously open, completing the order-16 layer of the Hall-Paige/R-harmonious classification."
+}

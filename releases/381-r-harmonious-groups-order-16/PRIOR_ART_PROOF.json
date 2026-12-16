@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-16T20:26:16Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Mohammad Javaheri, 'R-harmonious groups' / 'On groups with an adjacent product property', arXiv:2512.08830v2 (submitted Dec 2025, revised Nov 2026), https://arxiv.org/abs/2512.08830, Table 2: establishes 4 of the 9 non-abelian groups of order 16 (D_16, Dic_16 = Q_16, D_8 x Z_2, Z_4 : Z_4) as harmoniously matched (hence R-harmonious), leaving SD16, M4(2), Z_2^2:Z_4, Q_8 x Z_2, and D_8 o Z_4 open. (Also noted: Bors & Wang, arXiv:2207.09642, Appendix D, https://arxiv.org/abs/2207.09642, incidentally listed a random even 15-cycle complete mapping of M_16 = M4(2) fixing a non-identity central element zt without studying R-harmoniousness; no prior 15-cycle complete mapping exists for SD16, Z_2^2:Z_4, Q_8 x Z_2, or D_8 o Z_4.)",
+  "sources_checked": [
+    "https://arxiv.org/abs/2512.08830",
+    "https://arxiv.org/src/2512.08830",
+    "https://arxiv.org/abs/2511.13430",
+    "https://arxiv.org/src/2511.13430",
+    "https://arxiv.org/abs/2511.19285",
+    "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS10",
+    "https://arxiv.org/abs/2207.09642",
+    "https://arxiv.org/src/2207.09642",
+    "https://arxiv.org/abs/2109.03922",
+    "R. Beals, J. A. Gallian, P. Headley, D. Jungreis, 'Harmonious groups', J. Combin. Theory Ser. A 56(2) (1991), 223-238"
+  ]
+}
