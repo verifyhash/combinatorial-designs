@@ -1,0 +1,12 @@
+{
+  "title": "Honeymoon Oberwolfach Problem: solutions for n = 22, 24, 26",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.96.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "description": "151 explicit, independently verified solutions of the Honeymoon Oberwolfach Problem HOP(2m_1,...,2m_t) with n = m_1+...+m_t in {22, 24, 26}, t >= 3 cycles and non-uniform cycle lengths."
+}

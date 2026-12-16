@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Honeymoon Oberwolfach Problem: solutions for n = 22, 24, 26"
+authors:
+  - name: "VerifyHash"
+version: "1.96.0"
+doi: "10.5281/zenodo.25294390"
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"

@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-16T13:50:17Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "M. R. Jerade & M. Sajna, 'The Honeymoon Oberwolfach Problem: small cases', arXiv:2407.00204v1 (published in J. Combin. Math. Combin. Comput. 128 (2026), 97-118, https://arxiv.org/abs/2407.00204v1), which solves all HOP(2m_1,...,2m_t) with n <= 20; together with D. Lepine & M. Sajna, J. Combin. Des. 27 (2019), 420-447 (https://doi.org/10.1002/jcd.21656), solving uniform m_1=...=m_t, all m_i == 0 (mod 4), and odd-n families, and M. Akbari (https://arxiv.org/abs/2603.05736 and https://arxiv.org/abs/2607.01130) solving generalized HOP for t=1, specific t=2 congruences, and odd-n small-m cases.",
+  "sources_checked": [
+    "https://arxiv.org/abs/2407.00204v1",
+    "https://arxiv.org/html/2407.00204v1",
+    "https://arxiv.org/abs/2603.05736",
+    "https://arxiv.org/html/2603.05736v1",
+    "https://arxiv.org/abs/2607.01130",
+    "https://arxiv.org/html/2607.01130v1",
+    "https://doi.org/10.1002/jcd.21656"
+  ]
+}
