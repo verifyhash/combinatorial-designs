@@ -1,0 +1,12 @@
+{
+  "title": "A Prouhet-Tarry-Escott solution in dimension 11 of degree 4 and size 55",
+  "version": "1.89.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "An explicit pair of disjoint 55-element multisets in Z^11, supported on the binary sphere S_5^10, whose mixed power sums agree for all exponent vectors of total degree 1 through 4. The pair is proper (rank 11 on both sides) and attains the combinatorial lower bound n >= dim_Q P_2(S_5^10) = C(11,2) = 55 with equality. Includes an exact-arithmetic verification script."
+}
