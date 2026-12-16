@@ -1,0 +1,19 @@
+{
+  "title": "Quaternary conference matrix of order 58",
+  "description": "An explicit 58 x 58 matrix with entries in {0, 1, -1, i, -i}, zero diagonal, unimodular off-diagonal entries, and C C^* = 57 I_58, together with an exact zero-dependency verification script.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.98.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "keywords": [
+    "conference matrix",
+    "quaternary conference matrix",
+    "Hadamard matrix",
+    "combinatorial design",
+    "order 58"
+  ]
+}
