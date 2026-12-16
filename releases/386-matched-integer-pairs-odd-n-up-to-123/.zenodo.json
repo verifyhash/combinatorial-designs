@@ -1,0 +1,12 @@
+{
+  "title": "Matched integer pairs of length n for all odd n <= 123",
+  "version": "1.101.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Explicit, exactly verified matched integer pairs (conditions (I1)-(I5)) of lengths n = 15, 27, 33, 39, 51, 63, 69, 75, 87, 99, 105, 111, 123. Combined with Theorem 3.4 of arXiv:2512.08830v2 these establish that matched integer pairs exist for every odd n <= 123; the published source gives explicit pairs only for n = 15, 27, 33, 39."
+}

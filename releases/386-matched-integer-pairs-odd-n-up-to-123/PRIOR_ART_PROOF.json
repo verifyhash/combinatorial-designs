@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-16T23:00:16Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Mohammad Javaheri, 'R-harmonious groups' (TeX title: 'On groups with an adjacent product property'), arXiv:2512.08830v2 (revised 2026-11-10), https://arxiv.org/abs/2512.08830 and https://arxiv.org/src/2512.08830 — Theorem 3.4 covers all odd n >= 5 except n == 3 (mod 12) and n == 33 (mod 36), and Appendix A gives explicit matched integer pairs only for n = 15, 27, 33, 39, verifying Conjecture 6.5 only for odd 5 <= n <= 49 (explicitly leaving n == 3 mod 12 with n >= 51 and n == 33 mod 36 with n >= 69 open).",
+  "sources_checked": [
+    "https://arxiv.org/abs/2512.08830",
+    "https://arxiv.org/abs/2512.08830v2",
+    "https://arxiv.org/src/2512.08830",
+    "https://export.arxiv.org/api/query?search_query=au:Javaheri+AND+all:harmonious&sortBy=submittedDate&sortOrder=descending&max_results=10",
+    "https://export.arxiv.org/api/query?search_query=all:%22R-harmonious%22+OR+all:%22matched+integer+pair%22+OR+all:%22harmoniously+matched%22&sortBy=submittedDate&sortOrder=descending&max_results=20",
+    "https://api.openalex.org/works?search=2512.08830+R-harmonious",
+    "https://api.openalex.org/works?search=%22matched+integer+pair%22"
+  ]
+}

@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.101.0` | `2026-12-16T23:00:16Z` | **Matched integer pairs of length n for all odd n <= 123** | [`10.5281/zenodo.25308776`](https://doi.org/10.5281/zenodo.25308776) | [`releases/386-matched-integer-pairs-odd-n-up-to-123/`](releases/386-matched-integer-pairs-odd-n-up-to-123/) |
 | `v1.100.0` | `2026-12-16T22:42:16Z` | **Matched integer pairs of lengths 51, 63, 69, 75, 87, 99 and 105** | [`10.5281/zenodo.25308533`](https://doi.org/10.5281/zenodo.25308533) | [`releases/385-matched-integer-pairs-lengths-51-63-69-75-87-105/`](releases/385-matched-integer-pairs-lengths-51-63-69-75-87-105/) |
 | `v1.99.0` | `2026-12-16T20:26:16Z` | **R-harmonious sequences for all nine non-abelian groups of order 16** | [`10.5281/zenodo.25305922`](https://doi.org/10.5281/zenodo.25305922) | [`releases/381-r-harmonious-groups-order-16/`](releases/381-r-harmonious-groups-order-16/) |
 | `v1.98.0` | `2026-12-16T15:28:16Z` | **Quaternary conference matrix of order 58** | [`10.5281/zenodo.25297699`](https://doi.org/10.5281/zenodo.25297699) | [`releases/375-quaternary-conference-matrix-order-58/`](releases/375-quaternary-conference-matrix-order-58/) |
