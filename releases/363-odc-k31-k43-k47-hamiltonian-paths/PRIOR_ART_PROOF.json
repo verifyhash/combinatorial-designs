@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-16T04:20:16Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "M. A. Ollis, 'A Discrete Logarithm Construction for Orthogonal Double Covers of the Complete Graph by Hamiltonian Paths', arXiv:2512.23802v1 (submitted 2025-12-29, https://arxiv.org/abs/2512.23802v1). Theorem 1.1 (compiling Gronau et al. 2002 and Hartmann, U. Leck & V. Leck 2008, DOI:10.1016/j.disc.2007.05.026) covers odd n=ab with a in {(k^2+1)/2, k^2, k^2+1} U {3,7,11,15,19,21,33,57,69,77,93} and b a product of 2-colorable prime powers q_i = 1 (mod 4); Theorem 1.2 adds odd n with 2n+1 prime. Enumerating both families leaves n = 31, 43, 47 as the three smallest open odd orders (each is prime = 3 mod 4 with 2n+1 = 63, 87, 95 composite).",
+  "sources_checked": [
+    "https://arxiv.org/abs/2512.23802v1",
+    "https://arxiv.org/html/2512.23802v1",
+    "https://export.arxiv.org/api/query?search_query=all:%22orthogonal+double+cover%22+OR+all:%22orthogonal+double+covers%22&sortBy=submittedDate&sortOrder=descending&max_results=30",
+    "https://export.arxiv.org/api/query?search_query=au:Ollis&sortBy=submittedDate&sortOrder=descending&max_results=20",
+    "https://www.combinatorics.org/ojs/index.php/eljc/article/view/DS10",
+    "https://api.crossref.org/works?query=orthogonal+double+covers+hamiltonian+paths&rows=15",
+    "https://doi.org/10.1016/j.disc.2007.05.026"
+  ]
+}

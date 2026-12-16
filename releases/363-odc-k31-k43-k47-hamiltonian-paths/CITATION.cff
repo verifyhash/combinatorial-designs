@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Orthogonal double covers of K_31, K_43 and K_47 by Hamiltonian paths"
+authors:
+  - name: "VerifyHash"
+version: "1.91.0"
+doi: "10.5281/zenodo.25267562"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"

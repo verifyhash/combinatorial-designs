@@ -1,0 +1,12 @@
+{
+  "title": "Orthogonal double covers of K_31, K_43 and K_47 by Hamiltonian paths",
+  "version": "1.91.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Explicit orthogonal double covers of the complete graphs K_31, K_43 and K_47 by Hamiltonian paths, with a zero-dependency exact verifier. These are the three smallest odd orders n for which existence of such an ODC was open in the live prior art (arXiv:2512.23802v1)."
+}
