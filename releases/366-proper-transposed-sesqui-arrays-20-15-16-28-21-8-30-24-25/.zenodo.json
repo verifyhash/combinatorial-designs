@@ -1,0 +1,12 @@
+{
+  "title": "Proper transposed sesqui arrays (20,15,16), (28,21,8) and (30,24,25)",
+  "version": "1.94.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "Explicit proper transposed sesqui arrays for the parameter sets (v,r,c) = (20,15,16), (28,21,8) and (30,24,25), each previously marked as existence-undecided in the live enumeration table. Includes a zero-dependency exact verification script."
+}

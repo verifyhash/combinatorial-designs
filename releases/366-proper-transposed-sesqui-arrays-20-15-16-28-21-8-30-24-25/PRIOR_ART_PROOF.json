@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-16T09:06:15Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "G. Jager, K. Markstrom, D. Shcherbak, and L.-D. Ohman, Enumeration of Row-Column Designs, arXiv:2406.16444v1 (2024), https://arxiv.org/abs/2406.16444 (published as Enumeration and Construction of Row-Column Designs, J. Combin. Des. 33(9) (2025), 357-372, https://doi.org/10.1002/jcd.21991), Table 2: all three parameter sets (20,15,16), (28,21,8), and (30,24,25) are marked '?' (existence of proper transposed sesqui array undecided; no example, triple array, construction, or non-existence proof known).",
+  "sources_checked": [
+    "https://arxiv.org/abs/2406.16444",
+    "https://arxiv.org/html/2406.16444v1",
+    "https://doi.org/10.1002/jcd.21991",
+    "https://www.diva-portal.org/smash/record.jsf?pid=diva2:1978163",
+    "https://arxiv.org/abs/1706.02930",
+    "https://arxiv.org/abs/2607.20275",
+    "https://github.com/Carptopus/MathExplore-Notes/tree/master/research/proper-sesqui-all-powers",
+    "https://raw.githubusercontent.com/Carptopus/MathExplore-Notes/master/research/proper-sesqui-all-powers/README.md"
+  ]
+}
