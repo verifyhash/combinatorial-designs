@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-12-16T22:42:16Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Mohammad Javaheri, 'R-harmonious groups' (TeX title: 'On groups with an adjacent product property'), arXiv:2512.08830v2 (submitted 2025-12-09, v2 revised 2026-11-10), https://arxiv.org/abs/2512.08830 (Theorem 3.4 settles odd n >= 5 with 3 not dividing n and n = 9, 21 mod 36; Appendix A settles n = 15, 27, 33, 39; Conjecture 5.4 explicitly leaves open n = 3 mod 12 with n >= 51 and n = 33 mod 36 with n >= 69, i.e. n = 51, 63, 69, 75, 87, 99, 105, 111, ...).",
+  "sources_checked": [
+    "https://arxiv.org/abs/2512.08830",
+    "https://arxiv.org/abs/2512.08830v2",
+    "https://arxiv.org/e-print/2512.08830v2",
+    "https://export.arxiv.org/api/query?search_query=all:%22R-harmonious%22+OR+all:%22matched+integer+pair%22+OR+all:%22harmoniously+matched%22&max_results=20&sortBy=submittedDate&sortOrder=descending",
+    "https://export.arxiv.org/api/query?search_query=au:Javaheri&max_results=10&sortBy=submittedDate&sortOrder=descending",
+    "https://export.arxiv.org/api/query?search_query=all:%22harmonious+sequence%22+OR+all:%22harmonious+group%22&max_results=15&sortBy=submittedDate&sortOrder=descending"
+  ]
+}

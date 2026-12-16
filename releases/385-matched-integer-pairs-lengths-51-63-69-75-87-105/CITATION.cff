@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Matched integer pairs of lengths 51, 63, 69, 75, 87, 99 and 105"
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.100.0"
+date-released: "2026-12-16"
+license: MIT
+doi: "10.5281/zenodo.25308533"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
