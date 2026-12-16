@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-16T02:06:16Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "J. Lee and M. Keranen, 'Uniformly resolvable decompositions of K_v into 1-factors and odd n-star factors', arXiv:2504.15148v1 (21 Apr 2025, https://arxiv.org/abs/2504.15148), Theorem 5.1 & Theorem 5.2: settles (K_2, K_{1,n})-URD(v; r, s) for odd n >= 3 only for r >= m + n - 1 (odd m = v/(n+1) >= 3) and r >= m + 2n - 1 (even m >= 4), explicitly leaving r < m + 2n - 1 (i.e., r < 29, 49, 89, 41, 53 for these five v values) open; companion paper arXiv:2504.15142v1 (https://arxiv.org/abs/2504.15142) settles only r = 1 (which is inadmissible for v == 0 mod 2n). Complete solutions were previously known only for n = 3 (Chen & Cao, Discrete Math. 339, 2016) and n = 4 (Keranen, Kreher, Milici, Tripodi, Australas. J. Combin. 76(1), 2020).",
+  "sources_checked": [
+    "https://arxiv.org/abs/2504.15148",
+    "https://arxiv.org/html/2504.15148v1",
+    "https://arxiv.org/abs/2504.15142",
+    "https://arxiv.org/html/2504.15142v1",
+    "https://arxiv.org/abs/2312.09371",
+    "https://export.arxiv.org/api/query?search_query=all:%22uniformly+resolvable%22&sortBy=submittedDate&sortOrder=descending&max_results=20",
+    "https://doi.org/10.2298/FIL2505717W"
+  ]
+}

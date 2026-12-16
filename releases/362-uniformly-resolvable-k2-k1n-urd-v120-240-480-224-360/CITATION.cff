@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these designs, please cite this record."
+title: "Uniformly resolvable (K_2, K_{1,n})-URD(v; r, s) designs for (v,r) = (120,9), (240,9), (480,9), (224,13), (360,17)"
+authors:
+  - name: "VerifyHash"
+version: "1.90.0"
+date-released: "2026-12-16"
+license: MIT
+doi: "10.5281/zenodo.25264384"
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+url: "https://verifyhash.com"

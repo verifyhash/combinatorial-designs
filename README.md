@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.90.0` | `2026-12-16T02:06:16Z` | **Uniformly resolvable (K_2, K_{1,n})-URD(v; r, s) designs for (v,r) = (120,9), (240,9), (480,9), (224,13), (360,17)** | [`10.5281/zenodo.25264384`](https://doi.org/10.5281/zenodo.25264384) | [`releases/362-uniformly-resolvable-k2-k1n-urd-v120-240-480-224-360/`](releases/362-uniformly-resolvable-k2-k1n-urd-v120-240-480-224-360/) |
 | `v1.89.0` | `2026-12-16T02:00:16Z` | **A Prouhet-Tarry-Escott solution in dimension 11 of degree 4 and size 55** | [`10.5281/zenodo.25264240`](https://doi.org/10.5281/zenodo.25264240) | [`releases/361-pte-11-degree-4-size-55-solution/`](releases/361-pte-11-degree-4-size-55-solution/) |
 | `v1.88.0` | `2026-12-16T01:32:16Z` | **A (K2, K1,5)-uniformly resolvable decomposition URD(24; 3, 12)** | [`10.5281/zenodo.25263607`](https://doi.org/10.5281/zenodo.25263607) | [`releases/359-urd-k2-5star-24-3-12/`](releases/359-urd-k2-5star-24-3-12/) |
 | `v1.87.0` | `2026-12-16T00:38:16Z` | **Uniformly resolvable (K2,K1,n)-URD(v;r,s) designs with small r for n = 5, 7, 9, 11** | [`10.5281/zenodo.25262045`](https://doi.org/10.5281/zenodo.25262045) | [`releases/358-uniformly-resolvable-k2-k1n-urd-small-r-cells/`](releases/358-uniformly-resolvable-k2-k1n-urd-small-r-cells/) |

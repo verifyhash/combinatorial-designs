@@ -1,0 +1,18 @@
+{
+  "title": "Uniformly resolvable (K_2, K_{1,n})-URD(v; r, s) designs for (v,r) = (120,9), (240,9), (480,9), (224,13), (360,17)",
+  "version": "1.90.0",
+  "license": "mit",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "keywords": [
+    "uniformly resolvable decomposition",
+    "1-factor",
+    "star factor",
+    "complete graph",
+    "combinatorial design"
+  ]
+}
