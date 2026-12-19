@@ -1,0 +1,20 @@
+{
+  "designs": [
+    {
+      "param": "C(30, 12, 3)",
+      "v": 30,
+      "k": 12,
+      "t": 3,
+      "M": 29,
+      "previous_ljcr_lb": 25,
+      "previous_ljcr_ub": 30,
+      "new_bounds": [
+        25,
+        29
+      ],
+      "total_t_subsets": 4060,
+      "txt_file": "designs/C_30_12_3_M29.txt",
+      "sha256": "ecd8158c408243c91f0e81fed3076fab0a2c39d27e4905fd5a34a909f19037b1"
+    }
+  ]
+}

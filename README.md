@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.103.0` | `2026-12-19T14:49:05Z` | **Improved Covering Design Upper Bounds: C(30,12,3)<=29** | [`10.5281/zenodo.25420318`](https://doi.org/10.5281/zenodo.25420318) | [`releases/406-ljcr-covering-designs-20261219-n1/`](releases/406-ljcr-covering-designs-20261219-n1/) |
 | `v1.102.0` | `2026-12-19T09:28:06Z` | **LRAT-Certified Exact Optimal 2-Input XOR Circuits for Five 8x8 Cryptographic GF(2^8) Linear Layers (AES, Grostl, Whirlpool, Twofish)** | [`10.5281/zenodo.25412598`](https://doi.org/10.5281/zenodo.25412598) | [`releases/389-lrat-certified-optimal-gf256-crypto-xor-linear-layers/`](releases/389-lrat-certified-optimal-gf256-crypto-xor-linear-layers/) |
 | `v1.101.0` | `2026-12-16T23:00:16Z` | **Matched integer pairs of length n for all odd n <= 123** | [`10.5281/zenodo.25308776`](https://doi.org/10.5281/zenodo.25308776) | [`releases/386-matched-integer-pairs-odd-n-up-to-123/`](releases/386-matched-integer-pairs-odd-n-up-to-123/) |
 | `v1.100.0` | `2026-12-16T22:42:16Z` | **Matched integer pairs of lengths 51, 63, 69, 75, 87, 99 and 105** | [`10.5281/zenodo.25308533`](https://doi.org/10.5281/zenodo.25308533) | [`releases/385-matched-integer-pairs-lengths-51-63-69-75-87-105/`](releases/385-matched-integer-pairs-lengths-51-63-69-75-87-105/) |
