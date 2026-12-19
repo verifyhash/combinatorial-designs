@@ -1,0 +1,20 @@
+{
+  "designs": [
+    {
+      "param": "C(61, 11, 2)",
+      "v": 61,
+      "k": 11,
+      "t": 2,
+      "M": 39,
+      "previous_ljcr_lb": 37,
+      "previous_ljcr_ub": 40,
+      "new_bounds": [
+        37,
+        39
+      ],
+      "total_t_subsets": 1830,
+      "txt_file": "designs/C_61_11_2_M39.txt",
+      "sha256": "b129e58607f0fb6e9446eb6271a18ba0f54ea783f67250525ba70cfefda7903a"
+    }
+  ]
+}

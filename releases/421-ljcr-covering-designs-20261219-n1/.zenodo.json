@@ -1,0 +1,19 @@
+{
+  "title": "Improved Covering Design Upper Bounds: C(61,11,2)<=39",
+  "upload_type": "dataset",
+  "description": "Machine-verified explicit covering designs (C(61,11,2)<=39) strictly improving published upper bounds in the La Jolla Covering Repository (LJCR), with standard 1-indexed witness files and a zero-dependency exact verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "covering designs",
+    "combinatorial designs",
+    "La Jolla Covering Repository",
+    "LJCR",
+    "upper bounds"
+  ],
+  "version": "1.108.0"
+}
