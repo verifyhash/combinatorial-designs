@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.110.0` | `2026-12-19T21:11:39Z` | **Improved Covering Design Upper Bounds: C(34,11,3)<=50** | [`10.5281/zenodo.25429975`](https://doi.org/10.5281/zenodo.25429975) | [`releases/424-ljcr-covering-designs-20261219-n1/`](releases/424-ljcr-covering-designs-20261219-n1/) |
 | `v1.109.0` | `2026-12-19T20:44:10Z` | **Improved Covering Design Upper Bounds: C(86,15,2)<=41, C(87,15,2)<=41** | [`10.5281/zenodo.25429355`](https://doi.org/10.5281/zenodo.25429355) | [`releases/422-ljcr-covering-designs-20261219-n2/`](releases/422-ljcr-covering-designs-20261219-n2/) |
 | `v1.108.0` | `2026-12-19T20:34:28Z` | **Improved Covering Design Upper Bounds: C(61,11,2)<=39** | [`10.5281/zenodo.25429140`](https://doi.org/10.5281/zenodo.25429140) | [`releases/421-ljcr-covering-designs-20261219-n1/`](releases/421-ljcr-covering-designs-20261219-n1/) |
 | `v1.107.0` | `2026-12-19T19:52:13Z` | **Improved Covering Design Upper Bounds: C(69,22,3)<=51** | [`10.5281/zenodo.25428023`](https://doi.org/10.5281/zenodo.25428023) | [`releases/418-ljcr-covering-designs-20261219-n1/`](releases/418-ljcr-covering-designs-20261219-n1/) |
