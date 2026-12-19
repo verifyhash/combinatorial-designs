@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.105.0` | `2026-12-19T16:25:13Z` | **Improved Covering Design Upper Bounds: C(42,15,3)<=37** | [`10.5281/zenodo.25422565`](https://doi.org/10.5281/zenodo.25422565) | [`releases/411-ljcr-covering-designs-20261219-n1/`](releases/411-ljcr-covering-designs-20261219-n1/) |
 | `v1.104.0` | `2026-12-19T15:40:02Z` | **Improved Covering Design Upper Bounds: C(38,16,3)<=25, C(43,18,3)<=26, C(50,21,3)<=25, C(52,23,3)<=22** | [`10.5281/zenodo.25421448`](https://doi.org/10.5281/zenodo.25421448) | [`releases/408-ljcr-covering-designs-20261219-n4/`](releases/408-ljcr-covering-designs-20261219-n4/) |
 | `v1.103.0` | `2026-12-19T14:49:05Z` | **Improved Covering Design Upper Bounds: C(30,12,3)<=29** | [`10.5281/zenodo.25420318`](https://doi.org/10.5281/zenodo.25420318) | [`releases/406-ljcr-covering-designs-20261219-n1/`](releases/406-ljcr-covering-designs-20261219-n1/) |
 | `v1.102.0` | `2026-12-19T09:28:06Z` | **LRAT-Certified Exact Optimal 2-Input XOR Circuits for Five 8x8 Cryptographic GF(2^8) Linear Layers (AES, Grostl, Whirlpool, Twofish)** | [`10.5281/zenodo.25412598`](https://doi.org/10.5281/zenodo.25412598) | [`releases/389-lrat-certified-optimal-gf256-crypto-xor-linear-layers/`](releases/389-lrat-certified-optimal-gf256-crypto-xor-linear-layers/) |
