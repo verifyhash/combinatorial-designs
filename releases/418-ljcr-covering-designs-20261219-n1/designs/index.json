@@ -1,0 +1,20 @@
+{
+  "designs": [
+    {
+      "param": "C(69, 22, 3)",
+      "v": 69,
+      "k": 22,
+      "t": 3,
+      "M": 51,
+      "previous_ljcr_lb": 44,
+      "previous_ljcr_ub": 52,
+      "new_bounds": [
+        44,
+        51
+      ],
+      "total_t_subsets": 52394,
+      "txt_file": "designs/C_69_22_3_M51.txt",
+      "sha256": "aa33638f1865fbf8b5a2e496f7a6ce024534d3a52cba71dea330691f2d047db8"
+    }
+  ]
+}
