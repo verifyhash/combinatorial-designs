@@ -1,0 +1,68 @@
+{
+  "designs": [
+    {
+      "param": "C(38, 16, 3)",
+      "v": 38,
+      "k": 16,
+      "t": 3,
+      "M": 25,
+      "previous_ljcr_lb": 22,
+      "previous_ljcr_ub": 26,
+      "new_bounds": [
+        22,
+        25
+      ],
+      "total_t_subsets": 8436,
+      "txt_file": "designs/C_38_16_3_M25.txt",
+      "sha256": "91845d1547f5965eb8c9cb7bcd0206618338bda5fa89dbbdf72837240a163c4c"
+    },
+    {
+      "param": "C(43, 18, 3)",
+      "v": 43,
+      "k": 18,
+      "t": 3,
+      "M": 26,
+      "previous_ljcr_lb": 22,
+      "previous_ljcr_ub": 27,
+      "new_bounds": [
+        22,
+        26
+      ],
+      "total_t_subsets": 12341,
+      "txt_file": "designs/C_43_18_3_M26.txt",
+      "sha256": "dc193885d3e714d0066ba0244def02b4fb6d9879d5f76d02432ba2e0b3662be6"
+    },
+    {
+      "param": "C(50, 21, 3)",
+      "v": 50,
+      "k": 21,
+      "t": 3,
+      "M": 25,
+      "previous_ljcr_lb": 22,
+      "previous_ljcr_ub": 26,
+      "new_bounds": [
+        22,
+        25
+      ],
+      "total_t_subsets": 19600,
+      "txt_file": "designs/C_50_21_3_M25.txt",
+      "sha256": "9bf3995de20fd31d4d675fb13eb7ee304ee5f02c4a97aabd85286ce06c6f38e8"
+    },
+    {
+      "param": "C(52, 23, 3)",
+      "v": 52,
+      "k": 23,
+      "t": 3,
+      "M": 22,
+      "previous_ljcr_lb": 19,
+      "previous_ljcr_ub": 23,
+      "new_bounds": [
+        19,
+        22
+      ],
+      "total_t_subsets": 22100,
+      "txt_file": "designs/C_52_23_3_M22.txt",
+      "sha256": "1a6059e1a729c41b97c34ee98b12dda5fe2c5c9942f2352dd705da7784036d50"
+    }
+  ]
+}
