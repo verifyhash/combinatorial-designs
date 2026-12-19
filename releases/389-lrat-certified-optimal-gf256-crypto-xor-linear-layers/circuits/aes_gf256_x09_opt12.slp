@@ -1,0 +1,15 @@
+# FIPS 197 §5.3.3 AES InvMixColumns (×0x09 mod 0x11b) — proven optimal 12-XOR circuit (depth ≤ 2 (improves published 13@2 to exact 12@2))
+# Inputs: x0, x1, x2, x3, x4, x5, x6, x7
+# Outputs: g1, g6, g8, g11, g7, g9, g10, g5
+g0 = x1 XOR x4
+g1 = x0 XOR x5
+g2 = x5 XOR x6
+g3 = x2 XOR x7
+g4 = x3 XOR x7
+g5 = x4 XOR x7
+g6 = x1 XOR g2
+g7 = g0 XOR g2
+g8 = x6 XOR g3
+g9 = g2 XOR g3
+g10 = x6 XOR g4
+g11 = g1 XOR g4

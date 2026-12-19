@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "LRAT-Certified Exact Optimal 2-Input XOR Circuits for Five 8x8 Cryptographic GF(2^8) Linear Layers (AES, Grostl, Whirlpool, Twofish)"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.102.0"
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+doi: "10.5281/zenodo.25412598"

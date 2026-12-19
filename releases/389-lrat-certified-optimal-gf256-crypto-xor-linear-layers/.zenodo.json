@@ -1,0 +1,24 @@
+{
+  "title": "LRAT-Certified Exact Optimal 2-Input XOR Circuits for Five 8x8 Cryptographic GF(2^8) Linear Layers (AES, Grostl, Whirlpool, Twofish)",
+  "upload_type": "software",
+  "description": "Five provably optimal 2-input XOR (s-XOR) straight-line programs for standard 8x8 cryptographic GF(2^8) constant-multiplication linear layers, each paired with a standalone machine-checkable LRAT UNSAT proof certifying that no (k-1)-gate circuit exists: AES InvMixColumns x0x09 (12 XOR at depth <= 2, improving the previously published 13@2 bound, 69,771 LRAT steps), Grostl MDS x0x05 (10 XOR unbounded depth, 66,348 LRAT steps), Whirlpool MDS x0x05 (10 XOR at depth <= 2, 33,613 LRAT steps), Twofish MDS x0x5B (10 XOR at depth <= 2, 24,264 LRAT steps), and AES MixColumns x0x03 (9 XOR unbounded depth, 12,986 LRAT steps).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.102.0",
+  "keywords": [
+    "Boolean circuits",
+    "XOR circuit optimality",
+    "LRAT UNSAT proof",
+    "AES InvMixColumns",
+    "Grostl",
+    "Whirlpool",
+    "Twofish",
+    "formal verification"
+  ],
+  "access_right": "open"
+}

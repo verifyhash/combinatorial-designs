@@ -1,0 +1,167 @@
+[
+  {
+    "name": "aes_gf256_x09",
+    "standard": "FIPS 197 \u00a75.3.3 AES InvMixColumns (\u00d70x09 mod 0x11b)",
+    "poly": 283,
+    "const": 9,
+    "opt_k": 12,
+    "max_depth": 2,
+    "scope": "depth \u2264 2 (improves published 13@2 to exact 12@2)",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g1",
+      "g6",
+      "g8",
+      "g11",
+      "g7",
+      "g9",
+      "g10",
+      "g5"
+    ],
+    "slp_file": "circuits/aes_gf256_x09_opt12.slp",
+    "cnf_gz": "proofs/aes_gf256_x09_unsat_k11.cnf.gz",
+    "lrat_gz": "proofs/aes_gf256_x09_unsat_k11.lrat.gz",
+    "lrat_steps": 69771
+  },
+  {
+    "name": "grostl_x05",
+    "standard": "Gr\u00f8stl MDS (\u00d70x05 mod 0x11b)",
+    "poly": 283,
+    "const": 5,
+    "opt_k": 10,
+    "max_depth": null,
+    "scope": "unbounded depth (realized at depth 2)",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g6",
+      "g7",
+      "g5",
+      "g8",
+      "g9",
+      "g2",
+      "g4"
+    ],
+    "slp_file": "circuits/grostl_x05_opt10.slp",
+    "cnf_gz": "proofs/grostl_x05_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/grostl_x05_unsat_k9.lrat.gz",
+    "lrat_steps": 66348
+  },
+  {
+    "name": "whirlpool_x05",
+    "standard": "Whirlpool MDS (\u00d70x05 mod 0x11d)",
+    "poly": 285,
+    "const": 5,
+    "opt_k": 10,
+    "max_depth": 2,
+    "scope": "depth \u2264 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g3",
+      "g6",
+      "g7",
+      "g8",
+      "g9",
+      "g2",
+      "g5"
+    ],
+    "slp_file": "circuits/whirlpool_x05_opt10.slp",
+    "cnf_gz": "proofs/whirlpool_x05_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/whirlpool_x05_unsat_k9.lrat.gz",
+    "lrat_steps": 33613
+  },
+  {
+    "name": "twofish_x5b",
+    "standard": "Twofish MDS (\u00d70x5B mod 0x169)",
+    "poly": 361,
+    "const": 91,
+    "opt_k": 10,
+    "max_depth": 2,
+    "scope": "depth \u2264 2",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g0",
+      "g5",
+      "g7",
+      "g6",
+      "g8",
+      "g9",
+      "g3",
+      "g4"
+    ],
+    "slp_file": "circuits/twofish_x5b_opt10.slp",
+    "cnf_gz": "proofs/twofish_x5b_unsat_k9.cnf.gz",
+    "lrat_gz": "proofs/twofish_x5b_unsat_k9.lrat.gz",
+    "lrat_steps": 24264
+  },
+  {
+    "name": "aes_gf256_x03",
+    "standard": "FIPS 197 \u00a75.1.3 AES MixColumns (\u00d70x03 mod 0x11b)",
+    "poly": 283,
+    "const": 3,
+    "opt_k": 9,
+    "max_depth": null,
+    "scope": "unbounded depth (realized at depth 2)",
+    "input_names": [
+      "x0",
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7"
+    ],
+    "output_names": [
+      "g3",
+      "g6",
+      "g0",
+      "g7",
+      "g8",
+      "g1",
+      "g2",
+      "g5"
+    ],
+    "slp_file": "circuits/aes_gf256_x03_opt9.slp",
+    "cnf_gz": "proofs/aes_gf256_x03_unsat_k8.cnf.gz",
+    "lrat_gz": "proofs/aes_gf256_x03_unsat_k8.lrat.gz",
+    "lrat_steps": 12986
+  }
+]
