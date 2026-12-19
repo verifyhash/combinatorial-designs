@@ -1,0 +1,36 @@
+{
+  "designs": [
+    {
+      "param": "C(86, 15, 2)",
+      "v": 86,
+      "k": 15,
+      "t": 2,
+      "M": 41,
+      "previous_ljcr_lb": 41,
+      "previous_ljcr_ub": 42,
+      "new_bounds": [
+        41,
+        41
+      ],
+      "total_t_subsets": 3655,
+      "txt_file": "designs/C_86_15_2_M41.txt",
+      "sha256": "19e35c6563e8e49f47ec5ba5b3addd9241c8bf1fe330e0ace4b6b0f80f6621f0"
+    },
+    {
+      "param": "C(87, 15, 2)",
+      "v": 87,
+      "k": 15,
+      "t": 2,
+      "M": 41,
+      "previous_ljcr_lb": 41,
+      "previous_ljcr_ub": 42,
+      "new_bounds": [
+        41,
+        41
+      ],
+      "total_t_subsets": 3741,
+      "txt_file": "designs/C_87_15_2_M41.txt",
+      "sha256": "b4a42673a9b3f8ed5a432c7ecc9f9110e2feb7b4236df784bd530d42a19bb0f4"
+    }
+  ]
+}
