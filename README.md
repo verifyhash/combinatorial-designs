@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.129.0` | `2026-12-20T12:44:39Z` | **New Narrowest Admissible k-Tuple Records H(k) (4 MIT/Polymath8 OEIS A008407 Improvements, k=3271..3655)** | [`10.5281/zenodo.25451414`](https://doi.org/10.5281/zenodo.25451414) | [`releases/477-narrow-admissible-k-tuples-20261220-n4/`](releases/477-narrow-admissible-k-tuples-20261220-n4/) |
 | `v1.128.0` | `2026-12-20T12:27:34Z` | **New Narrowest Admissible k-Tuple Records H(k) (9 MIT/Polymath8 OEIS A008407 Improvements, k=2485..3656)** | [`10.5281/zenodo.25450950`](https://doi.org/10.5281/zenodo.25450950) | [`releases/476-narrow-admissible-k-tuples-20261220-n9/`](releases/476-narrow-admissible-k-tuples-20261220-n9/) |
 | `v1.127.0` | `2026-12-20T11:56:29Z` | **New Narrowest Admissible k-Tuple Records H(k) (4 MIT/Polymath8 OEIS A008407 Improvements, k=3059..3473)** | [`10.5281/zenodo.25450004`](https://doi.org/10.5281/zenodo.25450004) | [`releases/475-narrow-admissible-k-tuples-20261220-n4/`](releases/475-narrow-admissible-k-tuples-20261220-n4/) |
 | `v1.126.0` | `2026-12-20T10:19:28Z` | **New Narrowest Admissible k-Tuple Records H(k) (8 MIT/Polymath8 OEIS A008407 Improvements, k=3430..4033)** | [`10.5281/zenodo.25447188`](https://doi.org/10.5281/zenodo.25447188) | [`releases/470-narrow-admissible-k-tuples-20261220-n8/`](releases/470-narrow-admissible-k-tuples-20261220-n8/) |
