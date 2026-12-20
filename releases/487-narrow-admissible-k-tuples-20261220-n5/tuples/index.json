@@ -1,0 +1,49 @@
+{
+  "tuples": [
+    {
+      "label": "H(3368) <= 30224",
+      "k": 3368,
+      "width": 30224,
+      "previous_mit_width": 30226,
+      "improvement": 2,
+      "file": "tuples/admissible_k3368_w30224.json",
+      "tuple_sha256": "f00cefe569db9f96c480bdea5d60393f9c3390e67fa4267b5fecbdc94d292540"
+    },
+    {
+      "label": "H(3369) <= 30236",
+      "k": 3369,
+      "width": 30236,
+      "previous_mit_width": 30240,
+      "improvement": 4,
+      "file": "tuples/admissible_k3369_w30236.json",
+      "tuple_sha256": "cf9ca5db0e55775f83d468cd76b13ec422da786bd42abb1a19153df323969a81"
+    },
+    {
+      "label": "H(3370) <= 30246",
+      "k": 3370,
+      "width": 30246,
+      "previous_mit_width": 30252,
+      "improvement": 6,
+      "file": "tuples/admissible_k3370_w30246.json",
+      "tuple_sha256": "71bbf427a4caddd9e7083777e291537fc215b3ad6efb04adfb5b4b24b34633dc"
+    },
+    {
+      "label": "H(3371) <= 30262",
+      "k": 3371,
+      "width": 30262,
+      "previous_mit_width": 30264,
+      "improvement": 2,
+      "file": "tuples/admissible_k3371_w30262.json",
+      "tuple_sha256": "af10130d1c34898f52854f5bef396bcd3b5862854c23966607c500159b6076eb"
+    },
+    {
+      "label": "H(4958) <= 46364",
+      "k": 4958,
+      "width": 46364,
+      "previous_mit_width": 46366,
+      "improvement": 2,
+      "file": "tuples/admissible_k4958_w46364.json",
+      "tuple_sha256": "c93f267c77c8c18e425f6182263fda31e97e795785f62ffd4c4c282414755c9a"
+    }
+  ]
+}
