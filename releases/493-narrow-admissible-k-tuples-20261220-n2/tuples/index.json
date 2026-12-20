@@ -1,0 +1,22 @@
+{
+  "tuples": [
+    {
+      "label": "H(4135) <= 37962",
+      "k": 4135,
+      "width": 37962,
+      "previous_mit_width": 37964,
+      "improvement": 2,
+      "file": "tuples/admissible_k4135_w37962.json",
+      "tuple_sha256": "ea173bd614df43fd4e3902a16b01b2bea17c393c73c3bab90d03d450681933f6"
+    },
+    {
+      "label": "H(4154) <= 38178",
+      "k": 4154,
+      "width": 38178,
+      "previous_mit_width": 38184,
+      "improvement": 6,
+      "file": "tuples/admissible_k4154_w38178.json",
+      "tuple_sha256": "163e284fc6d91182850e8a0fd1951ca063f7d8a83e17ea5dd950ef459034121a"
+    }
+  ]
+}
