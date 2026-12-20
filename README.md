@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.113.0` | `2026-12-20T04:47:34Z` | **New Narrowest Admissible k-Tuple Records H(k) (5 MIT/Polymath8 OEIS A008407 Improvements, k=2527..2531)** | [`10.5281/zenodo.25438884`](https://doi.org/10.5281/zenodo.25438884) | [`releases/442-narrow-admissible-k-tuples-20261220-n5/`](releases/442-narrow-admissible-k-tuples-20261220-n5/) |
 | `v1.112.0` | `2026-12-19T21:54:56Z` | **Improved Covering Design Upper Bounds: C(39,11,3)<=76** | [`10.5281/zenodo.25430888`](https://doi.org/10.5281/zenodo.25430888) | [`releases/428-ljcr-covering-designs-20261219-n1/`](releases/428-ljcr-covering-designs-20261219-n1/) |
 | `v1.111.0` | `2026-12-19T21:37:45Z` | **Improved Covering Design Upper Bounds: C(26,8,3)<=63** | [`10.5281/zenodo.25430514`](https://doi.org/10.5281/zenodo.25430514) | [`releases/426-ljcr-covering-designs-20261219-n1/`](releases/426-ljcr-covering-designs-20261219-n1/) |
 | `v1.110.0` | `2026-12-19T21:11:39Z` | **Improved Covering Design Upper Bounds: C(34,11,3)<=50** | [`10.5281/zenodo.25429975`](https://doi.org/10.5281/zenodo.25429975) | [`releases/424-ljcr-covering-designs-20261219-n1/`](releases/424-ljcr-covering-designs-20261219-n1/) |
