@@ -1,0 +1,31 @@
+{
+  "tuples": [
+    {
+      "label": "H(4170) <= 38342",
+      "k": 4170,
+      "width": 38342,
+      "previous_mit_width": 38344,
+      "improvement": 2,
+      "file": "tuples/admissible_k4170_w38342.json",
+      "tuple_sha256": "6d60d6bd18846fa81419ed04f9e59093d42bbd6f225c58bb66cd88fffa564d81"
+    },
+    {
+      "label": "H(4171) <= 38352",
+      "k": 4171,
+      "width": 38352,
+      "previous_mit_width": 38358,
+      "improvement": 6,
+      "file": "tuples/admissible_k4171_w38352.json",
+      "tuple_sha256": "840955cfcac10b81ec672bae553852352769777089bed508d862aa69788eeba1"
+    },
+    {
+      "label": "H(4172) <= 38366",
+      "k": 4172,
+      "width": 38366,
+      "previous_mit_width": 38372,
+      "improvement": 6,
+      "file": "tuples/admissible_k4172_w38366.json",
+      "tuple_sha256": "6bc3cc31e2af30ae2ef6e7e3ca202bd4e7c0574aa929dcfc62b0edb36d9ad64f"
+    }
+  ]
+}
