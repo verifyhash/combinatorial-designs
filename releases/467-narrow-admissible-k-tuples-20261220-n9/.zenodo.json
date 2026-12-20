@@ -1,0 +1,19 @@
+{
+  "title": "New Narrowest Admissible k-Tuple Records H(k) (9 MIT/Polymath8 OEIS A008407 Improvements, k=4093..4875)",
+  "upload_type": "dataset",
+  "description": "9 machine-verified explicit narrow admissible k-tuples (H(4093)<=37542, H(4861)<=45372, H(4862)<=45382, H(4868)<=45456, H(4870)<=45476, H(4871)<=45480, ... (+3 more)) strictly improving the MIT / Polymath8 prime-gaps database (OEIS A008407), with a zero-dependency deterministic standalone Python verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "admissible k-tuples",
+    "prime gaps",
+    "Polymath8",
+    "OEIS A008407",
+    "number theory"
+  ],
+  "version": "1.124.0"
+}
