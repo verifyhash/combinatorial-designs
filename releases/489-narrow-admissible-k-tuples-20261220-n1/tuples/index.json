@@ -1,0 +1,13 @@
+{
+  "tuples": [
+    {
+      "label": "H(4309) <= 39728",
+      "k": 4309,
+      "width": 39728,
+      "previous_mit_width": 39734,
+      "improvement": 6,
+      "file": "tuples/admissible_k4309_w39728.json",
+      "tuple_sha256": "712874f69e3dde6d10a22afc29d69b6a35396dbc0f6d474d1ffc5a4002f6a6e6"
+    }
+  ]
+}
