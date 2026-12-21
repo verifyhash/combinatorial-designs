@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.153.0` | `2026-12-21T17:25:32Z` | **New Difference Triangle Set Upper Bound: m(12, 6) <= 295** | [`10.5281/zenodo.25500006`](https://doi.org/10.5281/zenodo.25500006) | [`releases/508-difference-triangle-set-n12-k6-m295-20261221/`](releases/508-difference-triangle-set-n12-k6-m295-20261221/) |
 | `v1.152.0` | `2026-12-21T16:58:15Z` | **New Difference Triangle Set Upper Bound: m(15, 6) <= 371** | [`10.5281/zenodo.25498858`](https://doi.org/10.5281/zenodo.25498858) | [`releases/507-difference-triangle-set-n15-k6-m371-20261221/`](releases/507-difference-triangle-set-n15-k6-m371-20261221/) |
 | `v1.151.0` | `2026-12-21T16:47:17Z` | **New Difference Triangle Set Upper Bound: m(14, 6) <= 348** | [`10.5281/zenodo.25498386`](https://doi.org/10.5281/zenodo.25498386) | [`releases/506-difference-triangle-set-n14-k6-m348-20261221/`](releases/506-difference-triangle-set-n14-k6-m348-20261221/) |
 | `v1.150.0` | `2026-12-21T15:46:15Z` | **New Difference Triangle Set Upper Bound: m(12, 7) <= 428** | [`10.5281/zenodo.25496512`](https://doi.org/10.5281/zenodo.25496512) | [`releases/504-difference-triangle-set-n12-k7-m428-20261221/`](releases/504-difference-triangle-set-n12-k7-m428-20261221/) |
