@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "New Difference Triangle Set Upper Bound: m(7, 7) <= 244"
+message: "If you use this verified combinatorial design, please cite it using this metadata."
+type: dataset
+authors:
+  - name: VerifyHash
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+version: "1.158.0"
+doi: "10.5281/zenodo.25501865"
