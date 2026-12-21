@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.159.0` | `2026-12-21T20:03:37Z` | **New Exact Rational Minimal-Energy Hard-Sphere Cluster Upper Bounds (d=3, N=70)** | [`10.5281/zenodo.25503553`](https://doi.org/10.5281/zenodo.25503553) | [`releases/518-hard-sphere-cluster-d3n70-20261221/`](releases/518-hard-sphere-cluster-d3n70-20261221/) |
 | `v1.158.0` | `2026-12-21T18:41:07Z` | **New Difference Triangle Set Upper Bound: m(7, 7) <= 244** | [`10.5281/zenodo.25501865`](https://doi.org/10.5281/zenodo.25501865) | [`releases/516-difference-triangle-set-n7-k7-m244-20261221/`](releases/516-difference-triangle-set-n7-k7-m244-20261221/) |
 | `v1.157.0` | `2026-12-21T18:08:40Z` | **New Difference Triangle Set Upper Bound: m(7, 7) <= 246** | [`10.5281/zenodo.25501224`](https://doi.org/10.5281/zenodo.25501224) | [`releases/514-difference-triangle-set-n7-k7-m246-20261221/`](releases/514-difference-triangle-set-n7-k7-m246-20261221/) |
 | `v1.156.0` | `2026-12-21T17:58:11Z` | **New Difference Triangle Set Upper Bound: m(7, 7) <= 247** | [`10.5281/zenodo.25500978`](https://doi.org/10.5281/zenodo.25500978) | [`releases/513-difference-triangle-set-n7-k7-m247-20261221/`](releases/513-difference-triangle-set-n7-k7-m247-20261221/) |

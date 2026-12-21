@@ -1,0 +1,12 @@
+{
+  "clusters": [
+    {
+      "label": "Hard-Sphere Cluster d=3, N=70 M2 <= 861.3820105821",
+      "file": "clust_d3_N70.json",
+      "d": 3,
+      "n": 70,
+      "new_certified_ub_10": "861.3820105821",
+      "previous_record_m2": 861.9492064
+    }
+  ]
+}

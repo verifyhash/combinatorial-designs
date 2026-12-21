@@ -1,0 +1,18 @@
+{
+  "title": "New Exact Rational Minimal-Energy Hard-Sphere Cluster Upper Bounds (d=3, N=70)",
+  "upload_type": "dataset",
+  "description": "Exact rational hard-sphere cluster certificates improving minimal second-moment records (d=3, N=70), verified with exact Fraction arithmetic and a negative mutation control.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "hard-sphere cluster",
+    "sphere packing",
+    "second moment",
+    "exact rational certificate"
+  ],
+  "version": "1.159.0"
+}
