@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.164.0` | `2026-12-21T23:02:26Z` | **New Exact Rational 6D Equal-Sphere Packing Lower Bounds (14 Packomania HSP6 Cells)** | [`10.5281/zenodo.25507376`](https://doi.org/10.5281/zenodo.25507376) | [`releases/528-sphere-packings-6d-hsp6-14cells-20261221/`](releases/528-sphere-packings-6d-hsp6-14cells-20261221/) |
 | `v1.163.0` | `2026-12-21T22:27:30Z` | **New Exact Rational 6D Equal-Sphere Packing Lower Bounds (8 Packomania HSP6 Cells)** | [`10.5281/zenodo.25506718`](https://doi.org/10.5281/zenodo.25506718) | [`releases/527-sphere-packings-6d-hsp6-8cells-20261221/`](releases/527-sphere-packings-6d-hsp6-8cells-20261221/) |
 | `v1.162.0` | `2026-12-21T22:12:42Z` | **New Exact Covering Design Upper Bounds C(v, k, t) (2 LJCR Cells)** | [`10.5281/zenodo.25506485`](https://doi.org/10.5281/zenodo.25506485) | [`releases/526-covering-designs-ljcr-2cells-20261221/`](releases/526-covering-designs-ljcr-2cells-20261221/) |
 | `v1.161.0` | `2026-12-21T21:49:44Z` | **New Complex Projective Line Packing Upper Bounds (Game of Sloanes, 7 Cells)** | [`10.5281/zenodo.25506110`](https://doi.org/10.5281/zenodo.25506110) | [`releases/525-complex-projective-packings-gos-7cells-20261221/`](releases/525-complex-projective-packings-gos-7cells-20261221/) |
