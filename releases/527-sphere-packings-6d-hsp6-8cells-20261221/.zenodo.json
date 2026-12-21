@@ -1,0 +1,18 @@
+{
+  "title": "New Exact Rational 6D Equal-Sphere Packing Lower Bounds (8 Packomania HSP6 Cells)",
+  "upload_type": "dataset",
+  "description": "8 exact rational lower-bound certificates improving 6D equal-sphere-in-ball packing records, verified with zero-sqrt Fraction arithmetic.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "sphere packing",
+    "6D ball",
+    "exact rational certificate",
+    "packomania"
+  ],
+  "version": "1.163.0"
+}
