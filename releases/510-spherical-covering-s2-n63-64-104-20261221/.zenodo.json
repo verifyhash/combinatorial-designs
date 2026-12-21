@@ -1,0 +1,18 @@
+{
+  "title": "New Exact Rational S^2 Spherical Covering Upper Bounds (N = 63, 64, 104)",
+  "upload_type": "dataset",
+  "description": "Exact rational unit-vector certificates improving S^2 spherical covering upper bounds for N = 63, 64, 104, verified with exact Fraction 3D convex hull and 60-digit Decimal arithmetic.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "spherical covering",
+    "unit sphere",
+    "combinatorial geometry",
+    "exact rational certificate"
+  ],
+  "version": "1.154.0"
+}

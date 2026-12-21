@@ -1,0 +1,25 @@
+{
+  "coverings": [
+    {
+      "label": "S^2 Covering N=63 <= 16.363558849577 deg",
+      "file": "sphcov_N63.json",
+      "n": 63,
+      "certified_ub_deg": "16.363558849577",
+      "old_mit_record_deg": 16.364768
+    },
+    {
+      "label": "S^2 Covering N=64 <= 16.177313044246 deg",
+      "file": "sphcov_N64.json",
+      "n": 64,
+      "certified_ub_deg": "16.177313044246",
+      "old_mit_record_deg": 16.1940191
+    },
+    {
+      "label": "S^2 Covering N=104 <= 12.661729810833 deg",
+      "file": "sphcov_N104.json",
+      "n": 104,
+      "certified_ub_deg": "12.661729810833",
+      "old_mit_record_deg": 12.6710008
+    }
+  ]
+}

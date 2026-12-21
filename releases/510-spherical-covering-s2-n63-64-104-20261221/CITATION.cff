@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "New Exact Rational S^2 Spherical Covering Upper Bounds (N = 63, 64, 104)"
+message: "If you use these verified spherical covering configurations, please cite this metadata."
+type: dataset
+authors:
+  - name: VerifyHash
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+version: "1.154.0"
+doi: "10.5281/zenodo.25500116"
