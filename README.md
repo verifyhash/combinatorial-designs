@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.157.0` | `2026-12-21T18:08:40Z` | **New Difference Triangle Set Upper Bound: m(7, 7) <= 246** | [`10.5281/zenodo.25501224`](https://doi.org/10.5281/zenodo.25501224) | [`releases/514-difference-triangle-set-n7-k7-m246-20261221/`](releases/514-difference-triangle-set-n7-k7-m246-20261221/) |
 | `v1.156.0` | `2026-12-21T17:58:11Z` | **New Difference Triangle Set Upper Bound: m(7, 7) <= 247** | [`10.5281/zenodo.25500978`](https://doi.org/10.5281/zenodo.25500978) | [`releases/513-difference-triangle-set-n7-k7-m247-20261221/`](releases/513-difference-triangle-set-n7-k7-m247-20261221/) |
 | `v1.155.0` | `2026-12-21T17:40:00Z` | **New Difference Triangle Set Upper Bound: m(7, 7) <= 248** | [`10.5281/zenodo.25500469`](https://doi.org/10.5281/zenodo.25500469) | [`releases/511-difference-triangle-set-n7-k7-m248-20261221/`](releases/511-difference-triangle-set-n7-k7-m248-20261221/) |
 | `v1.154.0` | `2026-12-21T17:28:39Z` | **New Exact Rational S^2 Spherical Covering Upper Bounds (N = 63, 64, 104)** | [`10.5281/zenodo.25500116`](https://doi.org/10.5281/zenodo.25500116) | [`releases/510-spherical-covering-s2-n63-64-104-20261221/`](releases/510-spherical-covering-s2-n63-64-104-20261221/) |

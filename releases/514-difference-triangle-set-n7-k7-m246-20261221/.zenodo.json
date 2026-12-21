@@ -1,0 +1,18 @@
+{
+  "title": "New Difference Triangle Set Upper Bound: m(7, 7) <= 246",
+  "upload_type": "dataset",
+  "description": "Constructive upper bound m(7, 7) <= 246 for Difference Triangle Sets with 196 strictly distinct positive differences and a standalone zero-dependency Python verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "difference triangle set",
+    "combinatorial design",
+    "Golomb ruler",
+    "verified dataset"
+  ],
+  "version": "1.157.0"
+}
