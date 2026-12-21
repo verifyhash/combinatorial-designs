@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.151.0` | `2026-12-21T16:47:17Z` | **New Difference Triangle Set Upper Bound: m(14, 6) <= 348** | [`10.5281/zenodo.25498386`](https://doi.org/10.5281/zenodo.25498386) | [`releases/506-difference-triangle-set-n14-k6-m348-20261221/`](releases/506-difference-triangle-set-n14-k6-m348-20261221/) |
 | `v1.150.0` | `2026-12-21T15:46:15Z` | **New Difference Triangle Set Upper Bound: m(12, 7) <= 428** | [`10.5281/zenodo.25496512`](https://doi.org/10.5281/zenodo.25496512) | [`releases/504-difference-triangle-set-n12-k7-m428-20261221/`](releases/504-difference-triangle-set-n12-k7-m428-20261221/) |
 | `v1.149.0` | `2026-12-20T23:41:57Z` | **New Narrowest Admissible k-Tuple Records H(k) (5 MIT/Polymath8 OEIS A008407 Improvements, k=4188..4194)** | [`10.5281/zenodo.25466661`](https://doi.org/10.5281/zenodo.25466661) | [`releases/501-narrow-admissible-k-tuples-20261220-n5/`](releases/501-narrow-admissible-k-tuples-20261220-n5/) |
 | `v1.148.0` | `2026-12-20T23:13:26Z` | **New Narrowest Admissible k-Tuple Records H(k) (6 MIT/Polymath8 OEIS A008407 Improvements, k=2404..2530)** | [`10.5281/zenodo.25465952`](https://doi.org/10.5281/zenodo.25465952) | [`releases/500-narrow-admissible-k-tuples-20261220-n6/`](releases/500-narrow-admissible-k-tuples-20261220-n6/) |
