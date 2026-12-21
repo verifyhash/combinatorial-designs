@@ -1,0 +1,18 @@
+{
+  "title": "New Exact Covering Design Upper Bounds C(v, k, t) (6 LJCR Cells)",
+  "upload_type": "dataset",
+  "description": "6 exact covering design upper-bound certificates improving frozen March 2026 LJCR (Zenodo 10.5281/zenodo.10779736) records, verified exhaustively over all t-subsets.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "covering design",
+    "LJCR",
+    "combinatorial design",
+    "exact certificate"
+  ],
+  "version": "1.160.0"
+}
