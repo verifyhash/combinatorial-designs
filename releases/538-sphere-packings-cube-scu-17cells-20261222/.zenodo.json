@@ -1,0 +1,18 @@
+{
+  "title": "New Exact Rational 3D Spheres-in-Unit-Cube Packing Lower Bounds (17 Packomania SCU Cells)",
+  "upload_type": "dataset",
+  "description": "17 exact rational lower-bound certificates improving 3D equal-spheres-in-unit-cube packing records, verified with zero-sqrt Fraction arithmetic.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "sphere packing",
+    "unit cube",
+    "exact rational certificate",
+    "packomania"
+  ],
+  "version": "1.173.0"
+}
