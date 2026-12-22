@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.167.0` | `2026-12-22T00:27:39Z` | **New Exact Rational 4D Equal-Sphere Packing Lower Bounds (13 Packomania HSP4 Cells)** | [`10.5281/zenodo.25508554`](https://doi.org/10.5281/zenodo.25508554) | [`releases/531-sphere-packings-4d-hsp4-13cells-20261222/`](releases/531-sphere-packings-4d-hsp4-13cells-20261222/) |
 | `v1.166.0` | `2026-12-22T00:00:31Z` | **Exact Determination N(1, 13, 10) = 10 for Mixed Binary/Ternary Codes (Pure-RUP LRAT Proof)** | [`10.5281/zenodo.25508228`](https://doi.org/10.5281/zenodo.25508228) | [`releases/530-exact-mixed-code-n1-13-10-eq-10-lrat-20261221/`](releases/530-exact-mixed-code-n1-13-10-eq-10-lrat-20261221/) |
 | `v1.165.0` | `2026-12-21T23:43:49Z` | **New Exact Rational 5D Equal-Sphere Packing Lower Bounds (15 Packomania HSP5 Cells)** | [`10.5281/zenodo.25508001`](https://doi.org/10.5281/zenodo.25508001) | [`releases/529-sphere-packings-5d-hsp5-15cells-20261221/`](releases/529-sphere-packings-5d-hsp5-15cells-20261221/) |
 | `v1.164.0` | `2026-12-21T23:02:26Z` | **New Exact Rational 6D Equal-Sphere Packing Lower Bounds (14 Packomania HSP6 Cells)** | [`10.5281/zenodo.25507376`](https://doi.org/10.5281/zenodo.25507376) | [`releases/528-sphere-packings-6d-hsp6-14cells-20261221/`](releases/528-sphere-packings-6d-hsp6-14cells-20261221/) |
