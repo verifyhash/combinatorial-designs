@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.183.0` | `2026-12-22T13:07:08Z` | **New Exact Rational 3D Spheres-in-Unit-Cube Packing Lower Bounds (9 Packomania SCU Cells)** | [`10.5281/zenodo.25527614`](https://doi.org/10.5281/zenodo.25527614) | [`releases/548-sphere-packings-cube-scu-9cells-20261222/`](releases/548-sphere-packings-cube-scu-9cells-20261222/) |
 | `v1.182.0` | `2026-12-22T12:54:36Z` | **New Exact Rational 4D Equal-Sphere Packing Lower Bounds (26 Packomania HSP4 Cells)** | [`10.5281/zenodo.25527150`](https://doi.org/10.5281/zenodo.25527150) | [`releases/547-sphere-packings-4d-hsp4-26cells-20261222/`](releases/547-sphere-packings-4d-hsp4-26cells-20261222/) |
 | `v1.181.0` | `2026-12-22T12:43:06Z` | **New Exact Rational 6D Equal-Sphere Packing Lower Bounds (1 Packomania HSP6 Cells)** | [`10.5281/zenodo.25526788`](https://doi.org/10.5281/zenodo.25526788) | [`releases/546-sphere-packings-6d-hsp6-1cells-20261222/`](releases/546-sphere-packings-6d-hsp6-1cells-20261222/) |
 | `v1.180.0` | `2026-12-22T12:32:09Z` | **New 80-Digit Verified Power-Law Circle-in-Disk Packing Lower Bounds (24 Packomania CCIC Cells)** | [`10.5281/zenodo.25526474`](https://doi.org/10.5281/zenodo.25526474) | [`releases/545-circle-packings-k23-disk-ccic-24cells-20261222/`](releases/545-circle-packings-k23-disk-ccic-24cells-20261222/) |
