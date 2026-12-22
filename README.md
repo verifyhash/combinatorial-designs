@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.181.0` | `2026-12-22T12:43:06Z` | **New Exact Rational 6D Equal-Sphere Packing Lower Bounds (1 Packomania HSP6 Cells)** | [`10.5281/zenodo.25526788`](https://doi.org/10.5281/zenodo.25526788) | [`releases/546-sphere-packings-6d-hsp6-1cells-20261222/`](releases/546-sphere-packings-6d-hsp6-1cells-20261222/) |
 | `v1.180.0` | `2026-12-22T12:32:09Z` | **New 80-Digit Verified Power-Law Circle-in-Disk Packing Lower Bounds (24 Packomania CCIC Cells)** | [`10.5281/zenodo.25526474`](https://doi.org/10.5281/zenodo.25526474) | [`releases/545-circle-packings-k23-disk-ccic-24cells-20261222/`](releases/545-circle-packings-k23-disk-ccic-24cells-20261222/) |
 | `v1.179.0` | `2026-12-22T12:22:41Z` | **New Exact Rational Inv-Sqrt Circle-in-Disk Packing Lower Bounds (4 Packomania CCIS Cells)** | [`10.5281/zenodo.25526189`](https://doi.org/10.5281/zenodo.25526189) | [`releases/544-circle-packings-invsqrt-disk-ccis-4cells-20261222/`](releases/544-circle-packings-invsqrt-disk-ccis-4cells-20261222/) |
 | `v1.178.0` | `2026-12-22T12:13:08Z` | **New Exact Rational Inv-Sqrt Circle-in-Square Packing Lower Bounds (6 Packomania CSQS Cells)** | [`10.5281/zenodo.25525882`](https://doi.org/10.5281/zenodo.25525882) | [`releases/543-circle-packings-invsqrt-square-csqs-6cells-20261222/`](releases/543-circle-packings-invsqrt-square-csqs-6cells-20261222/) |
