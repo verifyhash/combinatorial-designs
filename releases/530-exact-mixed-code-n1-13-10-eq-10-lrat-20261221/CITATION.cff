@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Exact Determination N(1, 13, 10) = 10 for Mixed Binary/Ternary Codes (Pure-RUP LRAT Proof)"
+message: "If you use this exact proof certificate, please cite this metadata."
+type: dataset
+authors:
+  - name: VerifyHash
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+version: "1.166.0"
+doi: "10.5281/zenodo.25508228"

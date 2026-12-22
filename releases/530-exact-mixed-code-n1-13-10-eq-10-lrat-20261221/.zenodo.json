@@ -1,0 +1,19 @@
+{
+  "title": "Exact Determination N(1, 13, 10) = 10 for Mixed Binary/Ternary Codes (Pure-RUP LRAT Proof)",
+  "upload_type": "dataset",
+  "description": "Permanent exact determination N(1, 13, 10) = 10 for mixed binary/ternary codes, certified by 1,140 trimmed pure-RUP LRAT proofs (470,804 steps) and 24 pigeonhole cases with a zero-dependency Python stdlib verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "mixed binary ternary codes",
+    "LRAT",
+    "computer-assisted proof",
+    "Plotkin bound",
+    "coding theory"
+  ],
+  "version": "1.166.0"
+}
