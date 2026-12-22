@@ -1,0 +1,18 @@
+{
+  "title": "New Exact Rational Inv-Sqrt Circle-in-Disk Packing Lower Bounds (4 Packomania CCIS Cells)",
+  "upload_type": "dataset",
+  "description": "4 exact rational lower-bound certificates for packing N circles of radii r_k = R / sqrt(k) in the unit disk (packomania.com/ccis/ccis.html), verified with zero-sqrt Fraction arithmetic.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "circle packing",
+    "unit disk",
+    "exact rational certificate",
+    "packomania"
+  ],
+  "version": "1.179.0"
+}

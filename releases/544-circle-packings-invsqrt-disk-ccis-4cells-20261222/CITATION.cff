@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "New Exact Rational Inv-Sqrt Circle-in-Disk Packing Lower Bounds (4 Packomania CCIS Cells)"
+message: "If you use these verified CCIS packings, please cite this metadata."
+type: dataset
+authors:
+  - name: VerifyHash
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+version: "1.179.0"
+doi: "10.5281/zenodo.25526189"
