@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.174.0` | `2026-12-22T02:48:26Z` | **New Exact Rational 3D Spheres-in-Unit-Cube Packing Lower Bounds (10 Packomania SCU Cells)** | [`10.5281/zenodo.25511047`](https://doi.org/10.5281/zenodo.25511047) | [`releases/539-sphere-packings-cube-scu-10cells-20261222/`](releases/539-sphere-packings-cube-scu-10cells-20261222/) |
 | `v1.173.0` | `2026-12-22T02:29:05Z` | **New Exact Rational 3D Spheres-in-Unit-Cube Packing Lower Bounds (17 Packomania SCU Cells)** | [`10.5281/zenodo.25510712`](https://doi.org/10.5281/zenodo.25510712) | [`releases/538-sphere-packings-cube-scu-17cells-20261222/`](releases/538-sphere-packings-cube-scu-17cells-20261222/) |
 | `v1.172.0` | `2026-12-22T01:46:29Z` | **New Exact Rational 6D Equal-Sphere Packing Lower Bounds (2 Packomania HSP6 Cells)** | [`10.5281/zenodo.25509992`](https://doi.org/10.5281/zenodo.25509992) | [`releases/536-sphere-packings-6d-hsp6-2cells-20261222/`](releases/536-sphere-packings-6d-hsp6-2cells-20261222/) |
 | `v1.171.0` | `2026-12-22T01:29:16Z` | **New Exact Rational 4D Equal-Sphere Packing Lower Bounds (3 Packomania HSP4 Cells)** | [`10.5281/zenodo.25509631`](https://doi.org/10.5281/zenodo.25509631) | [`releases/535-sphere-packings-4d-hsp4-3cells-20261222/`](releases/535-sphere-packings-4d-hsp4-3cells-20261222/) |
