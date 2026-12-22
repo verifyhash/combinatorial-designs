@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "New 80-Digit Verified Power-Law Circle-in-Disk Packing Lower Bounds (24 Packomania CCIC Cells)"
+message: "If you use these verified CCIC packings, please cite this metadata."
+type: dataset
+authors:
+  - name: VerifyHash
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+version: "1.180.0"
+doi: "10.5281/zenodo.25526474"

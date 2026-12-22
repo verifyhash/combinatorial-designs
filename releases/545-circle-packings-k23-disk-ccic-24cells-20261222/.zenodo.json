@@ -1,0 +1,18 @@
+{
+  "title": "New 80-Digit Verified Power-Law Circle-in-Disk Packing Lower Bounds (24 Packomania CCIC Cells)",
+  "upload_type": "dataset",
+  "description": "24 conservative 80-digit Decimal verified lower-bound certificates for packing N circles of radii r_k = R * k^(-2/3) in the unit disk (packomania.com/ccic/ccic.html).",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "circle packing",
+    "unit disk",
+    "power-law radii",
+    "packomania"
+  ],
+  "version": "1.180.0"
+}
