@@ -1,0 +1,18 @@
+{
+  "title": "New Exact Rational Inv-Sqrt Circle-in-Square Packing Lower Bounds (6 Packomania CSQS Cells)",
+  "upload_type": "dataset",
+  "description": "6 exact rational lower-bound certificates for packing N circles of radii r_k = R / sqrt(k) in the unit square (packomania.com/csqs/csqs.html), verified with zero-sqrt Fraction arithmetic.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "circle packing",
+    "unit square",
+    "exact rational certificate",
+    "packomania"
+  ],
+  "version": "1.178.0"
+}
