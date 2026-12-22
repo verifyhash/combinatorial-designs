@@ -1,0 +1,18 @@
+{
+  "title": "New Exact Rational 3D Equal-Spheres-in-Unit-Ball Packing Lower Bounds (4 Packomania SSP Cells)",
+  "upload_type": "dataset",
+  "description": "4 exact rational lower-bound certificates improving 3D equal-spheres-in-unit-ball packing records (packomania.com/ssp/ssp.html), verified with zero-sqrt Fraction arithmetic.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "sphere packing",
+    "unit ball",
+    "exact rational certificate",
+    "packomania"
+  ],
+  "version": "1.177.0"
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "New Exact Rational 3D Equal-Spheres-in-Unit-Ball Packing Lower Bounds (4 Packomania SSP Cells)"
+message: "If you use these verified SSP packings, please cite this metadata."
+type: dataset
+authors:
+  - name: VerifyHash
+license: MIT
+repository-code: "https://github.com/verifyhash/combinatorial-designs"
+version: "1.177.0"
+doi: "10.5281/zenodo.25525603"
